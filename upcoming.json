@@ -1,49 +1,44 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T05:33:36Z",
-  "weekStart": "2026-11-29",
+  "generatedAt": "2026-11-30T05:32:24Z",
+  "weekStart": "2026-11-30",
   "weekEnd": "2027-01-17",
   "source": {
-    "sessionsPath": "runs\\daily\\2026-11-29\\sessions.json",
-    "recordsTotal": 321,
-    "skippedSources": 2,
-    "latestCapturedAt": "2026-11-29T05:31:39Z"
+    "sessionsPath": "runs\\daily\\2026-11-30\\sessions.json",
+    "recordsTotal": 254,
+    "skippedSources": 1,
+    "latestCapturedAt": "2026-11-30T05:31:41Z"
   },
   "summary": {
-    "sessions": 295,
-    "films": 34,
-    "cinemas": 47,
-    "municipis": 36,
+    "sessions": 220,
+    "films": 32,
+    "cinemas": 38,
+    "municipis": 28,
     "topFilms": [
       {
         "slug": "hechizo-bienvenidos-a-hexe-en-catala",
         "title": "Hechizo Bienvenidos A Hexe",
-        "sessions": 166
+        "sessions": 119
       },
       {
         "slug": "encanteri-benvinguts-a-hexe-en-catala",
         "title": "Encanteri Benvinguts A Hexe",
-        "sessions": 26
+        "sessions": 18
       },
       {
         "slug": "sanguine-en-catala",
         "title": "Sanguine",
-        "sessions": 18
-      },
-      {
-        "slug": "el-gato-con-sombrero-en-catala",
-        "title": "El Gato Con Sombrero",
-        "sessions": 13
+        "sessions": 15
       },
       {
         "slug": "redencion-en-catala",
         "title": "Redencion",
-        "sessions": 9
+        "sessions": 8
       },
       {
-        "slug": "willow-y-las-guardianas-de-los-4-elementos-en-catala",
-        "title": "Willow Y Las Guardianas De Los 4 Elementos",
-        "sessions": 6
+        "slug": "el-gato-con-sombrero-en-catala",
+        "title": "El Gato Con Sombrero",
+        "sessions": 8
       },
       {
         "slug": "un-arbre-es-un-arbre-en-catala",
@@ -56,14 +51,19 @@
         "sessions": 5
       },
       {
+        "slug": "willow-y-las-guardianas-de-los-4-elementos-en-catala",
+        "title": "Willow Y Las Guardianas De Los 4 Elementos",
+        "sessions": 4
+      },
+      {
         "slug": "sucia-en-catala",
         "title": "Sucia",
-        "sessions": 4
+        "sessions": 3
       },
       {
         "slug": "cronos-en-catala",
         "title": "Cronos",
-        "sessions": 4
+        "sessions": 3
       }
     ]
   },
@@ -78,13 +78,6 @@
     {
       "slug": "10a-edicio-festival-omnium-de-cinema-sessio-2-en-catala",
       "title": "10a Edicio Festival Omnium De Cinema Sessio 2",
-      "sessionCount": 1,
-      "cinemaCount": 1,
-      "municipiCount": 1
-    },
-    {
-      "slug": "11-en-catala",
-      "title": "11",
       "sessionCount": 1,
       "cinemaCount": 1,
       "municipiCount": 1
@@ -106,9 +99,9 @@
     {
       "slug": "cronos-en-catala",
       "title": "Cronos",
-      "sessionCount": 4,
-      "cinemaCount": 2,
-      "municipiCount": 2
+      "sessionCount": 3,
+      "cinemaCount": 1,
+      "municipiCount": 1
     },
     {
       "slug": "dc-lliga-de-supermascotes-en-catala",
@@ -139,18 +132,11 @@
       "municipiCount": 1
     },
     {
-      "slug": "el-gat-amb-barret-en-catala",
-      "title": "El Gat Amb Barret",
-      "sessionCount": 3,
-      "cinemaCount": 3,
-      "municipiCount": 3
-    },
-    {
       "slug": "el-gato-con-sombrero-en-catala",
       "title": "El Gato Con Sombrero",
-      "sessionCount": 13,
-      "cinemaCount": 3,
-      "municipiCount": 3
+      "sessionCount": 8,
+      "cinemaCount": 2,
+      "municipiCount": 2
     },
     {
       "slug": "encanteri-en-catala",
@@ -162,14 +148,14 @@
     {
       "slug": "encanteri-benvinguts-a-hexe-en-catala",
       "title": "Encanteri Benvinguts A Hexe",
-      "sessionCount": 26,
+      "sessionCount": 18,
       "cinemaCount": 4,
       "municipiCount": 4
     },
     {
       "slug": "ernest-i-celestine-contes-d-hivern-en-catala",
       "title": "Ernest I Celestine Contes D Hivern",
-      "sessionCount": 2,
+      "sessionCount": 1,
       "cinemaCount": 1,
       "municipiCount": 1
     },
@@ -181,11 +167,18 @@
       "municipiCount": 1
     },
     {
+      "slug": "gaudi-en-catala",
+      "title": "Gaudi",
+      "sessionCount": 1,
+      "cinemaCount": 1,
+      "municipiCount": 1
+    },
+    {
       "slug": "hechizo-bienvenidos-a-hexe-en-catala",
       "title": "Hechizo Bienvenidos A Hexe",
-      "sessionCount": 166,
-      "cinemaCount": 25,
-      "municipiCount": 19
+      "sessionCount": 119,
+      "cinemaCount": 20,
+      "municipiCount": 15
     },
     {
       "slug": "jo-vull-en-catala",
@@ -197,14 +190,7 @@
     {
       "slug": "la-invasio-dels-barbars-en-catala",
       "title": "La Invasio Dels Barbars",
-      "sessionCount": 3,
-      "cinemaCount": 1,
-      "municipiCount": 1
-    },
-    {
-      "slug": "la-oveja-shaun-mision-calabaza-en-catala",
-      "title": "La Oveja Shaun Mision Calabaza",
-      "sessionCount": 1,
+      "sessionCount": 2,
       "cinemaCount": 1,
       "municipiCount": 1
     },
@@ -225,28 +211,35 @@
     {
       "slug": "redempcio-en-catala",
       "title": "Redempcio",
-      "sessionCount": 2,
-      "cinemaCount": 2,
-      "municipiCount": 2
+      "sessionCount": 1,
+      "cinemaCount": 1,
+      "municipiCount": 1
     },
     {
       "slug": "redencion-en-catala",
       "title": "Redencion",
-      "sessionCount": 9,
+      "sessionCount": 8,
       "cinemaCount": 4,
       "municipiCount": 4
     },
     {
+      "slug": "samuel-en-catala",
+      "title": "Samuel",
+      "sessionCount": 3,
+      "cinemaCount": 1,
+      "municipiCount": 1
+    },
+    {
       "slug": "sanguine-en-catala",
       "title": "Sanguine",
-      "sessionCount": 18,
+      "sessionCount": 15,
       "cinemaCount": 6,
       "municipiCount": 6
     },
     {
       "slug": "sucia-en-catala",
       "title": "Sucia",
-      "sessionCount": 4,
+      "sessionCount": 3,
       "cinemaCount": 1,
       "municipiCount": 1
     },
@@ -260,7 +253,7 @@
     {
       "slug": "superthings-la-pelicula-en-catala",
       "title": "Superthings La Pelicula",
-      "sessionCount": 3,
+      "sessionCount": 2,
       "cinemaCount": 1,
       "municipiCount": 1
     },
@@ -281,9 +274,9 @@
     {
       "slug": "willow-i-les-guardianes-dels-quatre-elements-en-catala",
       "title": "Willow I Les Guardianes Dels Quatre Elements",
-      "sessionCount": 2,
-      "cinemaCount": 2,
-      "municipiCount": 2
+      "sessionCount": 1,
+      "cinemaCount": 1,
+      "municipiCount": 1
     },
     {
       "slug": "willow-i-les-guardianes-dels-quatre-elements-guissona-en-catala",
@@ -295,44 +288,19 @@
     {
       "slug": "willow-y-las-guardianas-de-los-4-elementos-en-catala",
       "title": "Willow Y Las Guardianas De Los 4 Elementos",
-      "sessionCount": 6,
-      "cinemaCount": 2,
-      "municipiCount": 2
-    },
-    {
-      "slug": "willow-y-las-guardianas-de-los-cuatro-elementos-en-catala",
-      "title": "Willow Y Las Guardianas De Los Cuatro Elementos",
-      "sessionCount": 1,
+      "sessionCount": 4,
       "cinemaCount": 1,
       "municipiCount": 1
     }
   ],
   "cinemas": [
     {
-      "cinemaId": "wc-006",
-      "slug": "cine-yelmo-abrera",
-      "name": "Cine Yelmo Abrera",
-      "municipiSlug": "abrera",
-      "municipiName": "Abrera",
-      "sessionCount": 1,
-      "filmCount": 1
-    },
-    {
-      "cinemaId": "wc-076",
-      "slug": "cinema-casal",
-      "name": "Cinema Casal",
-      "municipiSlug": "agramunt",
-      "municipiName": "Agramunt",
-      "sessionCount": 1,
-      "filmCount": 1
-    },
-    {
       "cinemaId": "wc-030",
       "slug": "jca-cinemes-alpicat",
       "name": "JCA Cinemes Alpicat",
       "municipiSlug": "alpicat",
       "municipiName": "Alpicat",
-      "sessionCount": 14,
+      "sessionCount": 12,
       "filmCount": 5
     },
     {
@@ -341,16 +309,7 @@
       "name": "Amposta Cinemes",
       "municipiSlug": "amposta",
       "municipiName": "Amposta",
-      "sessionCount": 6,
-      "filmCount": 1
-    },
-    {
-      "cinemaId": "wc-007",
-      "slug": "cine-yelmo-baricentro",
-      "name": "Cine Yelmo Baricentro",
-      "municipiSlug": "barbera-del-valles",
-      "municipiName": "Barberà del Vallès",
-      "sessionCount": 1,
+      "sessionCount": 5,
       "filmCount": 1
     },
     {
@@ -359,7 +318,7 @@
       "name": "Cine Yelmo Westfield La Maquinista",
       "municipiSlug": "barcelona",
       "municipiName": "Barcelona",
-      "sessionCount": 5,
+      "sessionCount": 4,
       "filmCount": 1
     },
     {
@@ -386,8 +345,8 @@
       "name": "Cinemes Texas",
       "municipiSlug": "barcelona",
       "municipiName": "Barcelona",
-      "sessionCount": 14,
-      "filmCount": 7
+      "sessionCount": 12,
+      "filmCount": 6
     },
     {
       "cinemaId": "wc-023",
@@ -395,7 +354,7 @@
       "name": "Cinesa Diagonal",
       "municipiSlug": "barcelona",
       "municipiName": "Barcelona",
-      "sessionCount": 16,
+      "sessionCount": 12,
       "filmCount": 1
     },
     {
@@ -404,7 +363,7 @@
       "name": "Cinesa Diagonal Mar",
       "municipiSlug": "barcelona",
       "municipiName": "Barcelona",
-      "sessionCount": 16,
+      "sessionCount": 12,
       "filmCount": 1
     },
     {
@@ -413,7 +372,7 @@
       "name": "Cinesa Som Multiespai",
       "municipiSlug": "barcelona",
       "municipiName": "Barcelona",
-      "sessionCount": 15,
+      "sessionCount": 12,
       "filmCount": 1
     },
     {
@@ -422,8 +381,8 @@
       "name": "Filmoteca de Catalunya",
       "municipiSlug": "barcelona",
       "municipiName": "Barcelona",
-      "sessionCount": 2,
-      "filmCount": 1
+      "sessionCount": 5,
+      "filmCount": 3
     },
     {
       "cinemaId": "wc-037",
@@ -431,7 +390,7 @@
       "name": "Mooby Arenas de Barcelona",
       "municipiSlug": "barcelona",
       "municipiName": "Barcelona",
-      "sessionCount": 8,
+      "sessionCount": 5,
       "filmCount": 2
     },
     {
@@ -440,7 +399,7 @@
       "name": "Verdi Barcelona",
       "municipiSlug": "barcelona",
       "municipiName": "Barcelona",
-      "sessionCount": 6,
+      "sessionCount": 4,
       "filmCount": 1
     },
     {
@@ -453,30 +412,12 @@
       "filmCount": 1
     },
     {
-      "cinemaId": "wc-078",
-      "slug": "teatre-cinema-armengol",
-      "name": "Teatre-Cinema Armengol",
-      "municipiSlug": "bellpuig",
-      "municipiName": "Bellpuig",
-      "sessionCount": 1,
-      "filmCount": 1
-    },
-    {
       "cinemaId": "wc-053",
       "slug": "ocine-platja-daro",
       "name": "Ocine Platja d'Aro",
       "municipiSlug": "castell-daro-platja-daro-i-sagaro",
       "municipiName": "Castell d'Aro, Platja d'Aro i s'Agaró",
-      "sessionCount": 5,
-      "filmCount": 1
-    },
-    {
-      "cinemaId": "wc-009",
-      "slug": "cine-yelmo-premium-castelldefels",
-      "name": "Cine Yelmo Premium Castelldefels",
-      "municipiSlug": "castelldefels",
-      "municipiName": "Castelldefels",
-      "sessionCount": 1,
+      "sessionCount": 4,
       "filmCount": 1
     },
     {
@@ -485,7 +426,7 @@
       "name": "Kinepolis Full Barcelona",
       "municipiSlug": "cornella-de-llobregat",
       "municipiName": "Cornellà de Llobregat",
-      "sessionCount": 19,
+      "sessionCount": 12,
       "filmCount": 2
     },
     {
@@ -512,7 +453,7 @@
       "name": "Ocine Girona",
       "municipiSlug": "girona",
       "municipiName": "Girona",
-      "sessionCount": 5,
+      "sessionCount": 4,
       "filmCount": 1
     },
     {
@@ -539,16 +480,7 @@
       "name": "Filmax Gran Via",
       "municipiSlug": "lhospitalet-de-llobregat",
       "municipiName": "L'Hospitalet de Llobregat",
-      "sessionCount": 4,
-      "filmCount": 1
-    },
-    {
-      "cinemaId": "wc-001",
-      "slug": "alhambra",
-      "name": "Alhambra",
-      "municipiSlug": "la-garriga",
-      "municipiName": "La Garriga",
-      "sessionCount": 1,
+      "sessionCount": 3,
       "filmCount": 1
     },
     {
@@ -566,7 +498,7 @@
       "name": "Screenbox Lleida",
       "municipiSlug": "lleida",
       "municipiName": "Lleida",
-      "sessionCount": 7,
+      "sessionCount": 6,
       "filmCount": 3
     },
     {
@@ -575,8 +507,8 @@
       "name": "Kinepolis Mataró Parc",
       "municipiSlug": "mataro",
       "municipiName": "Mataró",
-      "sessionCount": 11,
-      "filmCount": 4
+      "sessionCount": 6,
+      "filmCount": 2
     },
     {
       "cinemaId": "wc-079",
@@ -588,21 +520,12 @@
       "filmCount": 1
     },
     {
-      "cinemaId": "wc-083",
-      "slug": "cinema-casal-montblanqui",
-      "name": "Cinema Casal Montblanqui",
-      "municipiSlug": "montblanc",
-      "municipiName": "Montblanc",
-      "sessionCount": 1,
-      "filmCount": 1
-    },
-    {
       "cinemaId": "wc-088",
       "slug": "cines-olot",
       "name": "Cines Olot",
       "municipiSlug": "olot",
       "municipiName": "Olot",
-      "sessionCount": 8,
+      "sessionCount": 6,
       "filmCount": 1
     },
     {
@@ -611,7 +534,7 @@
       "name": "Ocine Roquetes",
       "municipiSlug": "roquetes",
       "municipiName": "Roquetes",
-      "sessionCount": 5,
+      "sessionCount": 4,
       "filmCount": 1
     },
     {
@@ -620,7 +543,7 @@
       "name": "Cines Imperial",
       "municipiSlug": "sabadell",
       "municipiName": "Sabadell",
-      "sessionCount": 10,
+      "sessionCount": 8,
       "filmCount": 1
     },
     {
@@ -629,17 +552,8 @@
       "name": "Odeon Multicines Girona",
       "municipiSlug": "salt",
       "municipiName": "Salt",
-      "sessionCount": 11,
+      "sessionCount": 9,
       "filmCount": 3
-    },
-    {
-      "cinemaId": "wc-010",
-      "slug": "cine-yelmo-premium-sant-cugat",
-      "name": "Cine Yelmo Premium Sant Cugat",
-      "municipiSlug": "sant-cugat-del-valles",
-      "municipiName": "Sant Cugat del Vallès",
-      "sessionCount": 1,
-      "filmCount": 1
     },
     {
       "cinemaId": "wc-084",
@@ -647,16 +561,7 @@
       "name": "CineBaix",
       "municipiSlug": "sant-feliu-de-llobregat",
       "municipiName": "Sant Feliu de Llobregat",
-      "sessionCount": 7,
-      "filmCount": 2
-    },
-    {
-      "cinemaId": "wc-008",
-      "slug": "cine-yelmo-parc-central",
-      "name": "Cine Yelmo Parc Central",
-      "municipiSlug": "tarragona",
-      "municipiName": "Tarragona",
-      "sessionCount": 1,
+      "sessionCount": 3,
       "filmCount": 1
     },
     {
@@ -665,8 +570,8 @@
       "name": "Ocine Les Gavarres",
       "municipiSlug": "tarragona",
       "municipiName": "Tarragona",
-      "sessionCount": 12,
-      "filmCount": 4
+      "sessionCount": 8,
+      "filmCount": 2
     },
     {
       "cinemaId": "wc-027",
@@ -674,7 +579,7 @@
       "name": "Cinesa Parc Vallès",
       "municipiSlug": "terrassa",
       "municipiName": "Terrassa",
-      "sessionCount": 20,
+      "sessionCount": 15,
       "filmCount": 2
     },
     {
@@ -683,8 +588,8 @@
       "name": "Cinema Montgrí",
       "municipiSlug": "torroella-de-montgri",
       "municipiName": "Torroella de Montgrí",
-      "sessionCount": 6,
-      "filmCount": 2
+      "sessionCount": 5,
+      "filmCount": 1
     },
     {
       "cinemaId": "wc-018",
@@ -692,7 +597,7 @@
       "name": "Cinemes Majestic",
       "municipiSlug": "tarrega",
       "municipiName": "Tàrrega",
-      "sessionCount": 3,
+      "sessionCount": 2,
       "filmCount": 2
     },
     {
@@ -701,7 +606,7 @@
       "name": "JCA Cinemes Tarragona-Valls",
       "municipiSlug": "valls",
       "municipiName": "Valls",
-      "sessionCount": 8,
+      "sessionCount": 5,
       "filmCount": 1
     },
     {
@@ -710,7 +615,7 @@
       "name": "Multicines Sucre",
       "municipiSlug": "vic",
       "municipiName": "Vic",
-      "sessionCount": 7,
+      "sessionCount": 4,
       "filmCount": 1
     },
     {
@@ -728,35 +633,17 @@
       "name": "Odeon Multicines Vilanova",
       "municipiSlug": "vilanova-i-la-geltru",
       "municipiName": "Vilanova i la Geltrú",
-      "sessionCount": 16,
+      "sessionCount": 13,
       "filmCount": 4
     }
   ],
   "municipis": [
     {
-      "slug": "abrera",
-      "name": "Abrera",
-      "ineCode": "08001",
-      "idescatCode": "080018",
-      "sessionCount": 1,
-      "filmCount": 1,
-      "cinemaCount": 1
-    },
-    {
-      "slug": "agramunt",
-      "name": "Agramunt",
-      "ineCode": "25003",
-      "idescatCode": "250030",
-      "sessionCount": 1,
-      "filmCount": 1,
-      "cinemaCount": 1
-    },
-    {
       "slug": "alpicat",
       "name": "Alpicat",
       "ineCode": "25023",
       "idescatCode": "250236",
-      "sessionCount": 14,
+      "sessionCount": 12,
       "filmCount": 5,
       "cinemaCount": 1
     },
@@ -765,16 +652,7 @@
       "name": "Amposta",
       "ineCode": "43014",
       "idescatCode": "430141",
-      "sessionCount": 6,
-      "filmCount": 1,
-      "cinemaCount": 1
-    },
-    {
-      "slug": "barbera-del-valles",
-      "name": "Barberà del Vallès",
-      "ineCode": "08252",
-      "idescatCode": "082520",
-      "sessionCount": 1,
+      "sessionCount": 5,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -783,34 +661,16 @@
       "name": "Barcelona",
       "ineCode": "08019",
       "idescatCode": "080193",
-      "sessionCount": 90,
-      "filmCount": 12,
+      "sessionCount": 74,
+      "filmCount": 13,
       "cinemaCount": 11
-    },
-    {
-      "slug": "bellpuig",
-      "name": "Bellpuig",
-      "ineCode": "25050",
-      "idescatCode": "250501",
-      "sessionCount": 1,
-      "filmCount": 1,
-      "cinemaCount": 1
     },
     {
       "slug": "castell-daro-platja-daro-i-sagaro",
       "name": "Castell d'Aro, Platja d'Aro i s'Agaró",
       "ineCode": "17048",
       "idescatCode": "170486",
-      "sessionCount": 5,
-      "filmCount": 1,
-      "cinemaCount": 1
-    },
-    {
-      "slug": "castelldefels",
-      "name": "Castelldefels",
-      "ineCode": "08056",
-      "idescatCode": "080569",
-      "sessionCount": 1,
+      "sessionCount": 4,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -819,7 +679,7 @@
       "name": "Cornellà de Llobregat",
       "ineCode": "08073",
       "idescatCode": "080734",
-      "sessionCount": 19,
+      "sessionCount": 12,
       "filmCount": 2,
       "cinemaCount": 1
     },
@@ -846,7 +706,7 @@
       "name": "Girona",
       "ineCode": "17079",
       "idescatCode": "170792",
-      "sessionCount": 5,
+      "sessionCount": 4,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -873,16 +733,7 @@
       "name": "L'Hospitalet de Llobregat",
       "ineCode": "08101",
       "idescatCode": "081017",
-      "sessionCount": 4,
-      "filmCount": 1,
-      "cinemaCount": 1
-    },
-    {
-      "slug": "la-garriga",
-      "name": "La Garriga",
-      "ineCode": "08088",
-      "idescatCode": "080885",
-      "sessionCount": 1,
+      "sessionCount": 3,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -900,7 +751,7 @@
       "name": "Lleida",
       "ineCode": "25120",
       "idescatCode": "251207",
-      "sessionCount": 7,
+      "sessionCount": 6,
       "filmCount": 3,
       "cinemaCount": 1
     },
@@ -909,8 +760,8 @@
       "name": "Mataró",
       "ineCode": "08121",
       "idescatCode": "081213",
-      "sessionCount": 11,
-      "filmCount": 4,
+      "sessionCount": 6,
+      "filmCount": 2,
       "cinemaCount": 1
     },
     {
@@ -923,20 +774,11 @@
       "cinemaCount": 1
     },
     {
-      "slug": "montblanc",
-      "name": "Montblanc",
-      "ineCode": "43086",
-      "idescatCode": "430862",
-      "sessionCount": 1,
-      "filmCount": 1,
-      "cinemaCount": 1
-    },
-    {
       "slug": "olot",
       "name": "Olot",
       "ineCode": "17114",
       "idescatCode": "171143",
-      "sessionCount": 8,
+      "sessionCount": 6,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -945,7 +787,7 @@
       "name": "Roquetes",
       "ineCode": "43133",
       "idescatCode": "431331",
-      "sessionCount": 5,
+      "sessionCount": 4,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -954,7 +796,7 @@
       "name": "Sabadell",
       "ineCode": "08187",
       "idescatCode": "081878",
-      "sessionCount": 10,
+      "sessionCount": 8,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -963,17 +805,8 @@
       "name": "Salt",
       "ineCode": "17155",
       "idescatCode": "171557",
-      "sessionCount": 11,
+      "sessionCount": 9,
       "filmCount": 3,
-      "cinemaCount": 1
-    },
-    {
-      "slug": "sant-cugat-del-valles",
-      "name": "Sant Cugat del Vallès",
-      "ineCode": "08205",
-      "idescatCode": "082055",
-      "sessionCount": 1,
-      "filmCount": 1,
       "cinemaCount": 1
     },
     {
@@ -981,8 +814,8 @@
       "name": "Sant Feliu de Llobregat",
       "ineCode": "08211",
       "idescatCode": "082114",
-      "sessionCount": 7,
-      "filmCount": 2,
+      "sessionCount": 3,
+      "filmCount": 1,
       "cinemaCount": 1
     },
     {
@@ -990,16 +823,16 @@
       "name": "Tarragona",
       "ineCode": "43148",
       "idescatCode": "431482",
-      "sessionCount": 13,
-      "filmCount": 4,
-      "cinemaCount": 2
+      "sessionCount": 8,
+      "filmCount": 2,
+      "cinemaCount": 1
     },
     {
       "slug": "terrassa",
       "name": "Terrassa",
       "ineCode": "08279",
       "idescatCode": "082798",
-      "sessionCount": 20,
+      "sessionCount": 15,
       "filmCount": 2,
       "cinemaCount": 1
     },
@@ -1008,8 +841,8 @@
       "name": "Torroella de Montgrí",
       "ineCode": "17199",
       "idescatCode": "171997",
-      "sessionCount": 6,
-      "filmCount": 2,
+      "sessionCount": 5,
+      "filmCount": 1,
       "cinemaCount": 1
     },
     {
@@ -1017,7 +850,7 @@
       "name": "Tàrrega",
       "ineCode": "25217",
       "idescatCode": "252173",
-      "sessionCount": 3,
+      "sessionCount": 2,
       "filmCount": 2,
       "cinemaCount": 1
     },
@@ -1026,7 +859,7 @@
       "name": "Valls",
       "ineCode": "43161",
       "idescatCode": "431613",
-      "sessionCount": 8,
+      "sessionCount": 5,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -1035,7 +868,7 @@
       "name": "Vic",
       "ineCode": "08298",
       "idescatCode": "082981",
-      "sessionCount": 7,
+      "sessionCount": 4,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -1053,1434 +886,12 @@
       "name": "Vilanova i la Geltrú",
       "ineCode": "08307",
       "idescatCode": "083073",
-      "sessionCount": 16,
+      "sessionCount": 13,
       "filmCount": 4,
       "cinemaCount": 1
     }
   ],
   "sessions": [
-    {
-      "id": "cb38e10fa7178f13",
-      "filmSlug": "el-gato-con-sombrero-en-catala",
-      "filmTitle": "El Gato Con Sombrero",
-      "cinemaId": "wc-033",
-      "cinemaSlug": "kinepolis-full-barcelona",
-      "cinemaName": "Kinepolis Full Barcelona",
-      "municipiSlug": "cornella-de-llobregat",
-      "municipiName": "Cornellà de Llobregat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "11:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://kinepolis.es/direct-vista-redirect/260569/0/PFULL/0",
-      "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260569/0/PFULL/0",
-      "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
-      "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
-    },
-    {
-      "id": "db809495479f672f",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-033",
-      "cinemaSlug": "kinepolis-full-barcelona",
-      "cinemaName": "Kinepolis Full Barcelona",
-      "municipiSlug": "cornella-de-llobregat",
-      "municipiName": "Cornellà de Llobregat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "11:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://kinepolis.es/direct-vista-redirect/258985/0/PFULL/0",
-      "pickerUrl": "https://kinepolis.es/direct-vista-redirect/258985/0/PFULL/0",
-      "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
-      "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
-    },
-    {
-      "id": "e1ca4b17ffcfb692",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-065",
-      "cinemaSlug": "verdi-barcelona",
-      "cinemaName": "Verdi Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "11:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://verdibcn.admit-one.eu/seats/223104/",
-      "pickerUrl": "https://verdibcn.admit-one.eu/seats/223104/",
-      "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
-      "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:51Z"
-    },
-    {
-      "id": "ff353821353690eb",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-045",
-      "cinemaSlug": "multicines-sucre",
-      "cinemaName": "Multicines Sucre",
-      "municipiSlug": "vic",
-      "municipiName": "Vic",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "11:50",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.onlinecinematickets.com/index.php?s=SUCREVIC&p=tickets&perfCode=280779",
-      "pickerUrl": "https://www.sucrecines.com/es/vic/cartellera",
-      "sourceUrl": "https://www.sucrecines.com/es/vic/cartellera",
-      "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:24Z"
-    },
-    {
-      "id": "06a599311d2389e9",
-      "filmSlug": "willow-y-las-guardianas-de-los-cuatro-elementos-en-catala",
-      "filmTitle": "Willow Y Las Guardianas De Los Cuatro Elementos",
-      "cinemaId": "wc-034",
-      "cinemaSlug": "kinepolis-mataro-parc",
-      "cinemaName": "Kinepolis Mataró Parc",
-      "municipiSlug": "mataro",
-      "municipiName": "Mataró",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "11:55",
-      "languageLabel": "Català",
-      "bookingUrl": "https://kinepolis.es/direct-vista-redirect/70099/0/ESMAT/0",
-      "pickerUrl": "https://kinepolis.es/direct-vista-redirect/70099/0/ESMAT/0",
-      "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
-      "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:18Z"
-    },
-    {
-      "id": "65fc915fc6b4c5c1",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-024",
-      "cinemaSlug": "cinesa-diagonal-mar",
-      "cinemaName": "Cinesa Diagonal Mar",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "12:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
-    },
-    {
-      "id": "cfe01c23b649ea58",
-      "filmSlug": "el-gat-amb-barret-en-catala",
-      "filmTitle": "El Gat Amb Barret",
-      "cinemaId": "wc-001",
-      "cinemaSlug": "alhambra",
-      "cinemaName": "Alhambra",
-      "municipiSlug": "la-garriga",
-      "municipiName": "La Garriga",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "12:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinealhambra.com",
-      "pickerUrl": "https://www.cinealhambra.com",
-      "sourceUrl": "https://www.cinealhambra.com",
-      "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:03Z"
-    },
-    {
-      "id": "4d6a13d1569d09c8",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-034",
-      "cinemaSlug": "kinepolis-mataro-parc",
-      "cinemaName": "Kinepolis Mataró Parc",
-      "municipiSlug": "mataro",
-      "municipiName": "Mataró",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "12:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://kinepolis.es/direct-vista-redirect/69740/0/ESMAT/0",
-      "pickerUrl": "https://kinepolis.es/direct-vista-redirect/69740/0/ESMAT/0",
-      "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
-      "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:18Z"
-    },
-    {
-      "id": "f6b30913f83c7dc6",
-      "filmSlug": "sucia-en-catala",
-      "filmTitle": "Sucia",
-      "cinemaId": "wc-086",
-      "cinemaSlug": "screenbox-lleida",
-      "cinemaName": "Screenbox Lleida",
-      "municipiSlug": "lleida",
-      "municipiName": "Lleida",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "12:15",
-      "languageLabel": "VO en català",
-      "bookingUrl": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94736",
-      "pickerUrl": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94736",
-      "sourceUrl": "https://www.screenbox.cat/programacio",
-      "extractorType": "screenbox-mixed",
-      "capturedAt": "2026-11-29T05:31:23Z"
-    },
-    {
-      "id": "6b6a3e4064bc6624",
-      "filmSlug": "cronos-en-catala",
-      "filmTitle": "Cronos",
-      "cinemaId": "wc-051",
-      "cinemaSlug": "ocine-les-gavarres",
-      "cinemaName": "Ocine Les Gavarres",
-      "municipiSlug": "tarragona",
-      "municipiName": "Tarragona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "12:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10592",
-      "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10592",
-      "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/10592?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:50Z"
-    },
-    {
-      "id": "270ed25f75f98196",
-      "filmSlug": "willow-y-las-guardianas-de-los-4-elementos-en-catala",
-      "filmTitle": "Willow Y Las Guardianas De Los 4 Elementos",
-      "cinemaId": "wc-051",
-      "cinemaSlug": "ocine-les-gavarres",
-      "cinemaName": "Ocine Les Gavarres",
-      "municipiSlug": "tarragona",
-      "municipiName": "Tarragona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "12:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11216",
-      "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11216",
-      "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/11216?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:56Z"
-    },
-    {
-      "id": "2ae874442ecfb35d",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-037",
-      "cinemaSlug": "mooby-arenas-de-barcelona",
-      "cinemaName": "Mooby Arenas de Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "12:20",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194856&language=cat&theatre=BAL-ARENAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-11-29T05:30:24Z"
-    },
-    {
-      "id": "c62607b4ca5f36fa",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-023",
-      "cinemaSlug": "cinesa-diagonal",
-      "cinemaName": "Cinesa Diagonal",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "12:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:07Z"
-    },
-    {
-      "id": "55503d3239a1a3b4",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-027",
-      "cinemaSlug": "cinesa-parc-valles",
-      "cinemaName": "Cinesa Parc Vallès",
-      "municipiSlug": "terrassa",
-      "municipiName": "Terrassa",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "12:55",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
-    },
-    {
-      "id": "5241396542a17ab8",
-      "filmSlug": "el-gato-con-sombrero-en-catala",
-      "filmTitle": "El Gato Con Sombrero",
-      "cinemaId": "wc-033",
-      "cinemaSlug": "kinepolis-full-barcelona",
-      "cinemaName": "Kinepolis Full Barcelona",
-      "municipiSlug": "cornella-de-llobregat",
-      "municipiName": "Cornellà de Llobregat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "13:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://kinepolis.es/direct-vista-redirect/260791/0/PFULL/0",
-      "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260791/0/PFULL/0",
-      "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
-      "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
-    },
-    {
-      "id": "573c408c91f8c70a",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-033",
-      "cinemaSlug": "kinepolis-full-barcelona",
-      "cinemaName": "Kinepolis Full Barcelona",
-      "municipiSlug": "cornella-de-llobregat",
-      "municipiName": "Cornellà de Llobregat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "13:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://kinepolis.es/direct-vista-redirect/258986/0/PFULL/0",
-      "pickerUrl": "https://kinepolis.es/direct-vista-redirect/258986/0/PFULL/0",
-      "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
-      "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
-    },
-    {
-      "id": "11de9bb1e029ac10",
-      "filmSlug": "superthings-la-pelicula-en-catala",
-      "filmTitle": "Superthings La Pelicula",
-      "cinemaId": "wc-034",
-      "cinemaSlug": "kinepolis-mataro-parc",
-      "cinemaName": "Kinepolis Mataró Parc",
-      "municipiSlug": "mataro",
-      "municipiName": "Mataró",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "13:45",
-      "languageLabel": "Català",
-      "bookingUrl": "https://kinepolis.es/direct-vista-redirect/70096/0/ESMAT/0",
-      "pickerUrl": "https://kinepolis.es/direct-vista-redirect/70096/0/ESMAT/0",
-      "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
-      "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:18Z"
-    },
-    {
-      "id": "aa3fef6454fa4e4d",
-      "filmSlug": "el-gato-con-sombrero-en-catala",
-      "filmTitle": "El Gato Con Sombrero",
-      "cinemaId": "wc-034",
-      "cinemaSlug": "kinepolis-mataro-parc",
-      "cinemaName": "Kinepolis Mataró Parc",
-      "municipiSlug": "mataro",
-      "municipiName": "Mataró",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "14:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://kinepolis.es/direct-vista-redirect/70083/0/ESMAT/0",
-      "pickerUrl": "https://kinepolis.es/direct-vista-redirect/70083/0/ESMAT/0",
-      "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
-      "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:18Z"
-    },
-    {
-      "id": "c503c34e2b0b3d7b",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-037",
-      "cinemaSlug": "mooby-arenas-de-barcelona",
-      "cinemaName": "Mooby Arenas de Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "15:30",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194815&language=cat&theatre=BAL-ARENAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-11-29T05:30:24Z"
-    },
-    {
-      "id": "a435d285938009da",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-010",
-      "cinemaSlug": "cine-yelmo-premium-sant-cugat",
-      "cinemaName": "Cine Yelmo Premium Sant Cugat",
-      "municipiSlug": "sant-cugat-del-valles",
-      "municipiName": "Sant Cugat del Vallès",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "15:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=premium-sant-cugat-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=premium-sant-cugat-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-11-29T05:30:04Z"
-    },
-    {
-      "id": "5e42bdbe5a7966f7",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-032",
-      "cinemaSlug": "jca-rambla",
-      "cinemaName": "JCA Cinemes Tarragona-Valls",
-      "municipiSlug": "valls",
-      "municipiName": "Valls",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "15:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://jcacinemes-valls.admit-one.eu/?p=tickets&perfCode=153141",
-      "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
-      "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
-      "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:27Z"
-    },
-    {
-      "id": "5d4aaeddc5f1e20a",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-011",
-      "cinemaSlug": "cine-yelmo-westfield-la-maquinista",
-      "cinemaName": "Cine Yelmo Westfield La Maquinista",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "15:50",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-11-29T05:30:06Z"
-    },
-    {
-      "id": "1f98c504c640d18c",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-009",
-      "cinemaSlug": "cine-yelmo-premium-castelldefels",
-      "cinemaName": "Cine Yelmo Premium Castelldefels",
-      "municipiSlug": "castelldefels",
-      "municipiName": "Castelldefels",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "15:50",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=premium-castelldefels-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=premium-castelldefels-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-11-29T05:30:06Z"
-    },
-    {
-      "id": "b4d876337ba03a8e",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-006",
-      "cinemaSlug": "cine-yelmo-abrera",
-      "cinemaName": "Cine Yelmo Abrera",
-      "municipiSlug": "abrera",
-      "municipiName": "Abrera",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "15:55",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=abrera-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=abrera-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-11-29T05:30:05Z"
-    },
-    {
-      "id": "f9d92d2af1ea0b98",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-007",
-      "cinemaSlug": "cine-yelmo-baricentro",
-      "cinemaName": "Cine Yelmo Baricentro",
-      "municipiSlug": "barbera-del-valles",
-      "municipiName": "Barberà del Vallès",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=baricentro-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=baricentro-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-11-29T05:30:05Z"
-    },
-    {
-      "id": "1ab01478ce6da09d",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-065",
-      "cinemaSlug": "verdi-barcelona",
-      "cinemaName": "Verdi Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://verdibcn.admit-one.eu/seats/222923/",
-      "pickerUrl": "https://verdibcn.admit-one.eu/seats/222923/",
-      "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
-      "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:51Z"
-    },
-    {
-      "id": "963b88ac6e616ea5",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-049",
-      "cinemaSlug": "ocine-girona",
-      "cinemaName": "Ocine Girona",
-      "municipiSlug": "girona",
-      "municipiName": "Girona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/10900",
-      "pickerUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/10900",
-      "sourceUrl": "https://tickets.ocinegirona.es/api/v1/pelicula/10900?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:29Z"
-    },
-    {
-      "id": "c7544ca8e208367e",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-008",
-      "cinemaSlug": "cine-yelmo-parc-central",
-      "cinemaName": "Cine Yelmo Parc Central",
-      "municipiSlug": "tarragona",
-      "municipiName": "Tarragona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=parc-central-tarragona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=parc-central-tarragona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-11-29T05:30:05Z"
-    },
-    {
-      "id": "a968dd284ced0578",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-051",
-      "cinemaSlug": "ocine-les-gavarres",
-      "cinemaName": "Ocine Les Gavarres",
-      "municipiSlug": "tarragona",
-      "municipiName": "Tarragona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10900",
-      "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10900",
-      "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/10900?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:52Z"
-    },
-    {
-      "id": "950e986a27a9141e",
-      "filmSlug": "willow-y-las-guardianas-de-los-4-elementos-en-catala",
-      "filmTitle": "Willow Y Las Guardianas De Los 4 Elementos",
-      "cinemaId": "wc-059",
-      "cinemaSlug": "odeon-multicines-vilanova",
-      "cinemaName": "Odeon Multicines Vilanova",
-      "municipiSlug": "vilanova-i-la-geltru",
-      "municipiName": "Vilanova i la Geltrú",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:00",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://odeonmulticines.com/odeon-vilanova/sesion?pid=2599809&sesion=81152",
-      "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/willow-y-las-guardianas-de-los-4-elementos",
-      "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/willow-y-las-guardianas-de-los-4-elementos",
-      "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:46Z"
-    },
-    {
-      "id": "e37d36c653cc3a29",
-      "filmSlug": "el-gat-amb-barret-en-catala",
-      "filmTitle": "El Gat Amb Barret",
-      "cinemaId": "wc-084",
-      "cinemaSlug": "cinebaix",
-      "cinemaName": "CineBaix",
-      "municipiSlug": "sant-feliu-de-llobregat",
-      "municipiName": "Sant Feliu de Llobregat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:15",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://cinebaixtaquilla81.com/",
-      "pickerUrl": "https://cinebaixtaquilla81.com/",
-      "sourceUrl": "https://cinebaix.com",
-      "extractorType": "cinebaix-html",
-      "capturedAt": "2026-11-29T05:31:21Z"
-    },
-    {
-      "id": "4e82c7835a261d29",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-030",
-      "cinemaSlug": "jca-cinemes-alpicat",
-      "cinemaName": "JCA Cinemes Alpicat",
-      "municipiSlug": "alpicat",
-      "municipiName": "Alpicat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://jcacinemes-alpicat.admit-one.eu/?p=tickets&perfCode=312449",
-      "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
-      "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
-      "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:28Z"
-    },
-    {
-      "id": "3fb974902d66a948",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-023",
-      "cinemaSlug": "cinesa-diagonal",
-      "cinemaName": "Cinesa Diagonal",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:07Z"
-    },
-    {
-      "id": "1664b10f339d38c1",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-028",
-      "cinemaSlug": "cinesa-som-multiespai",
-      "cinemaName": "Cinesa Som Multiespai",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
-    },
-    {
-      "id": "4c768b16ea2ae1b1",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-033",
-      "cinemaSlug": "kinepolis-full-barcelona",
-      "cinemaName": "Kinepolis Full Barcelona",
-      "municipiSlug": "cornella-de-llobregat",
-      "municipiName": "Cornellà de Llobregat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://kinepolis.es/direct-vista-redirect/258983/0/PFULL/0",
-      "pickerUrl": "https://kinepolis.es/direct-vista-redirect/258983/0/PFULL/0",
-      "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
-      "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
-    },
-    {
-      "id": "f92ad3bdea62da3b",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri Benvinguts A Hexe",
-      "cinemaId": "wc-022",
-      "cinemaSlug": "cines-imperial",
-      "cinemaName": "Cines Imperial",
-      "municipiSlug": "sabadell",
-      "municipiName": "Sabadell",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
-      "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
-      "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:30:06Z"
-    },
-    {
-      "id": "a49c91788e6cc54e",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri Benvinguts A Hexe",
-      "cinemaId": "wc-084",
-      "cinemaSlug": "cinebaix",
-      "cinemaName": "CineBaix",
-      "municipiSlug": "sant-feliu-de-llobregat",
-      "municipiName": "Sant Feliu de Llobregat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:30",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://cinebaixtaquilla81.com/",
-      "pickerUrl": "https://cinebaixtaquilla81.com/",
-      "sourceUrl": "https://cinebaix.com",
-      "extractorType": "cinebaix-html",
-      "capturedAt": "2026-11-29T05:31:21Z"
-    },
-    {
-      "id": "2cdb013f8ce9d59c",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-027",
-      "cinemaSlug": "cinesa-parc-valles",
-      "cinemaName": "Cinesa Parc Vallès",
-      "municipiSlug": "terrassa",
-      "municipiName": "Terrassa",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
-    },
-    {
-      "id": "05828382347117c4",
-      "filmSlug": "el-gato-con-sombrero-en-catala",
-      "filmTitle": "El Gato Con Sombrero",
-      "cinemaId": "wc-033",
-      "cinemaSlug": "kinepolis-full-barcelona",
-      "cinemaName": "Kinepolis Full Barcelona",
-      "municipiSlug": "cornella-de-llobregat",
-      "municipiName": "Cornellà de Llobregat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:45",
-      "languageLabel": "Català",
-      "bookingUrl": "https://kinepolis.es/direct-vista-redirect/260165/0/PFULL/0",
-      "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260165/0/PFULL/0",
-      "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
-      "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
-    },
-    {
-      "id": "db2ffc4b1dcaf5d8",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-059",
-      "cinemaSlug": "odeon-multicines-vilanova",
-      "cinemaName": "Odeon Multicines Vilanova",
-      "municipiSlug": "vilanova-i-la-geltru",
-      "municipiName": "Vilanova i la Geltrú",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "16:50",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://odeonmulticines.com/odeon-vilanova/sesion?pid=2592818&sesion=81004",
-      "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/hechizo-bienvenidos-a-hexe",
-      "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/hechizo-bienvenidos-a-hexe",
-      "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:41Z"
-    },
-    {
-      "id": "3bd92e6d8f2017c5",
-      "filmSlug": "la-oveja-shaun-mision-calabaza-en-catala",
-      "filmTitle": "La Oveja Shaun Mision Calabaza",
-      "cinemaId": "wc-076",
-      "cinemaSlug": "cinema-casal",
-      "cinemaName": "Cinema Casal",
-      "municipiSlug": "agramunt",
-      "municipiName": "Agramunt",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://circusa.com/ca/agramunt/",
-      "pickerUrl": "https://circusa.com/ca/agramunt/",
-      "sourceUrl": "https://circusa.com/ca/agramunt/",
-      "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-11-29T05:31:14Z"
-    },
-    {
-      "id": "f7a10365ecbecf35",
-      "filmSlug": "ernest-i-celestine-contes-d-hivern-en-catala",
-      "filmTitle": "Ernest I Celestine Contes D Hivern",
-      "cinemaId": "wc-097",
-      "cinemaSlug": "filmoteca-de-catalunya",
-      "cinemaName": "Filmoteca de Catalunya",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:00",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=959&codiCicle=102",
-      "pickerUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=959&codiCicle=102",
-      "sourceUrl": "https://www.filmoteca.cat/web/ca/film/ernest-i-celestine-contes-dhivern-0",
-      "extractorType": "filmoteca-html",
-      "capturedAt": "2026-11-29T05:31:39Z"
-    },
-    {
-      "id": "1d8c6d5b656eb24d",
-      "filmSlug": "redempcio-en-catala",
-      "filmTitle": "Redempcio",
-      "cinemaId": "wc-078",
-      "cinemaSlug": "teatre-cinema-armengol",
-      "cinemaName": "Teatre-Cinema Armengol",
-      "municipiSlug": "bellpuig",
-      "municipiName": "Bellpuig",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://circusa.com/ca/bellpuig/",
-      "pickerUrl": "https://circusa.com/ca/bellpuig/",
-      "sourceUrl": "https://circusa.com/ca/bellpuig/",
-      "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-11-29T05:31:19Z"
-    },
-    {
-      "id": "77900d72a6ceb8a8",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-053",
-      "cinemaSlug": "ocine-platja-daro",
-      "cinemaName": "Ocine Platja d'Aro",
-      "municipiSlug": "castell-daro-platja-daro-i-sagaro",
-      "municipiName": "Castell d'Aro, Platja d'Aro i s'Agaró",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/10900",
-      "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/10900",
-      "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/10900?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:33Z"
-    },
-    {
-      "id": "3eb1b75c11cf7066",
-      "filmSlug": "willow-i-les-guardianes-dels-quatre-elements-en-catala",
-      "filmTitle": "Willow I Les Guardianes Dels Quatre Elements",
-      "cinemaId": "wc-083",
-      "cinemaSlug": "cinema-casal-montblanqui",
-      "cinemaName": "Cinema Casal Montblanqui",
-      "municipiSlug": "montblanc",
-      "municipiName": "Montblanc",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://circusa.com/ca/montblanc/",
-      "pickerUrl": "https://circusa.com/ca/montblanc/",
-      "sourceUrl": "https://circusa.com/ca/montblanc/",
-      "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-11-29T05:31:32Z"
-    },
-    {
-      "id": "67a9ef5ebab9e2f6",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri Benvinguts A Hexe",
-      "cinemaId": "wc-088",
-      "cinemaSlug": "cines-olot",
-      "cinemaName": "Cines Olot",
-      "municipiSlug": "olot",
-      "municipiName": "Olot",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4607",
-      "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4607",
-      "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:31:26Z"
-    },
-    {
-      "id": "1999e01138e77c61",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-055",
-      "cinemaSlug": "ocine-roquetes",
-      "cinemaName": "Ocine Roquetes",
-      "municipiSlug": "roquetes",
-      "municipiName": "Roquetes",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocineroquetes.es/?idioma=ca#/DetallPelicula/10900",
-      "pickerUrl": "https://tickets.ocineroquetes.es/?idioma=ca#/DetallPelicula/10900",
-      "sourceUrl": "https://tickets.ocineroquetes.es/api/v1/pelicula/10900?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:34Z"
-    },
-    {
-      "id": "abbd39b8d30fe641",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-058",
-      "cinemaSlug": "odeon-multicines-girona",
-      "cinemaName": "Odeon Multicines Girona",
-      "municipiSlug": "salt",
-      "municipiName": "Salt",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:00",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://odeonmulticines.com/odeon-girona/sesion?pid=2592818&sesion=86002",
-      "pickerUrl": "https://odeonmulticines.com/odeon-girona/producto/hechizo-bienvenidos-a-hexe",
-      "sourceUrl": "https://odeonmulticines.com/odeon-girona/producto/hechizo-bienvenidos-a-hexe",
-      "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:41Z"
-    },
-    {
-      "id": "0752fc090b908371",
-      "filmSlug": "el-gat-amb-barret-en-catala",
-      "filmTitle": "El Gat Amb Barret",
-      "cinemaId": "wc-095",
-      "cinemaSlug": "cinema-montgri",
-      "cinemaName": "Cinema Montgrí",
-      "municipiSlug": "torroella-de-montgri",
-      "municipiName": "Torroella de Montgrí",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cinemamontgri.cat/el-gato-con-sombrero/",
-      "pickerUrl": "https://cinemamontgri.cat/el-gato-con-sombrero/",
-      "sourceUrl": "https://cinemamontgri.cat/programacio/",
-      "extractorType": "cinema-montgri-html",
-      "capturedAt": "2026-11-29T05:31:32Z"
-    },
-    {
-      "id": "9da4ca50c705e8ee",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri Benvinguts A Hexe",
-      "cinemaId": "wc-018",
-      "cinemaSlug": "cinemes-majestic",
-      "cinemaName": "Cinemes Majestic",
-      "municipiSlug": "tarrega",
-      "municipiName": "Tàrrega",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.reservaentradas.com/sesiones/lleida/cinemesmajestic/hechizo-bienvenidos-a-hexe/1626/",
-      "pickerUrl": "https://circusa.com/ca/tarrega/",
-      "sourceUrl": "https://circusa.com/ca/tarrega/",
-      "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-11-29T05:30:07Z"
-    },
-    {
-      "id": "b6a11d05c7534066",
-      "filmSlug": "el-gato-con-sombrero-en-catala",
-      "filmTitle": "El Gato Con Sombrero",
-      "cinemaId": "wc-051",
-      "cinemaSlug": "ocine-les-gavarres",
-      "cinemaName": "Ocine Les Gavarres",
-      "municipiSlug": "tarragona",
-      "municipiName": "Tarragona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10863",
-      "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10863",
-      "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/10863?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:51Z"
-    },
-    {
-      "id": "353ed9b9148afa52",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-032",
-      "cinemaSlug": "jca-rambla",
-      "cinemaName": "JCA Cinemes Tarragona-Valls",
-      "municipiSlug": "valls",
-      "municipiName": "Valls",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:20",
-      "languageLabel": "Català",
-      "bookingUrl": "https://jcacinemes-valls.admit-one.eu/?p=tickets&perfCode=153140",
-      "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
-      "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
-      "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:27Z"
-    },
-    {
-      "id": "29f3607a789b87b7",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-034",
-      "cinemaSlug": "kinepolis-mataro-parc",
-      "cinemaName": "Kinepolis Mataró Parc",
-      "municipiSlug": "mataro",
-      "municipiName": "Mataró",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://kinepolis.es/direct-vista-redirect/69741/0/ESMAT/0",
-      "pickerUrl": "https://kinepolis.es/direct-vista-redirect/69741/0/ESMAT/0",
-      "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
-      "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:18Z"
-    },
-    {
-      "id": "9f186f120175ba89",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-045",
-      "cinemaSlug": "multicines-sucre",
-      "cinemaName": "Multicines Sucre",
-      "municipiSlug": "vic",
-      "municipiName": "Vic",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "17:35",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.onlinecinematickets.com/index.php?s=SUCREVIC&p=tickets&perfCode=280766",
-      "pickerUrl": "https://www.sucrecines.com/es/vic/cartellera",
-      "sourceUrl": "https://www.sucrecines.com/es/vic/cartellera",
-      "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:24Z"
-    },
-    {
-      "id": "e8f1ccc103385b70",
-      "filmSlug": "la-invasio-dels-barbars-en-catala",
-      "filmTitle": "La Invasio Dels Barbars",
-      "cinemaId": "wc-020",
-      "cinemaSlug": "cinemes-texas",
-      "cinemaName": "Cinemes Texas",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "18:00",
-      "languageLabel": "VO en català",
-      "bookingUrl": "https://espaitexas.koobin.cat/ca/la-invasio-dels-barbars-vo-20261129-0000",
-      "pickerUrl": "https://espaitexas.koobin.cat/ca/la-invasio-dels-barbars-vo-20261129-0000",
-      "sourceUrl": "https://espaitexas.cat",
-      "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:06Z"
-    },
-    {
-      "id": "d59d6031d0d04611",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-029",
-      "cinemaSlug": "filmax-gran-via",
-      "cinemaName": "Filmax Gran Via",
-      "municipiSlug": "lhospitalet-de-llobregat",
-      "municipiName": "L'Hospitalet de Llobregat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "18:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://filmax.admit-one.eu/?p=tickets&perfCode=223228",
-      "pickerUrl": "https://www.cinesfilmax.com/cartelera",
-      "sourceUrl": "https://www.cinesfilmax.com/cartelera",
-      "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:14Z"
-    },
-    {
-      "id": "92b1d93bf7db27b2",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-024",
-      "cinemaSlug": "cinesa-diagonal-mar",
-      "cinemaName": "Cinesa Diagonal Mar",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "18:05",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
-    },
-    {
-      "id": "3d5d9610d1a12d24",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-037",
-      "cinemaSlug": "mooby-arenas-de-barcelona",
-      "cinemaName": "Mooby Arenas de Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "18:30",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194838&language=cat&theatre=BAL-ARENAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-11-29T05:30:24Z"
-    },
-    {
-      "id": "b37658feef686889",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri Benvinguts A Hexe",
-      "cinemaId": "wc-084",
-      "cinemaSlug": "cinebaix",
-      "cinemaName": "CineBaix",
-      "municipiSlug": "sant-feliu-de-llobregat",
-      "municipiName": "Sant Feliu de Llobregat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "18:45",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://cinebaixtaquilla81.com/",
-      "pickerUrl": "https://cinebaixtaquilla81.com/",
-      "sourceUrl": "https://cinebaix.com",
-      "extractorType": "cinebaix-html",
-      "capturedAt": "2026-11-29T05:31:21Z"
-    },
-    {
-      "id": "316f07cba01c9e00",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-030",
-      "cinemaSlug": "jca-cinemes-alpicat",
-      "cinemaName": "JCA Cinemes Alpicat",
-      "municipiSlug": "alpicat",
-      "municipiName": "Alpicat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "18:50",
-      "languageLabel": "Català",
-      "bookingUrl": "https://jcacinemes-alpicat.admit-one.eu/?p=tickets&perfCode=312450",
-      "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
-      "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
-      "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:28Z"
-    },
-    {
-      "id": "3f1cbd8de823363f",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-033",
-      "cinemaSlug": "kinepolis-full-barcelona",
-      "cinemaName": "Kinepolis Full Barcelona",
-      "municipiSlug": "cornella-de-llobregat",
-      "municipiName": "Cornellà de Llobregat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "19:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://kinepolis.es/direct-vista-redirect/258984/0/PFULL/0",
-      "pickerUrl": "https://kinepolis.es/direct-vista-redirect/258984/0/PFULL/0",
-      "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
-      "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
-    },
-    {
-      "id": "ef1db4902cb4fd49",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri Benvinguts A Hexe",
-      "cinemaId": "wc-088",
-      "cinemaSlug": "cines-olot",
-      "cinemaName": "Cines Olot",
-      "municipiSlug": "olot",
-      "municipiName": "Olot",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "19:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4607",
-      "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4607",
-      "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:31:26Z"
-    },
-    {
-      "id": "befdb9ea79099419",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri Benvinguts A Hexe",
-      "cinemaId": "wc-022",
-      "cinemaSlug": "cines-imperial",
-      "cinemaName": "Cines Imperial",
-      "municipiSlug": "sabadell",
-      "municipiName": "Sabadell",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "19:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
-      "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
-      "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:30:06Z"
-    },
-    {
-      "id": "10be52a5e0f99a40",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-023",
-      "cinemaSlug": "cinesa-diagonal",
-      "cinemaName": "Cinesa Diagonal",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "19:05",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:07Z"
-    },
-    {
-      "id": "c71c921088ec568e",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-028",
-      "cinemaSlug": "cinesa-som-multiespai",
-      "cinemaName": "Cinesa Som Multiespai",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "19:05",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
-    },
-    {
-      "id": "bc56617b2dbeb19d",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-027",
-      "cinemaSlug": "cinesa-parc-valles",
-      "cinemaName": "Cinesa Parc Vallès",
-      "municipiSlug": "terrassa",
-      "municipiName": "Terrassa",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "19:05",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
-    },
-    {
-      "id": "83f933ddc97cd8e2",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-032",
-      "cinemaSlug": "jca-rambla",
-      "cinemaName": "JCA Cinemes Tarragona-Valls",
-      "municipiSlug": "valls",
-      "municipiName": "Valls",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "19:10",
-      "languageLabel": "Català",
-      "bookingUrl": "https://jcacinemes-valls.admit-one.eu/?p=tickets&perfCode=153139",
-      "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
-      "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
-      "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:27Z"
-    },
-    {
-      "id": "8e3c54f7c08fbc16",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-045",
-      "cinemaSlug": "multicines-sucre",
-      "cinemaName": "Multicines Sucre",
-      "municipiSlug": "vic",
-      "municipiName": "Vic",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "20:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.onlinecinematickets.com/index.php?s=SUCREVIC&p=tickets&perfCode=280767",
-      "pickerUrl": "https://www.sucrecines.com/es/vic/cartellera",
-      "sourceUrl": "https://www.sucrecines.com/es/vic/cartellera",
-      "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:24Z"
-    },
-    {
-      "id": "7ca9073c0eac2749",
-      "filmSlug": "redencion-en-catala",
-      "filmTitle": "Redencion",
-      "cinemaId": "wc-002",
-      "cinemaSlug": "amposta-cinemes",
-      "cinemaName": "Amposta Cinemes",
-      "municipiSlug": "amposta",
-      "municipiName": "Amposta",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "20:30",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://www.compraentradas.com/Sesion/55/cinemes-amposta-11-sales/redencion/215144/1",
-      "pickerUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16776/redencion",
-      "sourceUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16776/redencion",
-      "extractorType": "ticketing-compraentradas",
-      "capturedAt": "2026-11-29T05:30:02Z"
-    },
-    {
-      "id": "c265f7ec704070a0",
-      "filmSlug": "11-en-catala",
-      "filmTitle": "11",
-      "cinemaId": "wc-020",
-      "cinemaSlug": "cinemes-texas",
-      "cinemaName": "Cinemes Texas",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "20:30",
-      "languageLabel": "VO en català",
-      "bookingUrl": "https://espaitexas.koobin.cat/ca/11-vo-20261129-2030",
-      "pickerUrl": "https://espaitexas.koobin.cat/ca/11-vo-20261129-2030",
-      "sourceUrl": "https://espaitexas.cat",
-      "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:06Z"
-    },
-    {
-      "id": "90be4be08751e269",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-024",
-      "cinemaSlug": "cinesa-diagonal-mar",
-      "cinemaName": "Cinesa Diagonal Mar",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "20:40",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
-    },
-    {
-      "id": "120481fecb4a30c1",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri Benvinguts A Hexe",
-      "cinemaId": "wc-084",
-      "cinemaSlug": "cinebaix",
-      "cinemaName": "CineBaix",
-      "municipiSlug": "sant-feliu-de-llobregat",
-      "municipiName": "Sant Feliu de Llobregat",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "21:00",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://cinebaixtaquilla81.com/",
-      "pickerUrl": "https://cinebaixtaquilla81.com/",
-      "sourceUrl": "https://cinebaix.com",
-      "extractorType": "cinebaix-html",
-      "capturedAt": "2026-11-29T05:31:21Z"
-    },
-    {
-      "id": "46d98a1c34cce0bf",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-027",
-      "cinemaSlug": "cinesa-parc-valles",
-      "cinemaName": "Cinesa Parc Vallès",
-      "municipiSlug": "terrassa",
-      "municipiName": "Terrassa",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "21:35",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
-    },
-    {
-      "id": "6c48919f51f6b345",
-      "filmSlug": "sanguine-en-catala",
-      "filmTitle": "Sanguine",
-      "cinemaId": "wc-059",
-      "cinemaSlug": "odeon-multicines-vilanova",
-      "cinemaName": "Odeon Multicines Vilanova",
-      "municipiSlug": "vilanova-i-la-geltru",
-      "municipiName": "Vilanova i la Geltrú",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "21:45",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://odeonmulticines.com/odeon-vilanova/sesion?pid=2614089&sesion=80912",
-      "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/sanguine",
-      "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/sanguine",
-      "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:40Z"
-    },
-    {
-      "id": "f76522c04378119c",
-      "filmSlug": "sanguine-en-catala",
-      "filmTitle": "Sanguine",
-      "cinemaId": "wc-058",
-      "cinemaSlug": "odeon-multicines-girona",
-      "cinemaName": "Odeon Multicines Girona",
-      "municipiSlug": "salt",
-      "municipiName": "Salt",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "22:00",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://odeonmulticines.com/odeon-girona/sesion?pid=2614089&sesion=86034",
-      "pickerUrl": "https://odeonmulticines.com/odeon-girona/producto/sanguine",
-      "sourceUrl": "https://odeonmulticines.com/odeon-girona/producto/sanguine",
-      "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:39Z"
-    },
-    {
-      "id": "7f896d9c4b090b9d",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-023",
-      "cinemaSlug": "cinesa-diagonal",
-      "cinemaName": "Cinesa Diagonal",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "22:10",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:07Z"
-    },
-    {
-      "id": "3afd959889e73b90",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-024",
-      "cinemaSlug": "cinesa-diagonal-mar",
-      "cinemaName": "Cinesa Diagonal Mar",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "22:20",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
-    },
-    {
-      "id": "a7e19e22fab4e2b5",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-028",
-      "cinemaSlug": "cinesa-som-multiespai",
-      "cinemaName": "Cinesa Som Multiespai",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "22:20",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
-    },
-    {
-      "id": "bc1ebd0fb9a4896d",
-      "filmSlug": "sanguine-en-catala",
-      "filmTitle": "Sanguine",
-      "cinemaId": "wc-027",
-      "cinemaSlug": "cinesa-parc-valles",
-      "cinemaName": "Cinesa Parc Vallès",
-      "municipiSlug": "terrassa",
-      "municipiName": "Terrassa",
-      "sessionDate": "2026-11-29",
-      "sessionTime": "22:50",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:23Z"
-    },
     {
       "id": "f52205a64f61bd20",
       "filmSlug": "sucia-en-catala",
@@ -2497,7 +908,7 @@
       "pickerUrl": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94737",
       "sourceUrl": "https://www.screenbox.cat/programacio",
       "extractorType": "screenbox-mixed",
-      "capturedAt": "2026-11-29T05:31:23Z"
+      "capturedAt": "2026-11-30T05:31:12Z"
     },
     {
       "id": "d014c39357a4525f",
@@ -2515,7 +926,7 @@
       "pickerUrl": "https://www.cinemamalda.com/redencion/",
       "sourceUrl": "https://www.cinemamalda.com",
       "extractorType": "malda-html",
-      "capturedAt": "2026-11-29T05:30:05Z"
+      "capturedAt": "2026-11-30T05:30:06Z"
     },
     {
       "id": "c8e8df386efbcc86",
@@ -2533,7 +944,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:06Z"
     },
     {
       "id": "29e24e6beeeb8c95",
@@ -2551,7 +962,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/cronos-vo-20261130-1600",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:06Z"
     },
     {
       "id": "216fac778077ee75",
@@ -2569,7 +980,7 @@
       "pickerUrl": "https://verdibcn.admit-one.eu/seats/222953/",
       "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:51Z"
+      "capturedAt": "2026-11-30T05:30:42Z"
     },
     {
       "id": "2cab08df9f73bf36",
@@ -2587,7 +998,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260582/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "4877c190644b3517",
@@ -2605,7 +1016,7 @@
       "pickerUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocinegirona.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:29Z"
+      "capturedAt": "2026-11-30T05:30:25Z"
     },
     {
       "id": "a1d324d77a68eedb",
@@ -2623,7 +1034,7 @@
       "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:52Z"
+      "capturedAt": "2026-11-30T05:30:50Z"
     },
     {
       "id": "695d6b47f4525b74",
@@ -2641,7 +1052,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/willow-y-las-guardianas-de-los-4-elementos",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/willow-y-las-guardianas-de-los-4-elementos",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:46Z"
+      "capturedAt": "2026-11-30T05:30:45Z"
     },
     {
       "id": "f7ab5429fae8542b",
@@ -2659,7 +1070,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/la-violinista-vo-20261130-1615",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:07Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "8e8218de04845348",
@@ -2677,7 +1088,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:28Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "58884136045df0c4",
@@ -2695,7 +1106,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:07Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "fd368ce13757247e",
@@ -2713,7 +1124,7 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "5bd776771de64e1a",
@@ -2731,7 +1142,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "5fc56a3dbc696417",
@@ -2749,7 +1160,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/hechizo-bienvenidos-a-hexe",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/hechizo-bienvenidos-a-hexe",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:41Z"
+      "capturedAt": "2026-11-30T05:30:40Z"
     },
     {
       "id": "71fa5f60ffe5ee9d",
@@ -2767,7 +1178,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/70121/0/ESMAT/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:18Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "d5d1c2f3aeef27df",
@@ -2785,7 +1196,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "e7484bf0a86fb419",
@@ -2803,7 +1214,7 @@
       "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:33Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "a8051e6437ebb907",
@@ -2821,7 +1232,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260587/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "9affa3c30b010026",
@@ -2839,7 +1250,7 @@
       "pickerUrl": "https://www.cinesfilmax.com/cartelera",
       "sourceUrl": "https://www.cinesfilmax.com/cartelera",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:14Z"
     },
     {
       "id": "f7bb92732bcec62d",
@@ -2857,7 +1268,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/70201/0/ESMAT/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:18Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "cbc99fc9d02b71cb",
@@ -2875,7 +1286,7 @@
       "pickerUrl": "https://tickets.ocineroquetes.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocineroquetes.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:34Z"
+      "capturedAt": "2026-11-30T05:30:34Z"
     },
     {
       "id": "4cfb8a9e65ee75e3",
@@ -2893,7 +1304,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-girona/producto/hechizo-bienvenidos-a-hexe",
       "sourceUrl": "https://odeonmulticines.com/odeon-girona/producto/hechizo-bienvenidos-a-hexe",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:41Z"
+      "capturedAt": "2026-11-30T05:30:40Z"
     },
     {
       "id": "970427444776295f",
@@ -2911,7 +1322,7 @@
       "pickerUrl": "https://cinebaixtaquilla81.com/",
       "sourceUrl": "https://cinebaix.com",
       "extractorType": "cinebaix-html",
-      "capturedAt": "2026-11-29T05:31:21Z"
+      "capturedAt": "2026-11-30T05:31:11Z"
     },
     {
       "id": "7a8af3556d09c2a2",
@@ -2929,7 +1340,7 @@
       "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10863",
       "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/10863?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:51Z"
+      "capturedAt": "2026-11-30T05:30:49Z"
     },
     {
       "id": "88d542ad0cf686c0",
@@ -2947,7 +1358,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:12Z"
     },
     {
       "id": "406f2e738f45aebd",
@@ -2965,7 +1376,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-11-29T05:30:24Z"
+      "capturedAt": "2026-11-30T05:30:19Z"
     },
     {
       "id": "8343be1ab5d42049",
@@ -2983,7 +1394,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:28Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "4f973dbafc6f1312",
@@ -3001,7 +1412,7 @@
       "pickerUrl": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94671",
       "sourceUrl": "https://www.screenbox.cat/programacio",
       "extractorType": "screenbox-mixed",
-      "capturedAt": "2026-11-29T05:31:23Z"
+      "capturedAt": "2026-11-30T05:31:12Z"
     },
     {
       "id": "7220babaa1f12efa",
@@ -3019,7 +1430,7 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "f81bc7c788fa0b1e",
@@ -3037,7 +1448,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:07Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "16a05417e6ceb4cd",
@@ -3055,7 +1466,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "a203aefe864c06db",
@@ -3073,7 +1484,7 @@
       "pickerUrl": "https://cinebaixtaquilla81.com/",
       "sourceUrl": "https://cinebaix.com",
       "extractorType": "cinebaix-html",
-      "capturedAt": "2026-11-29T05:31:21Z"
+      "capturedAt": "2026-11-30T05:31:11Z"
     },
     {
       "id": "3f41c4ede8924463",
@@ -3091,7 +1502,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260586/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "6b48e25eac68e0b9",
@@ -3109,7 +1520,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "1e54b8c866e980e8",
@@ -3127,7 +1538,7 @@
       "pickerUrl": "https://www.sucrecines.com/es/vic/cartellera",
       "sourceUrl": "https://www.sucrecines.com/es/vic/cartellera",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:24Z"
+      "capturedAt": "2026-11-30T05:30:19Z"
     },
     {
       "id": "5fdc5483ff8dac4c",
@@ -3145,7 +1556,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-girona/producto/redencion",
       "sourceUrl": "https://odeonmulticines.com/odeon-girona/producto/redencion",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:38Z"
+      "capturedAt": "2026-11-30T05:30:38Z"
     },
     {
       "id": "2560dedb17f1d173",
@@ -3163,7 +1574,7 @@
       "pickerUrl": "https://circusa.com/ca/tarrega/",
       "sourceUrl": "https://circusa.com/ca/tarrega/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-11-29T05:30:07Z"
+      "capturedAt": "2026-11-30T05:30:10Z"
     },
     {
       "id": "9bc37b01a8364af3",
@@ -3181,7 +1592,7 @@
       "pickerUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16776/redencion",
       "sourceUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16776/redencion",
       "extractorType": "ticketing-compraentradas",
-      "capturedAt": "2026-11-29T05:30:03Z"
+      "capturedAt": "2026-11-30T05:30:03Z"
     },
     {
       "id": "3cafa407d7d98f01",
@@ -3199,7 +1610,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:12Z"
     },
     {
       "id": "9a09071c3809d216",
@@ -3217,7 +1628,7 @@
       "pickerUrl": "https://circusa.com/ca/mollerussa/",
       "sourceUrl": "https://circusa.com/ca/mollerussa/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-11-29T05:31:22Z"
+      "capturedAt": "2026-11-30T05:31:10Z"
     },
     {
       "id": "dd56f87d4a8f3073",
@@ -3235,7 +1646,7 @@
       "pickerUrl": "https://cinebaixtaquilla81.com/",
       "sourceUrl": "https://cinebaix.com",
       "extractorType": "cinebaix-html",
-      "capturedAt": "2026-11-29T05:31:21Z"
+      "capturedAt": "2026-11-30T05:31:11Z"
     },
     {
       "id": "819591852bd345c8",
@@ -3253,7 +1664,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "277b4fe7f19bd44f",
@@ -3271,7 +1682,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/redencion",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/redencion",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:39Z"
+      "capturedAt": "2026-11-30T05:30:38Z"
     },
     {
       "id": "8550b510b1fac562",
@@ -3289,7 +1700,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/sanguine",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/sanguine",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:40Z"
+      "capturedAt": "2026-11-30T05:30:39Z"
     },
     {
       "id": "29cd6c484fa4cc6d",
@@ -3307,7 +1718,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-girona/producto/sanguine",
       "sourceUrl": "https://odeonmulticines.com/odeon-girona/producto/sanguine",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:39Z"
+      "capturedAt": "2026-11-30T05:30:39Z"
     },
     {
       "id": "a7ad2909b73189a0",
@@ -3325,7 +1736,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:07Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "04e821d67744d7b1",
@@ -3343,7 +1754,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "a63e66b14223196a",
@@ -3361,7 +1772,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:12Z"
     },
     {
       "id": "fe803f0a5946ec53",
@@ -3379,7 +1790,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:06Z"
     },
     {
       "id": "0f7ffd65592b8ac7",
@@ -3397,7 +1808,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/la-invasio-dels-barbars-vo-20261201-1600",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:07Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "aec880e1569ecfca",
@@ -3415,7 +1826,7 @@
       "pickerUrl": "https://verdibcn.admit-one.eu/seats/223053/",
       "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:51Z"
+      "capturedAt": "2026-11-30T05:30:42Z"
     },
     {
       "id": "5352415396e502cb",
@@ -3433,7 +1844,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260593/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "62f329ad52c71d5d",
@@ -3451,7 +1862,7 @@
       "pickerUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocinegirona.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:29Z"
+      "capturedAt": "2026-11-30T05:30:25Z"
     },
     {
       "id": "d29fe07cea818d94",
@@ -3469,7 +1880,7 @@
       "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:52Z"
+      "capturedAt": "2026-11-30T05:30:50Z"
     },
     {
       "id": "77f03d035d74c85f",
@@ -3487,7 +1898,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/willow-y-las-guardianas-de-los-4-elementos",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/willow-y-las-guardianas-de-los-4-elementos",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:46Z"
+      "capturedAt": "2026-11-30T05:30:45Z"
     },
     {
       "id": "2cd0e64cf8eb000c",
@@ -3505,7 +1916,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:28Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "f589969aef508e00",
@@ -3523,7 +1934,7 @@
       "pickerUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "sourceUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "5e7ad7338d653b09",
@@ -3541,7 +1952,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:07Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "04ce8ad534d38d11",
@@ -3559,7 +1970,7 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "49e9208d15b1a5fc",
@@ -3577,7 +1988,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "0dad8aa3dec9d256",
@@ -3595,7 +2006,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/hechizo-bienvenidos-a-hexe",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/hechizo-bienvenidos-a-hexe",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:41Z"
+      "capturedAt": "2026-11-30T05:30:40Z"
     },
     {
       "id": "dc7d94e1cdf3383a",
@@ -3613,7 +2024,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "fcb813aefce0ec8f",
@@ -3631,7 +2042,7 @@
       "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:33Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "35d3469eb2b7834c",
@@ -3649,7 +2060,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260599/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "e8e3f34de90ffa76",
@@ -3667,7 +2078,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/70204/0/ESMAT/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:18Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "f696df627655ab22",
@@ -3685,7 +2096,7 @@
       "pickerUrl": "https://tickets.ocineroquetes.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocineroquetes.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:34Z"
+      "capturedAt": "2026-11-30T05:30:34Z"
     },
     {
       "id": "b1bd47b6dc0612dd",
@@ -3703,7 +2114,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-girona/producto/hechizo-bienvenidos-a-hexe",
       "sourceUrl": "https://odeonmulticines.com/odeon-girona/producto/hechizo-bienvenidos-a-hexe",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:41Z"
+      "capturedAt": "2026-11-30T05:30:40Z"
     },
     {
       "id": "ae864f0faa1283f6",
@@ -3721,7 +2132,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:12Z"
     },
     {
       "id": "bb05e20d1aadfe54",
@@ -3739,7 +2150,7 @@
       "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10863",
       "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/10863?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:51Z"
+      "capturedAt": "2026-11-30T05:30:49Z"
     },
     {
       "id": "85e35ecca954128e",
@@ -3757,7 +2168,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:27Z"
+      "capturedAt": "2026-11-30T05:30:28Z"
     },
     {
       "id": "c99562334fa54d25",
@@ -3775,7 +2186,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-11-29T05:30:24Z"
+      "capturedAt": "2026-11-30T05:30:19Z"
     },
     {
       "id": "4a6973e2c7fb1cc6",
@@ -3793,7 +2204,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:28Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "e97aae8ad71e9437",
@@ -3811,7 +2222,7 @@
       "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/dones-muntanya/",
       "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
       "extractorType": "zumzeig-html",
-      "capturedAt": "2026-11-29T05:31:28Z"
+      "capturedAt": "2026-11-30T05:31:20Z"
     },
     {
       "id": "140f7738f43b3172",
@@ -3829,7 +2240,7 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "98bdc3f6dda9039c",
@@ -3847,7 +2258,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:07Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "23837d519e8497ba",
@@ -3865,7 +2276,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "2cc8343576b5ddf2",
@@ -3883,7 +2294,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260600/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "e1a1b4c641258d7a",
@@ -3901,7 +2312,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "453d58444f1a8db7",
@@ -3919,7 +2330,25 @@
       "pickerUrl": "https://www.sucrecines.com/es/vic/cartellera",
       "sourceUrl": "https://www.sucrecines.com/es/vic/cartellera",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:24Z"
+      "capturedAt": "2026-11-30T05:30:19Z"
+    },
+    {
+      "id": "6ac08623157cdfbd",
+      "filmSlug": "gaudi-en-catala",
+      "filmTitle": "Gaudi",
+      "cinemaId": "wc-097",
+      "cinemaSlug": "filmoteca-de-catalunya",
+      "cinemaName": "Filmoteca de Catalunya",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-01",
+      "sessionTime": "20:00",
+      "languageLabel": "VO en català",
+      "bookingUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=961&codiCicle=17",
+      "pickerUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=961&codiCicle=17",
+      "sourceUrl": "https://www.filmoteca.cat/web/ca/film/gaudi",
+      "extractorType": "filmoteca-html",
+      "capturedAt": "2026-11-30T05:31:31Z"
     },
     {
       "id": "a6d3aa15ad5a7654",
@@ -3937,7 +2366,7 @@
       "pickerUrl": "https://circusa.com/ca/tarrega/",
       "sourceUrl": "https://circusa.com/ca/tarrega/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-11-29T05:30:07Z"
+      "capturedAt": "2026-11-30T05:30:10Z"
     },
     {
       "id": "c5a537f729985743",
@@ -3955,7 +2384,7 @@
       "pickerUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16776/redencion",
       "sourceUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16776/redencion",
       "extractorType": "ticketing-compraentradas",
-      "capturedAt": "2026-11-29T05:30:03Z"
+      "capturedAt": "2026-11-30T05:30:03Z"
     },
     {
       "id": "7ca87b699c093e09",
@@ -3973,7 +2402,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/dones-muntanya-vo-20261201-2030",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:11Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "2857aab7398bc623",
@@ -3991,7 +2420,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/sucia.-per-que-no-vas-fer-res-vo-20261201-0000",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:09Z"
+      "capturedAt": "2026-11-30T05:30:10Z"
     },
     {
       "id": "5f255274440492b6",
@@ -4009,7 +2438,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:12Z"
     },
     {
       "id": "2c4c9f4557541199",
@@ -4027,7 +2456,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "04dd6c7599a2efc0",
@@ -4045,7 +2474,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/sanguine",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/sanguine",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:40Z"
+      "capturedAt": "2026-11-30T05:30:39Z"
     },
     {
       "id": "3d73eff910065436",
@@ -4063,7 +2492,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-girona/producto/sanguine",
       "sourceUrl": "https://odeonmulticines.com/odeon-girona/producto/sanguine",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:39Z"
+      "capturedAt": "2026-11-30T05:30:39Z"
     },
     {
       "id": "1e76869d548d62c1",
@@ -4081,7 +2510,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:07Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "7b8d7b97c466013d",
@@ -4099,7 +2528,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "7f756423eb8f197b",
@@ -4117,7 +2546,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:12Z"
     },
     {
       "id": "07731e74e6a28af7",
@@ -4135,7 +2564,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:24Z"
+      "capturedAt": "2026-11-30T05:30:23Z"
     },
     {
       "id": "d4820181ec4f0853",
@@ -4153,7 +2582,7 @@
       "pickerUrl": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94738",
       "sourceUrl": "https://www.screenbox.cat/programacio",
       "extractorType": "screenbox-mixed",
-      "capturedAt": "2026-11-29T05:31:23Z"
+      "capturedAt": "2026-11-30T05:31:12Z"
     },
     {
       "id": "08b4af7167d65d4e",
@@ -4171,7 +2600,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:06Z"
     },
     {
       "id": "0a55b10bdde2972e",
@@ -4189,7 +2618,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/cronos-vo-20261202-1600",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:09Z"
+      "capturedAt": "2026-11-30T05:30:10Z"
     },
     {
       "id": "c293d41f6c30adc1",
@@ -4207,7 +2636,7 @@
       "pickerUrl": "https://verdibcn.admit-one.eu/seats/223016/",
       "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:51Z"
+      "capturedAt": "2026-11-30T05:30:42Z"
     },
     {
       "id": "9554650912094a27",
@@ -4225,7 +2654,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260641/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "48d6384279adaed1",
@@ -4243,7 +2672,7 @@
       "pickerUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocinegirona.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:29Z"
+      "capturedAt": "2026-11-30T05:30:25Z"
     },
     {
       "id": "c034cf1053f761fd",
@@ -4261,7 +2690,7 @@
       "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:52Z"
+      "capturedAt": "2026-11-30T05:30:50Z"
     },
     {
       "id": "cafc7caf93d018b9",
@@ -4279,7 +2708,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/willow-y-las-guardianas-de-los-4-elementos",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/willow-y-las-guardianas-de-los-4-elementos",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:46Z"
+      "capturedAt": "2026-11-30T05:30:45Z"
     },
     {
       "id": "63be0624dabd43ce",
@@ -4297,7 +2726,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:28Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "91d0d7dadf2e6897",
@@ -4315,7 +2744,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "5d19ac9965481c4e",
@@ -4333,7 +2762,7 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "164b0ee5cc0c3e28",
@@ -4351,7 +2780,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "f5fa2cbbd006d151",
@@ -4369,7 +2798,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/70174/0/ESMAT/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:18Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "b4678b13be46b20a",
@@ -4387,7 +2816,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/hechizo-bienvenidos-a-hexe",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/hechizo-bienvenidos-a-hexe",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:41Z"
+      "capturedAt": "2026-11-30T05:30:40Z"
     },
     {
       "id": "a69bd4a64c3f9d5d",
@@ -4405,7 +2834,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "7bffb9dbb717036c",
@@ -4423,7 +2852,7 @@
       "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:33Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "f5aabcb1850267ca",
@@ -4441,7 +2870,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260647/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "1c977f1477b38afa",
@@ -4459,7 +2888,7 @@
       "pickerUrl": "https://www.cinesfilmax.com/cartelera",
       "sourceUrl": "https://www.cinesfilmax.com/cartelera",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:14Z"
     },
     {
       "id": "1e2505dd821e13ff",
@@ -4477,7 +2906,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/70206/0/ESMAT/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:18Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "faab3e6c4bd910df",
@@ -4495,7 +2924,7 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4607",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:31:26Z"
+      "capturedAt": "2026-11-30T05:31:15Z"
     },
     {
       "id": "db2df4fb96405162",
@@ -4513,7 +2942,7 @@
       "pickerUrl": "https://tickets.ocineroquetes.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocineroquetes.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:34Z"
+      "capturedAt": "2026-11-30T05:30:34Z"
     },
     {
       "id": "fcb6975dc4f5ec62",
@@ -4531,7 +2960,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-girona/producto/hechizo-bienvenidos-a-hexe",
       "sourceUrl": "https://odeonmulticines.com/odeon-girona/producto/hechizo-bienvenidos-a-hexe",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:41Z"
+      "capturedAt": "2026-11-30T05:30:40Z"
     },
     {
       "id": "fd829db6b3b5a1df",
@@ -4549,7 +2978,7 @@
       "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10863",
       "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/10863?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:51Z"
+      "capturedAt": "2026-11-30T05:30:49Z"
     },
     {
       "id": "1fb8d83c4540f289",
@@ -4567,7 +2996,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:27Z"
+      "capturedAt": "2026-11-30T05:30:28Z"
     },
     {
       "id": "a301943efa974430",
@@ -4585,7 +3014,7 @@
       "pickerUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16776/redencion",
       "sourceUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16776/redencion",
       "extractorType": "ticketing-compraentradas",
-      "capturedAt": "2026-11-29T05:30:03Z"
+      "capturedAt": "2026-11-30T05:30:03Z"
     },
     {
       "id": "d1d2f78294bf235f",
@@ -4603,7 +3032,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:12Z"
     },
     {
       "id": "d8564e10cc0c4c01",
@@ -4621,7 +3050,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/sucia.-per-que-no-vas-fer-res-vo-20261202-0000",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:09Z"
+      "capturedAt": "2026-11-30T05:30:10Z"
     },
     {
       "id": "db1c6b308ea21f00",
@@ -4639,7 +3068,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-11-29T05:30:24Z"
+      "capturedAt": "2026-11-30T05:30:19Z"
     },
     {
       "id": "2fab476e44de9da6",
@@ -4657,7 +3086,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:28Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "7e4b5fb0abf91540",
@@ -4675,7 +3104,7 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4607",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:31:26Z"
+      "capturedAt": "2026-11-30T05:31:15Z"
     },
     {
       "id": "bde686c2030480a7",
@@ -4693,7 +3122,7 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "565be9f96c0f2067",
@@ -4711,7 +3140,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "ecbef2386d30ee7b",
@@ -4729,7 +3158,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "df4597058c18b37e",
@@ -4747,7 +3176,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:27Z"
+      "capturedAt": "2026-11-30T05:30:28Z"
     },
     {
       "id": "5ce6614b5eaeb7cf",
@@ -4765,7 +3194,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260648/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "a1b1da94cea3a7b9",
@@ -4783,7 +3212,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "1c294f146595dbc3",
@@ -4801,7 +3230,7 @@
       "pickerUrl": "https://www.sucrecines.com/es/vic/cartellera",
       "sourceUrl": "https://www.sucrecines.com/es/vic/cartellera",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:24Z"
+      "capturedAt": "2026-11-30T05:30:19Z"
     },
     {
       "id": "586c4fd3511eda0e",
@@ -4819,7 +3248,7 @@
       "pickerUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16776/redencion",
       "sourceUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16776/redencion",
       "extractorType": "ticketing-compraentradas",
-      "capturedAt": "2026-11-29T05:30:03Z"
+      "capturedAt": "2026-11-30T05:30:03Z"
     },
     {
       "id": "0d042398a04f961a",
@@ -4837,7 +3266,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/dones-muntanya-vo-20261202-2030",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:11Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "ae57e137d36912df",
@@ -4855,7 +3284,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:12Z"
     },
     {
       "id": "6de48aa206a7f009",
@@ -4873,7 +3302,7 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4607",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:31:26Z"
+      "capturedAt": "2026-11-30T05:31:15Z"
     },
     {
       "id": "befe1e6af59f5e63",
@@ -4891,7 +3320,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "ba572859c7a300f0",
@@ -4909,7 +3338,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/sanguine",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/sanguine",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:40Z"
+      "capturedAt": "2026-11-30T05:30:39Z"
     },
     {
       "id": "7e9d7e9b53398eea",
@@ -4927,7 +3356,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-girona/producto/sanguine",
       "sourceUrl": "https://odeonmulticines.com/odeon-girona/producto/sanguine",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:39Z"
+      "capturedAt": "2026-11-30T05:30:39Z"
     },
     {
       "id": "c044d9ed1e691545",
@@ -4945,7 +3374,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "b65434b940140041",
@@ -4963,7 +3392,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "fcea1c623f71ee4c",
@@ -4981,7 +3410,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:12Z"
     },
     {
       "id": "4209507e34b42261",
@@ -4999,7 +3428,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:24Z"
+      "capturedAt": "2026-11-30T05:30:23Z"
     },
     {
       "id": "675590c7dd53f78c",
@@ -5017,7 +3446,7 @@
       "pickerUrl": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94739",
       "sourceUrl": "https://www.screenbox.cat/programacio",
       "extractorType": "screenbox-mixed",
-      "capturedAt": "2026-11-29T05:31:23Z"
+      "capturedAt": "2026-11-30T05:31:12Z"
     },
     {
       "id": "7ceb16993dfab875",
@@ -5035,7 +3464,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:06Z"
     },
     {
       "id": "389da35d2afdfa04",
@@ -5053,7 +3482,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/cronos-vo-20261203-1600",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:11Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "0575bdc70c36ea37",
@@ -5071,7 +3500,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/la-invasio-dels-barbars-vo-20261203-1600",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:11Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "4b8b89870c987b28",
@@ -5089,7 +3518,7 @@
       "pickerUrl": "https://verdibcn.admit-one.eu/seats/223009/",
       "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:51Z"
+      "capturedAt": "2026-11-30T05:30:42Z"
     },
     {
       "id": "a6888f60da9bb0cb",
@@ -5107,7 +3536,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260691/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "fe80c9da1ed85f19",
@@ -5125,7 +3554,7 @@
       "pickerUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocinegirona.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:29Z"
+      "capturedAt": "2026-11-30T05:30:25Z"
     },
     {
       "id": "6cb08caee8e69043",
@@ -5143,7 +3572,7 @@
       "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:52Z"
+      "capturedAt": "2026-11-30T05:30:50Z"
     },
     {
       "id": "237e5a1abad1ee77",
@@ -5161,7 +3590,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/willow-y-las-guardianas-de-los-4-elementos",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/willow-y-las-guardianas-de-los-4-elementos",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:46Z"
+      "capturedAt": "2026-11-30T05:30:45Z"
     },
     {
       "id": "1febc4c1b5989606",
@@ -5179,7 +3608,7 @@
       "pickerUrl": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94669",
       "sourceUrl": "https://www.screenbox.cat/programacio",
       "extractorType": "screenbox-mixed",
-      "capturedAt": "2026-11-29T05:31:23Z"
+      "capturedAt": "2026-11-30T05:31:12Z"
     },
     {
       "id": "d16d4cc5301e230e",
@@ -5197,7 +3626,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:28Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "d30780617bf1dd23",
@@ -5215,7 +3644,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "2774aabbae50b37e",
@@ -5233,7 +3662,7 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "954e712f4820a42b",
@@ -5251,7 +3680,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "5a6a3a93e296b600",
@@ -5269,7 +3698,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/hechizo-bienvenidos-a-hexe",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/hechizo-bienvenidos-a-hexe",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:41Z"
+      "capturedAt": "2026-11-30T05:30:40Z"
     },
     {
       "id": "4a9b1a85679db270",
@@ -5287,7 +3716,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "ea9e8bdc591dbe4b",
@@ -5305,7 +3734,7 @@
       "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:33Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "5552208937416f39",
@@ -5323,7 +3752,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260697/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "e7e235ee5a75712b",
@@ -5341,7 +3770,7 @@
       "pickerUrl": "https://www.cinesfilmax.com/cartelera",
       "sourceUrl": "https://www.cinesfilmax.com/cartelera",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:14Z"
     },
     {
       "id": "09cc0af78e9a5fa6",
@@ -5359,7 +3788,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/70215/0/ESMAT/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:18Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "5b1d8854986e0423",
@@ -5377,7 +3806,7 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4607",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:31:26Z"
+      "capturedAt": "2026-11-30T05:31:15Z"
     },
     {
       "id": "d36da22d05b2743f",
@@ -5395,7 +3824,7 @@
       "pickerUrl": "https://tickets.ocineroquetes.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocineroquetes.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:34Z"
+      "capturedAt": "2026-11-30T05:30:34Z"
     },
     {
       "id": "678373a4c5c6bbc3",
@@ -5413,7 +3842,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-girona/producto/hechizo-bienvenidos-a-hexe",
       "sourceUrl": "https://odeonmulticines.com/odeon-girona/producto/hechizo-bienvenidos-a-hexe",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:41Z"
+      "capturedAt": "2026-11-30T05:30:40Z"
     },
     {
       "id": "200cba79485ca643",
@@ -5431,7 +3860,7 @@
       "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/10863",
       "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/10863?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-11-29T05:30:51Z"
+      "capturedAt": "2026-11-30T05:30:49Z"
     },
     {
       "id": "16ad62dff4728f8a",
@@ -5449,7 +3878,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:27Z"
+      "capturedAt": "2026-11-30T05:30:28Z"
     },
     {
       "id": "b811ba92f8417390",
@@ -5467,7 +3896,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/sucia.-per-que-no-vas-fer-res-vo-20261203-1745",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:11Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "dbc28cebb2a1dd81",
@@ -5485,7 +3914,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:13Z"
     },
     {
       "id": "9c5ec5cb32ad058b",
@@ -5503,7 +3932,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-11-29T05:30:24Z"
+      "capturedAt": "2026-11-30T05:30:19Z"
     },
     {
       "id": "89fce465a74e6d06",
@@ -5521,7 +3950,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:28Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "ecc5c2f231040f27",
@@ -5539,7 +3968,7 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4607",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:31:26Z"
+      "capturedAt": "2026-11-30T05:31:15Z"
     },
     {
       "id": "b023d23d74e549b4",
@@ -5557,7 +3986,7 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "ece03d4b2b65891a",
@@ -5575,7 +4004,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "f6905f558eacef54",
@@ -5593,7 +4022,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "d43e6bfe8ca42902",
@@ -5611,7 +4040,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:27Z"
+      "capturedAt": "2026-11-30T05:30:28Z"
     },
     {
       "id": "f3f289f260791bf0",
@@ -5629,7 +4058,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/260698/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-11-29T05:30:17Z"
+      "capturedAt": "2026-11-30T05:30:18Z"
     },
     {
       "id": "0a7c7453a62439d6",
@@ -5647,7 +4076,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "ebb5ebc9ae0ffe6f",
@@ -5665,7 +4094,7 @@
       "pickerUrl": "https://www.sucrecines.com/es/vic/cartellera",
       "sourceUrl": "https://www.sucrecines.com/es/vic/cartellera",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:24Z"
+      "capturedAt": "2026-11-30T05:30:19Z"
     },
     {
       "id": "d49710fd4c216f56",
@@ -5683,7 +4112,7 @@
       "pickerUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16776/redencion",
       "sourceUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16776/redencion",
       "extractorType": "ticketing-compraentradas",
-      "capturedAt": "2026-11-29T05:30:03Z"
+      "capturedAt": "2026-11-30T05:30:03Z"
     },
     {
       "id": "bde779a9845dce45",
@@ -5701,7 +4130,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:13Z"
     },
     {
       "id": "7c76a9bed3efa400",
@@ -5719,7 +4148,7 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4607",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-11-29T05:31:26Z"
+      "capturedAt": "2026-11-30T05:31:15Z"
     },
     {
       "id": "0f0bbabb175df71a",
@@ -5737,7 +4166,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:12Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
     },
     {
       "id": "952d4db30f6796e1",
@@ -5755,7 +4184,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova/producto/sanguine",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova/producto/sanguine",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:40Z"
+      "capturedAt": "2026-11-30T05:30:39Z"
     },
     {
       "id": "5f142121416f4bb2",
@@ -5773,7 +4202,7 @@
       "pickerUrl": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94488",
       "sourceUrl": "https://www.screenbox.cat/programacio",
       "extractorType": "screenbox-mixed",
-      "capturedAt": "2026-11-29T05:31:23Z"
+      "capturedAt": "2026-11-30T05:31:12Z"
     },
     {
       "id": "91353dad81f96528",
@@ -5791,7 +4220,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-girona/producto/sanguine",
       "sourceUrl": "https://odeonmulticines.com/odeon-girona/producto/sanguine",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-11-29T05:30:39Z"
+      "capturedAt": "2026-11-30T05:30:39Z"
     },
     {
       "id": "447b97dbb4468fd3",
@@ -5809,7 +4238,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "2d69f63ff4c2e03f",
@@ -5827,7 +4256,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:08Z"
     },
     {
       "id": "ac7e3700ff819a48",
@@ -5845,7 +4274,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:14Z"
+      "capturedAt": "2026-11-30T05:30:13Z"
     },
     {
       "id": "b7c411818164a667",
@@ -5863,7 +4292,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "sourceUrl": "https://www.cinesa.es/Cines/Parc-Valles",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-11-29T05:30:24Z"
+      "capturedAt": "2026-11-30T05:30:23Z"
     },
     {
       "id": "b417a2c4239c127f",
@@ -5881,7 +4310,7 @@
       "pickerUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "sourceUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "0c29fe6428ce4298",
@@ -5899,7 +4328,7 @@
       "pickerUrl": "https://www.cinemalacalandria.com/sessions/cartellera/hechizo-bienvenidos-a-hexe",
       "sourceUrl": "https://www.cinemalacalandria.com/sessions/cartellera/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:21Z"
+      "capturedAt": "2026-11-30T05:30:20Z"
     },
     {
       "id": "3b3fdeb05b580d1f",
@@ -5917,7 +4346,25 @@
       "pickerUrl": "https://www.cinemalacalandria.com/sessions/cartellera/hechizo-bienvenidos-a-hexe",
       "sourceUrl": "https://www.cinemalacalandria.com/sessions/cartellera/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:21Z"
+      "capturedAt": "2026-11-30T05:30:20Z"
+    },
+    {
+      "id": "df125fd9805fb914",
+      "filmSlug": "samuel-en-catala",
+      "filmTitle": "Samuel",
+      "cinemaId": "wc-097",
+      "cinemaSlug": "filmoteca-de-catalunya",
+      "cinemaName": "Filmoteca de Catalunya",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-05",
+      "sessionTime": "17:00",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=959&codiCicle=104",
+      "pickerUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=959&codiCicle=104",
+      "sourceUrl": "https://www.filmoteca.cat/web/ca/film/samuel",
+      "extractorType": "filmoteca-html",
+      "capturedAt": "2026-11-30T05:31:41Z"
     },
     {
       "id": "72fc5a13d4d7397b",
@@ -5935,7 +4382,7 @@
       "pickerUrl": "https://circusa.com/ca/guissona/",
       "sourceUrl": "https://circusa.com/ca/guissona/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-11-29T05:31:04Z"
+      "capturedAt": "2026-11-30T05:30:52Z"
     },
     {
       "id": "eb4d6c6f14710ce6",
@@ -5953,7 +4400,7 @@
       "pickerUrl": "https://www.reservaentradas.com/sesiones/catalunya/itinerantscat/willow-i-les-guardianes-dels-quatre-elements-guissona/61/",
       "sourceUrl": "https://www.reservaentradas.com/sesiones/catalunya/itinerantscat/willow-i-les-guardianes-dels-quatre-elements-guissona/61/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-11-29T05:31:11Z"
+      "capturedAt": "2026-11-30T05:30:56Z"
     },
     {
       "id": "a37e8a76825645af",
@@ -5971,7 +4418,7 @@
       "pickerUrl": "https://www.falset.org/sites/default/files/diapositives/documents/agenda_tardor_falset_26.pdf",
       "sourceUrl": "https://www.falset.org/sites/default/files/diapositives/documents/agenda_tardor_falset_26.pdf",
       "extractorType": "falset-pdf",
-      "capturedAt": "2026-11-29T05:31:02Z"
+      "capturedAt": "2026-11-30T05:30:48Z"
     },
     {
       "id": "a40b2729dd5c47ad",
@@ -5989,7 +4436,7 @@
       "pickerUrl": "https://cineclubvila.cat/film/10a-edicio-festival-omnium-de-cinema-sessio-1/2026-12-05/",
       "sourceUrl": "https://www.cineclubvila.cat",
       "extractorType": "cineclubvila-html",
-      "capturedAt": "2026-11-29T05:31:07Z"
+      "capturedAt": "2026-11-30T05:31:04Z"
     },
     {
       "id": "d98f0d22cf1ea6f1",
@@ -6007,7 +4454,7 @@
       "pickerUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "sourceUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "2bd3508a86f7b2c7",
@@ -6025,7 +4472,25 @@
       "pickerUrl": "https://www.falset.org/sites/default/files/diapositives/documents/agenda_tardor_falset_26.pdf",
       "sourceUrl": "https://www.falset.org/sites/default/files/diapositives/documents/agenda_tardor_falset_26.pdf",
       "extractorType": "falset-pdf",
-      "capturedAt": "2026-11-29T05:31:02Z"
+      "capturedAt": "2026-11-30T05:30:48Z"
+    },
+    {
+      "id": "768c87534498ddaf",
+      "filmSlug": "samuel-en-catala",
+      "filmTitle": "Samuel",
+      "cinemaId": "wc-097",
+      "cinemaSlug": "filmoteca-de-catalunya",
+      "cinemaName": "Filmoteca de Catalunya",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-06",
+      "sessionTime": "17:00",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=959&codiCicle=110",
+      "pickerUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=959&codiCicle=110",
+      "sourceUrl": "https://www.filmoteca.cat/web/ca/film/samuel",
+      "extractorType": "filmoteca-html",
+      "capturedAt": "2026-11-30T05:31:41Z"
     },
     {
       "id": "b2b641241186300c",
@@ -6043,7 +4508,7 @@
       "pickerUrl": "https://cineclubvila.cat/film/10a-edicio-festival-omnium-de-cinema-sessio-2/2026-12-06/",
       "sourceUrl": "https://www.cineclubvila.cat",
       "extractorType": "cineclubvila-html",
-      "capturedAt": "2026-11-29T05:31:08Z"
+      "capturedAt": "2026-11-30T05:31:05Z"
     },
     {
       "id": "edd7cc44764f152e",
@@ -6061,7 +4526,7 @@
       "pickerUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "sourceUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "16a2d45519f093cd",
@@ -6079,7 +4544,7 @@
       "pickerUrl": "https://www.cinemalacalandria.com/sessions/cartellera/hechizo-bienvenidos-a-hexe",
       "sourceUrl": "https://www.cinemalacalandria.com/sessions/cartellera/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:21Z"
+      "capturedAt": "2026-11-30T05:30:20Z"
     },
     {
       "id": "ff72925603ee128e",
@@ -6097,7 +4562,7 @@
       "pickerUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "sourceUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "9993e751a68c08e6",
@@ -6115,7 +4580,25 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/eixam-vo-20261210-2000",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:11Z"
+      "capturedAt": "2026-11-30T05:30:11Z"
+    },
+    {
+      "id": "862bdc7afc536708",
+      "filmSlug": "samuel-en-catala",
+      "filmTitle": "Samuel",
+      "cinemaId": "wc-097",
+      "cinemaSlug": "filmoteca-de-catalunya",
+      "cinemaName": "Filmoteca de Catalunya",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-12",
+      "sessionTime": "17:00",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=959&codiCicle=105",
+      "pickerUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=959&codiCicle=105",
+      "sourceUrl": "https://www.filmoteca.cat/web/ca/film/samuel",
+      "extractorType": "filmoteca-html",
+      "capturedAt": "2026-11-30T05:31:41Z"
     },
     {
       "id": "9cda3fc958a85517",
@@ -6133,7 +4616,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/momies-(cinc)/",
       "sourceUrl": "https://jcacinemes.com/cartellera/momies-(cinc)/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:28Z"
+      "capturedAt": "2026-11-30T05:30:30Z"
     },
     {
       "id": "cbedfa18ea80bfe5",
@@ -6151,7 +4634,7 @@
       "pickerUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=959&codiCicle=109",
       "sourceUrl": "https://www.filmoteca.cat/web/ca/film/ernest-i-celestine-contes-dhivern-0",
       "extractorType": "filmoteca-html",
-      "capturedAt": "2026-11-29T05:31:39Z"
+      "capturedAt": "2026-11-30T05:31:29Z"
     },
     {
       "id": "6c81e1ed6de14faf",
@@ -6169,7 +4652,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-11-29T05:30:24Z"
+      "capturedAt": "2026-11-30T05:30:19Z"
     },
     {
       "id": "be7bb027e6f75c87",
@@ -6187,7 +4670,7 @@
       "pickerUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "sourceUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:06Z"
+      "capturedAt": "2026-11-30T05:30:07Z"
     },
     {
       "id": "1419f1b051b881c0",
@@ -6205,7 +4688,7 @@
       "pickerUrl": "https://cinemamontgri.cat/encanteri/",
       "sourceUrl": "https://cinemamontgri.cat/programacio/",
       "extractorType": "cinema-montgri-html",
-      "capturedAt": "2026-11-29T05:31:34Z"
+      "capturedAt": "2026-11-30T05:31:22Z"
     },
     {
       "id": "1846a5232b122050",
@@ -6223,7 +4706,7 @@
       "pickerUrl": "https://cinemamontgri.cat/encanteri/",
       "sourceUrl": "https://cinemamontgri.cat/programacio/",
       "extractorType": "cinema-montgri-html",
-      "capturedAt": "2026-11-29T05:31:34Z"
+      "capturedAt": "2026-11-30T05:31:22Z"
     },
     {
       "id": "bdc3b74eef0071f2",
@@ -6241,7 +4724,7 @@
       "pickerUrl": "https://cinemamontgri.cat/encanteri/",
       "sourceUrl": "https://cinemamontgri.cat/programacio/",
       "extractorType": "cinema-montgri-html",
-      "capturedAt": "2026-11-29T05:31:34Z"
+      "capturedAt": "2026-11-30T05:31:22Z"
     },
     {
       "id": "e5c642562cd933e1",
@@ -6259,7 +4742,7 @@
       "pickerUrl": "https://cinemamontgri.cat/encanteri/",
       "sourceUrl": "https://cinemamontgri.cat/programacio/",
       "extractorType": "cinema-montgri-html",
-      "capturedAt": "2026-11-29T05:31:34Z"
+      "capturedAt": "2026-11-30T05:31:22Z"
     },
     {
       "id": "088f06d477ae6e4c",
@@ -6277,7 +4760,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/buffalo-kids-(cinc)/",
       "sourceUrl": "https://jcacinemes.com/cartellera/buffalo-kids-(cinc)/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:29Z"
+      "capturedAt": "2026-11-30T05:30:32Z"
     },
     {
       "id": "cda86f28e867f3b9",
@@ -6295,7 +4778,7 @@
       "pickerUrl": "https://cinemamontgri.cat/encanteri/",
       "sourceUrl": "https://cinemamontgri.cat/programacio/",
       "extractorType": "cinema-montgri-html",
-      "capturedAt": "2026-11-29T05:31:34Z"
+      "capturedAt": "2026-11-30T05:31:22Z"
     },
     {
       "id": "ca3dec0e91e2b076",
@@ -6313,7 +4796,7 @@
       "pickerUrl": "https://cinemaedison.koobin.com/ca/ara-que-estem-junts---glosa-caustica-20261229-2000",
       "sourceUrl": "https://cinemaedison.cat/cartellera/",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:05Z"
     },
     {
       "id": "a3112c670f94ce3a",
@@ -6331,7 +4814,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/dc-lliga-de-supermascotes-(cinc)/",
       "sourceUrl": "https://jcacinemes.com/cartellera/dc-lliga-de-supermascotes-(cinc)/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:29Z"
+      "capturedAt": "2026-11-30T05:30:31Z"
     },
     {
       "id": "2722530c2c989c9d",
@@ -6349,7 +4832,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/una-pel·licula-de-minecraft-(cinc)/",
       "sourceUrl": "https://jcacinemes.com/cartellera/una-pel·licula-de-minecraft-(cinc)/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-11-29T05:30:29Z"
+      "capturedAt": "2026-11-30T05:30:31Z"
     },
     {
       "id": "3abb22cde1c98abb",
@@ -6367,15 +4850,10 @@
       "pickerUrl": "https://cinemaedison.koobin.com/sondheim",
       "sourceUrl": "https://cinemaedison.cat/cartellera/",
       "extractorType": "html-static",
-      "capturedAt": "2026-11-29T05:30:08Z"
+      "capturedAt": "2026-11-30T05:30:05Z"
     }
   ],
   "sourceIssues": [
-    {
-      "slug": "cinema-catalunya",
-      "extractorType": "html-static",
-      "reason": "error: HTTPSConnectionPool(host='www.reservaentradas.com', port=443): Read timed out. (read timeout=20)"
-    },
     {
       "slug": "cat-cines",
       "extractorType": "ticketing-webtpv",
