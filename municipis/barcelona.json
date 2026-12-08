@@ -3,567 +3,171 @@
   "name": "Barcelona",
   "ineCode": "08019",
   "idescatCode": "080193",
-  "sessionCount": 126,
-  "filmCount": 10,
-  "cinemaCount": 11,
+  "sessionCount": 113,
+  "filmCount": 9,
+  "cinemaCount": 12,
   "sessions": [
     {
-      "id": "cdadb342b5ac98f0",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-037",
-      "cinemaSlug": "mooby-arenas-de-barcelona",
-      "cinemaName": "Mooby Arenas de Barcelona",
+      "id": "6fdff5442413c06a",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
       "municipiSlug": "barcelona",
       "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "15:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195151&language=cat&theatre=BAL-ARENAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
-    },
-    {
-      "id": "c05e92cee6318431",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-011",
-      "cinemaSlug": "cine-yelmo-westfield-la-maquinista",
-      "cinemaName": "Cine Yelmo Westfield La Maquinista",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "15:40",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
-    },
-    {
-      "id": "ee6a6bedea0783af",
-      "filmSlug": "cronos-en-catala",
-      "filmTitle": "Cronos",
-      "cinemaId": "wc-020",
-      "cinemaSlug": "cinemes-texas",
-      "cinemaName": "Cinemes Texas",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
+      "sessionDate": "2026-12-04",
       "sessionTime": "16:00",
-      "languageLabel": "VO en català",
-      "bookingUrl": "https://espaitexas.koobin.cat/ca/cronos-vo-20261207-1600",
-      "pickerUrl": "https://espaitexas.koobin.cat/ca/cronos-vo-20261207-1600",
-      "sourceUrl": "https://espaitexas.cat",
-      "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:06Z"
-    },
-    {
-      "id": "307894c4fd5f9bdd",
-      "filmSlug": "la-violinista-en-catala",
-      "filmTitle": "La Violinista",
-      "cinemaId": "wc-020",
-      "cinemaSlug": "cinemes-texas",
-      "cinemaName": "Cinemes Texas",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "16:00",
-      "languageLabel": "VO en català",
-      "bookingUrl": "https://espaitexas.koobin.cat/ca/la-violinista-vo-20261207-1600",
-      "pickerUrl": "https://espaitexas.koobin.cat/ca/la-violinista-vo-20261207-1600",
-      "sourceUrl": "https://espaitexas.cat",
-      "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:06Z"
-    },
-    {
-      "id": "0c07c5a56ef4089c",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-041",
-      "cinemaSlug": "mooby-bosque",
-      "cinemaName": "Mooby Bosque",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142841&language=cat&theatre=BAL-BOSQUE",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
-    },
-    {
-      "id": "39f51c499720ff18",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-042",
-      "cinemaSlug": "mooby-glories",
-      "cinemaName": "Mooby Glòries",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123064&language=cat&theatre=BAL-GLORIAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
-    },
-    {
-      "id": "3eb5521276c00562",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-065",
-      "cinemaSlug": "verdi-barcelona",
-      "cinemaName": "Verdi Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://verdibcn.admit-one.eu/seats/223250/",
-      "pickerUrl": "https://verdibcn.admit-one.eu/seats/223250/",
-      "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
-      "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:40Z"
-    },
-    {
-      "id": "a62c061f2d17754b",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-023",
-      "cinemaSlug": "cinesa-diagonal",
-      "cinemaName": "Cinesa Diagonal",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "16:45",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
-    },
-    {
-      "id": "cfef53f1ca6e096f",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-024",
-      "cinemaSlug": "cinesa-diagonal-mar",
-      "cinemaName": "Cinesa Diagonal Mar",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "16:50",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:10Z"
-    },
-    {
-      "id": "49086d555ccea219",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-028",
-      "cinemaSlug": "cinesa-som-multiespai",
-      "cinemaName": "Cinesa Som Multiespai",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "16:50",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:13Z"
-    },
-    {
-      "id": "ed4a457aaf32dcd4",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-037",
-      "cinemaSlug": "mooby-arenas-de-barcelona",
-      "cinemaName": "Mooby Arenas de Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "16:50",
       "languageLabel": "Doblada al català",
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195161&language=cat&theatre=BAL-ARENAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
-      "id": "d6eedfa49dce39f4",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-037",
-      "cinemaSlug": "mooby-arenas-de-barcelona",
-      "cinemaName": "Mooby Arenas de Barcelona",
+      "id": "0fc711950016efd7",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-04",
+      "sessionTime": "17:30",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
+    },
+    {
+      "id": "bb196d336a81f720",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-04",
+      "sessionTime": "17:45",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
+    },
+    {
+      "id": "712e0cb601376197",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-05",
+      "sessionTime": "16:00",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
+    },
+    {
+      "id": "c6ff0535ca0f273f",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-05",
+      "sessionTime": "17:30",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
+    },
+    {
+      "id": "4dce2532e8691043",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-05",
+      "sessionTime": "17:45",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
+    },
+    {
+      "id": "ce5b728e09216b54",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
       "municipiSlug": "barcelona",
       "municipiName": "Barcelona",
       "sessionDate": "2026-12-07",
-      "sessionTime": "17:40",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195171&language=cat&theatre=BAL-ARENAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "sessionTime": "16:00",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
-      "id": "49bfca0285b912f6",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-042",
-      "cinemaSlug": "mooby-glories",
-      "cinemaName": "Mooby Glòries",
+      "id": "d6dcd2351e0ebe74",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
       "municipiSlug": "barcelona",
       "municipiName": "Barcelona",
       "sessionDate": "2026-12-07",
-      "sessionTime": "17:55",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=123065&language=cat&theatre=BAL-GLORIAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "sessionTime": "17:30",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
-      "id": "b5809fd1a7261d8e",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-011",
-      "cinemaSlug": "cine-yelmo-westfield-la-maquinista",
-      "cinemaName": "Cine Yelmo Westfield La Maquinista",
+      "id": "a8e247547f46d910",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
       "municipiSlug": "barcelona",
       "municipiName": "Barcelona",
       "sessionDate": "2026-12-07",
-      "sessionTime": "18:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
-    },
-    {
-      "id": "5fb4cd5cd3cb2a78",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-041",
-      "cinemaSlug": "mooby-bosque",
-      "cinemaName": "Mooby Bosque",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "18:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142842&language=cat&theatre=BAL-BOSQUE",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
-    },
-    {
-      "id": "5a6584a29d38df06",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-028",
-      "cinemaSlug": "cinesa-som-multiespai",
-      "cinemaName": "Cinesa Som Multiespai",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "18:55",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:13Z"
-    },
-    {
-      "id": "80f67637303fbab9",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-023",
-      "cinemaSlug": "cinesa-diagonal",
-      "cinemaName": "Cinesa Diagonal",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "19:05",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
-    },
-    {
-      "id": "03b1f136ca39e880",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-024",
-      "cinemaSlug": "cinesa-diagonal-mar",
-      "cinemaName": "Cinesa Diagonal Mar",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "19:05",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:10Z"
-    },
-    {
-      "id": "8c4ea3e98b1c5f75",
-      "filmSlug": "hechizo-bienvenidos-a-hexe-en-catala",
-      "filmTitle": "Hechizo Bienvenidos A Hexe",
-      "cinemaId": "wc-023",
-      "cinemaSlug": "cinesa-diagonal",
-      "cinemaName": "Cinesa Diagonal",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "19:40",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:07Z"
-    },
-    {
-      "id": "3c0441b8310e672a",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-037",
-      "cinemaSlug": "mooby-arenas-de-barcelona",
-      "cinemaName": "Mooby Arenas de Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "19:50",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195172&language=cat&theatre=BAL-ARENAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
-    },
-    {
-      "id": "8dc55986308d1ba6",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-011",
-      "cinemaSlug": "cine-yelmo-westfield-la-maquinista",
-      "cinemaName": "Cine Yelmo Westfield La Maquinista",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "20:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
-    },
-    {
-      "id": "980a84758036ef5c",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-043",
-      "cinemaSlug": "mooby-gran-sarria",
-      "cinemaName": "Mooby Gran Sarrià",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "20:10",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119396&language=cat&theatre=BAL-SARRIA",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
-    },
-    {
-      "id": "01afd8d4875b0ef8",
-      "filmSlug": "eixam-en-catala",
-      "filmTitle": "Eixam",
-      "cinemaId": "wc-020",
-      "cinemaSlug": "cinemes-texas",
-      "cinemaName": "Cinemes Texas",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "21:00",
-      "languageLabel": "VO en català",
-      "bookingUrl": "https://espaitexas.koobin.cat/ca/eixam-vo-20261207-0000",
-      "pickerUrl": "https://espaitexas.koobin.cat/ca/eixam-vo-20261207-0000",
-      "sourceUrl": "https://espaitexas.cat",
-      "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:07Z"
-    },
-    {
-      "id": "47413e2c951aff94",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-024",
-      "cinemaSlug": "cinesa-diagonal-mar",
-      "cinemaName": "Cinesa Diagonal Mar",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "21:20",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:10Z"
-    },
-    {
-      "id": "556319b612dafb8a",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-041",
-      "cinemaSlug": "mooby-bosque",
-      "cinemaName": "Mooby Bosque",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "21:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=142847&language=cat&theatre=BAL-BOSQUE",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
-    },
-    {
-      "id": "f665fbbbba94c55f",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-023",
-      "cinemaSlug": "cinesa-diagonal",
-      "cinemaName": "Cinesa Diagonal",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "21:35",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
-    },
-    {
-      "id": "8abca6b3ab9f517f",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-043",
-      "cinemaSlug": "mooby-gran-sarria",
-      "cinemaName": "Mooby Gran Sarrià",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "21:55",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119397&language=cat&theatre=BAL-SARRIA",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
-    },
-    {
-      "id": "2ddade59dee5aa2d",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-037",
-      "cinemaSlug": "mooby-arenas-de-barcelona",
-      "cinemaName": "Mooby Arenas de Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "22:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195173&language=cat&theatre=BAL-ARENAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
-    },
-    {
-      "id": "12e9d8a43c3e076a",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-042",
-      "cinemaSlug": "mooby-glories",
-      "cinemaName": "Mooby Glòries",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "22:05",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=122947&language=cat&theatre=BAL-GLORIAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
-    },
-    {
-      "id": "215af16e4ec08efc",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-011",
-      "cinemaSlug": "cine-yelmo-westfield-la-maquinista",
-      "cinemaName": "Cine Yelmo Westfield La Maquinista",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "22:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
-    },
-    {
-      "id": "f4374eb5c81e388a",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-028",
-      "cinemaSlug": "cinesa-som-multiespai",
-      "cinemaName": "Cinesa Som Multiespai",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-07",
-      "sessionTime": "23:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:13Z"
+      "sessionTime": "17:45",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
       "id": "eb184ba34bb82a02",
@@ -581,7 +185,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:08Z"
+      "capturedAt": "2026-12-08T05:30:07Z"
     },
     {
       "id": "26c04a2ca967153e",
@@ -599,7 +203,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:13Z"
+      "capturedAt": "2026-12-08T05:30:12Z"
     },
     {
       "id": "c5e3d34ff5676274",
@@ -617,7 +221,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
+      "capturedAt": "2026-12-08T05:30:09Z"
     },
     {
       "id": "bd01a9faa5a6c7b5",
@@ -635,7 +239,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:12Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "c7353e2476df0614",
@@ -653,7 +257,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "719c11cf30028c89",
@@ -671,7 +275,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:05Z"
     },
     {
       "id": "cafd108f32463f15",
@@ -689,7 +293,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "d9e57813739f8b09",
@@ -707,7 +311,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/eixam-vo-20261208-0000",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:07Z"
+      "capturedAt": "2026-12-08T05:30:06Z"
     },
     {
       "id": "4de87cfbfb75d22b",
@@ -725,7 +329,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/la-invasio-dels-barbars-vo-20261208-0000",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:07Z"
+      "capturedAt": "2026-12-08T05:30:06Z"
     },
     {
       "id": "6109b3a9145a4e48",
@@ -743,7 +347,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "14df73c2a702b0e3",
@@ -761,7 +365,25 @@
       "pickerUrl": "https://verdibcn.admit-one.eu/seats/223285/",
       "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:40Z"
+      "capturedAt": "2026-12-08T05:30:35Z"
+    },
+    {
+      "id": "83adcda2636a17c4",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-08",
+      "sessionTime": "16:00",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
       "id": "954bc0c5a9cd2e1d",
@@ -779,7 +401,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
+      "capturedAt": "2026-12-08T05:30:09Z"
     },
     {
       "id": "be8fca5c16cb5309",
@@ -797,7 +419,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:10Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "04f0557d8e56eef4",
@@ -815,7 +437,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:13Z"
+      "capturedAt": "2026-12-08T05:30:12Z"
     },
     {
       "id": "7ed2efcf6b776e82",
@@ -833,7 +455,25 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
+    },
+    {
+      "id": "456f63d0470f4682",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-08",
+      "sessionTime": "17:30",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
       "id": "f8edc53bcaa1e370",
@@ -851,7 +491,25 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
+    },
+    {
+      "id": "57176cc72377a067",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-08",
+      "sessionTime": "17:45",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
       "id": "84b6c6f7fbd05a38",
@@ -869,7 +527,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:05Z"
     },
     {
       "id": "6b8dbfc4258f0ed7",
@@ -887,7 +545,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "290490618e9280b8",
@@ -905,7 +563,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "0382a0c49dcf0096",
@@ -923,7 +581,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:13Z"
+      "capturedAt": "2026-12-08T05:30:12Z"
     },
     {
       "id": "0e121cedcfce31ed",
@@ -941,7 +599,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
+      "capturedAt": "2026-12-08T05:30:09Z"
     },
     {
       "id": "d582b6e4ad32cf45",
@@ -959,7 +617,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:10Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "67e6242ba24c20e2",
@@ -977,7 +635,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:07Z"
+      "capturedAt": "2026-12-08T05:30:07Z"
     },
     {
       "id": "bd2ae0d77f3c1111",
@@ -995,7 +653,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "c69d7422e1d540c9",
@@ -1013,7 +671,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:05Z"
     },
     {
       "id": "8ca0cc879b84734d",
@@ -1031,7 +689,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "fc7680153adfee40",
@@ -1049,7 +707,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/11-vo-20261208-2100",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:07Z"
+      "capturedAt": "2026-12-08T05:30:06Z"
     },
     {
       "id": "8c853a632fefbefc",
@@ -1067,7 +725,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:10Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "843148efc08f5fd9",
@@ -1085,7 +743,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "8cca29c60179d7ca",
@@ -1103,7 +761,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
+      "capturedAt": "2026-12-08T05:30:09Z"
     },
     {
       "id": "28143c8bad1b6f9b",
@@ -1121,7 +779,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "076259548a401f5b",
@@ -1139,7 +797,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "56c7cebde9140bd9",
@@ -1157,7 +815,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:05Z"
     },
     {
       "id": "201439bd25641cef",
@@ -1175,7 +833,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "b5ac6382acfd7754",
@@ -1193,7 +851,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:13Z"
+      "capturedAt": "2026-12-08T05:30:12Z"
     },
     {
       "id": "f6398cf788c36949",
@@ -1211,25 +869,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
-    },
-    {
-      "id": "4ea1334d14966b6e",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-011",
-      "cinemaSlug": "cine-yelmo-westfield-la-maquinista",
-      "cinemaName": "Cine Yelmo Westfield La Maquinista",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-09",
-      "sessionTime": "15:40",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "9797f30f2161a02e",
@@ -1247,7 +887,25 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
+    },
+    {
+      "id": "f00dd7280863386a",
+      "filmSlug": "burundanga-en-catala",
+      "filmTitle": "Burundanga",
+      "cinemaId": "wc-011",
+      "cinemaSlug": "cine-yelmo-westfield-la-maquinista",
+      "cinemaName": "Cine Yelmo Westfield La Maquinista",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-09",
+      "sessionTime": "15:45",
+      "languageLabel": "Català",
+      "bookingUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
+      "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
+      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
+      "extractorType": "chain-yelmo",
+      "capturedAt": "2026-12-08T05:30:05Z"
     },
     {
       "id": "0e949fd11a043094",
@@ -1265,7 +923,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/eixam-vo-20261209-0000",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:07Z"
+      "capturedAt": "2026-12-08T05:30:06Z"
     },
     {
       "id": "eb722c03c3093863",
@@ -1283,7 +941,25 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
+    },
+    {
+      "id": "453e147c96e8f8f7",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-09",
+      "sessionTime": "16:00",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
       "id": "ce19b050439f7587",
@@ -1301,7 +977,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
+      "capturedAt": "2026-12-08T05:30:09Z"
     },
     {
       "id": "d2ac40ef5ec95e53",
@@ -1319,7 +995,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:10Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "7d82d3d5ab060af9",
@@ -1337,7 +1013,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:13Z"
+      "capturedAt": "2026-12-08T05:30:12Z"
     },
     {
       "id": "956cea57a75ff06a",
@@ -1355,7 +1031,25 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
+    },
+    {
+      "id": "c3919a7d98520c87",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-09",
+      "sessionTime": "17:30",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
       "id": "13611fdc9908628a",
@@ -1373,7 +1067,25 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
+    },
+    {
+      "id": "2161d783c2e21b4c",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-09",
+      "sessionTime": "17:45",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
       "id": "48fe5f72acf4ab2a",
@@ -1391,7 +1103,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:05Z"
     },
     {
       "id": "963ade591eb29012",
@@ -1409,7 +1121,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "57419bce774f7b69",
@@ -1427,7 +1139,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "2bca4179302fe19e",
@@ -1445,7 +1157,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:13Z"
+      "capturedAt": "2026-12-08T05:30:12Z"
     },
     {
       "id": "61d09da306160cc5",
@@ -1463,7 +1175,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
+      "capturedAt": "2026-12-08T05:30:09Z"
     },
     {
       "id": "e0c02b64e8132ee7",
@@ -1481,7 +1193,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:10Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "718225f1a287ad38",
@@ -1499,7 +1211,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:07Z"
+      "capturedAt": "2026-12-08T05:30:07Z"
     },
     {
       "id": "15501329cac33ba4",
@@ -1517,7 +1229,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "278b964d626744c1",
@@ -1535,7 +1247,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:05Z"
     },
     {
       "id": "ff72925603ee128e",
@@ -1553,7 +1265,7 @@
       "pickerUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "sourceUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:11Z"
     },
     {
       "id": "f8eb45f921c9e938",
@@ -1571,7 +1283,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "2e241329d0bcca99",
@@ -1589,7 +1301,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/bailar-la-muerte-vo-20261209-2045",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:08Z"
+      "capturedAt": "2026-12-08T05:30:07Z"
     },
     {
       "id": "7fb13be6b65bf1f3",
@@ -1607,7 +1319,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:10Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "0e52142052ddcf2b",
@@ -1625,7 +1337,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "46c26711acaa2cee",
@@ -1643,7 +1355,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "ac332479a861ce91",
@@ -1661,7 +1373,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "3b3633ff462dc766",
@@ -1679,7 +1391,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:05Z"
     },
     {
       "id": "5a71f9670c487074",
@@ -1697,7 +1409,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "a1e4f60ab2c07455",
@@ -1715,7 +1427,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
+      "capturedAt": "2026-12-08T05:30:09Z"
     },
     {
       "id": "d8c797c119e5a2be",
@@ -1733,7 +1445,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:13Z"
+      "capturedAt": "2026-12-08T05:30:12Z"
     },
     {
       "id": "a80dd6e4b406d829",
@@ -1751,25 +1463,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
-    },
-    {
-      "id": "39feb7987d778e9c",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-011",
-      "cinemaSlug": "cine-yelmo-westfield-la-maquinista",
-      "cinemaName": "Cine Yelmo Westfield La Maquinista",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-10",
-      "sessionTime": "15:40",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "d675f03fe97f5c3e",
@@ -1787,7 +1481,25 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
+    },
+    {
+      "id": "014dc8fcb2247154",
+      "filmSlug": "burundanga-en-catala",
+      "filmTitle": "Burundanga",
+      "cinemaId": "wc-011",
+      "cinemaSlug": "cine-yelmo-westfield-la-maquinista",
+      "cinemaName": "Cine Yelmo Westfield La Maquinista",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-10",
+      "sessionTime": "15:45",
+      "languageLabel": "Català",
+      "bookingUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
+      "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
+      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
+      "extractorType": "chain-yelmo",
+      "capturedAt": "2026-12-08T05:30:05Z"
     },
     {
       "id": "cc2e3a4d36e008e0",
@@ -1805,7 +1517,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/la-invasio-dels-barbars-vo-20261210-0000",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:08Z"
+      "capturedAt": "2026-12-08T05:30:07Z"
     },
     {
       "id": "4ac2ba7a088259f1",
@@ -1823,7 +1535,25 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
+    },
+    {
+      "id": "4ffbb1efd10e3b1a",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-10",
+      "sessionTime": "16:00",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
       "id": "8ccc2804fce28411",
@@ -1841,7 +1571,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "cea8ba1381f295f6",
@@ -1859,7 +1589,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:10Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "8b4501584a4884c3",
@@ -1877,7 +1607,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:14Z"
+      "capturedAt": "2026-12-08T05:30:12Z"
     },
     {
       "id": "d911f165edc5f9e6",
@@ -1895,7 +1625,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "ef5be4f7c36c4304",
@@ -1913,7 +1643,25 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:07Z"
+      "capturedAt": "2026-12-08T05:30:07Z"
+    },
+    {
+      "id": "4c3e619b863386b5",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-10",
+      "sessionTime": "17:30",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
       "id": "890bf58d5317e777",
@@ -1931,7 +1679,25 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
+    },
+    {
+      "id": "6d501b076bb5cfcb",
+      "filmSlug": "neva-en-catala",
+      "filmTitle": "Neva",
+      "cinemaId": "wc-085",
+      "cinemaSlug": "zumzeig-cinecooperativa",
+      "cinemaName": "Zumzeig Cinecooperativa",
+      "municipiSlug": "barcelona",
+      "municipiName": "Barcelona",
+      "sessionDate": "2026-12-10",
+      "sessionTime": "17:45",
+      "languageLabel": "Doblada al català",
+      "bookingUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
+      "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
+      "extractorType": "zumzeig-html",
+      "capturedAt": "2026-12-08T05:31:18Z"
     },
     {
       "id": "b8018f44cbcd8b43",
@@ -1949,7 +1715,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:05Z"
     },
     {
       "id": "1d3aae3e478eb659",
@@ -1967,7 +1733,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "b8f47fa32e7d3840",
@@ -1985,7 +1751,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "8ce3ca74d608fc38",
@@ -2003,7 +1769,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:14Z"
+      "capturedAt": "2026-12-08T05:30:12Z"
     },
     {
       "id": "e11b9b48ab3b9d27",
@@ -2021,7 +1787,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:10Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "10f6eadfebee9d62",
@@ -2039,7 +1805,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "4d8e63d9d5853f13",
@@ -2057,7 +1823,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "49451776d6659432",
@@ -2075,7 +1841,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:05Z"
     },
     {
       "id": "9993e751a68c08e6",
@@ -2093,7 +1859,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/eixam-vo-20261210-2000",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:10Z"
+      "capturedAt": "2026-12-08T05:30:09Z"
     },
     {
       "id": "68ff7e80e3b2d326",
@@ -2111,7 +1877,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "aab754c7ac897167",
@@ -2129,7 +1895,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/sucia.-per-que-no-vas-fer-res-vo-20261210-2100",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-07T05:30:10Z"
+      "capturedAt": "2026-12-08T05:30:09Z"
     },
     {
       "id": "07b002f196e3d467",
@@ -2147,7 +1913,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "37814d01ee8d47af",
@@ -2165,7 +1931,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "5843844bbdb463b5",
@@ -2183,7 +1949,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "1382f45f33262789",
@@ -2201,7 +1967,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-07T05:30:06Z"
+      "capturedAt": "2026-12-08T05:30:05Z"
     },
     {
       "id": "41c83fa979cd3ac4",
@@ -2219,7 +1985,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-07T05:30:19Z"
+      "capturedAt": "2026-12-08T05:30:20Z"
     },
     {
       "id": "d8a33c787bb576a6",
@@ -2237,7 +2003,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/Diagonal",
       "sourceUrl": "https://www.cinesa.es/Cines/Diagonal",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:09Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "3d5be5cbc81e8d6f",
@@ -2255,7 +2021,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "sourceUrl": "https://www.cinesa.es/Cines/diagonal-mar",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:10Z"
+      "capturedAt": "2026-12-08T05:30:10Z"
     },
     {
       "id": "f49ba73521475716",
@@ -2273,7 +2039,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-07T05:30:14Z"
+      "capturedAt": "2026-12-08T05:30:12Z"
     }
   ]
 }
