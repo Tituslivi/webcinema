@@ -1,14 +1,14 @@
 {
   "slug": "jasmine-jambo-en-catala",
-  "title": "Jasmine Jambo",
-  "sessionCount": 4,
-  "cinemaCount": 2,
-  "municipiCount": 2,
+  "title": "Jasmine & Jambo",
+  "sessionCount": 7,
+  "cinemaCount": 4,
+  "municipiCount": 4,
   "sessions": [
     {
       "id": "e6d2b801d0139b26",
       "filmSlug": "jasmine-jambo-en-catala",
-      "filmTitle": "Jasmine Jambo",
+      "filmTitle": "Jasmine & Jambo",
       "cinemaId": "wc-022",
       "cinemaSlug": "cines-imperial",
       "cinemaName": "Cines Imperial",
@@ -21,12 +21,12 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6097",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T05:30:07Z"
+      "capturedAt": "2026-12-16T21:24:12Z"
     },
     {
       "id": "c2e7cdab7c76c9e5",
       "filmSlug": "jasmine-jambo-en-catala",
-      "filmTitle": "Jasmine Jambo",
+      "filmTitle": "Jasmine & Jambo",
       "cinemaId": "wc-088",
       "cinemaSlug": "cines-olot",
       "cinemaName": "Cines Olot",
@@ -39,12 +39,30 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4619",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T05:31:07Z"
+      "capturedAt": "2026-12-16T21:25:07Z"
+    },
+    {
+      "id": "2511e2963fe5c685",
+      "filmSlug": "jasmine-jambo-en-catala",
+      "filmTitle": "Jasmine & Jambo",
+      "cinemaId": "wc-087",
+      "cinemaSlug": "cat-cines",
+      "cinemaName": "CAT Cines",
+      "municipiSlug": "figueres",
+      "municipiName": "Figueres",
+      "sessionDate": "2026-12-16",
+      "sessionTime": "17:50",
+      "languageLabel": "Català",
+      "bookingUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4973",
+      "pickerUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4973",
+      "sourceUrl": "https://catcines.cat/api/v1/sessions",
+      "extractorType": "ticketing-webtpv",
+      "capturedAt": "2026-12-16T21:25:05Z"
     },
     {
       "id": "8e3ea23618ba7cc7",
       "filmSlug": "jasmine-jambo-en-catala",
-      "filmTitle": "Jasmine Jambo",
+      "filmTitle": "Jasmine & Jambo",
       "cinemaId": "wc-022",
       "cinemaSlug": "cines-imperial",
       "cinemaName": "Cines Imperial",
@@ -57,12 +75,30 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6097",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T05:30:07Z"
+      "capturedAt": "2026-12-16T21:24:12Z"
+    },
+    {
+      "id": "fcdf68116942bda6",
+      "filmSlug": "jasmine-jambo-en-catala",
+      "filmTitle": "Jasmine & Jambo",
+      "cinemaId": "wc-086",
+      "cinemaSlug": "screenbox-lleida",
+      "cinemaName": "Screenbox Lleida",
+      "municipiSlug": "lleida",
+      "municipiName": "Lleida",
+      "sessionDate": "2026-12-17",
+      "sessionTime": "17:25",
+      "languageLabel": "Català",
+      "bookingUrl": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95438",
+      "pickerUrl": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95438",
+      "sourceUrl": "https://screenbox.cat/horaris/",
+      "extractorType": "screenbox-mixed",
+      "capturedAt": "2026-12-16T21:25:04Z"
     },
     {
       "id": "a559842ffe6cc49a",
       "filmSlug": "jasmine-jambo-en-catala",
-      "filmTitle": "Jasmine Jambo",
+      "filmTitle": "Jasmine & Jambo",
       "cinemaId": "wc-088",
       "cinemaSlug": "cines-olot",
       "cinemaName": "Cines Olot",
@@ -75,7 +111,25 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4619",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T05:31:07Z"
+      "capturedAt": "2026-12-16T21:25:07Z"
+    },
+    {
+      "id": "56cae276aa78cf56",
+      "filmSlug": "jasmine-jambo-en-catala",
+      "filmTitle": "Jasmine & Jambo",
+      "cinemaId": "wc-087",
+      "cinemaSlug": "cat-cines",
+      "cinemaName": "CAT Cines",
+      "municipiSlug": "figueres",
+      "municipiName": "Figueres",
+      "sessionDate": "2026-12-17",
+      "sessionTime": "17:50",
+      "languageLabel": "Català",
+      "bookingUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4973",
+      "pickerUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4973",
+      "sourceUrl": "https://catcines.cat/api/v1/sessions",
+      "extractorType": "ticketing-webtpv",
+      "capturedAt": "2026-12-16T21:25:05Z"
     }
   ]
 }
