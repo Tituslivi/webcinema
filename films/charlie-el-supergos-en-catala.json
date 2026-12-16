@@ -1,7 +1,7 @@
 {
   "slug": "charlie-el-supergos-en-catala",
   "title": "Charlie El Supergos",
-  "sessionCount": 8,
+  "sessionCount": 7,
   "cinemaCount": 5,
   "municipiCount": 5,
   "sessions": [
@@ -21,43 +21,7 @@
       "pickerUrl": "https://circusa.com/ca/tarrega/",
       "sourceUrl": "https://circusa.com/ca/tarrega/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-12-15T05:30:08Z"
-    },
-    {
-      "id": "9f663f2ee7c0654f",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie El Supergos",
-      "cinemaId": "wc-022",
-      "cinemaSlug": "cines-imperial",
-      "cinemaName": "Cines Imperial",
-      "municipiSlug": "sabadell",
-      "municipiName": "Sabadell",
-      "sessionDate": "2026-12-15",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6098",
-      "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6098",
-      "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-15T05:30:06Z"
-    },
-    {
-      "id": "953cc95bc0ad3026",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie El Supergos",
-      "cinemaId": "wc-004",
-      "cinemaSlug": "bages-centre",
-      "cinemaName": "Bages Centre",
-      "municipiSlug": "manresa",
-      "municipiName": "Manresa",
-      "sessionDate": "2026-12-15",
-      "sessionTime": "17:50",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6678",
-      "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6678",
-      "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-15T05:30:02Z"
+      "capturedAt": "2026-12-16T05:30:08Z"
     },
     {
       "id": "b7a352943b07a591",
@@ -75,7 +39,7 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6098",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-15T05:30:06Z"
+      "capturedAt": "2026-12-16T05:30:07Z"
     },
     {
       "id": "78326732c1961c0f",
@@ -93,7 +57,7 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4620",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-15T05:31:09Z"
+      "capturedAt": "2026-12-16T05:31:07Z"
     },
     {
       "id": "4b050db80840c2c4",
@@ -111,7 +75,7 @@
       "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6678",
       "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-15T05:30:02Z"
+      "capturedAt": "2026-12-16T05:30:02Z"
     },
     {
       "id": "f143473bef98e053",
@@ -129,7 +93,7 @@
       "pickerUrl": "https://reus.cinesaxion.com/index?pag=cartelera",
       "sourceUrl": "https://reus.cinesaxion.com/index?pag=cartelera",
       "extractorType": "ticketing-reserva-portal",
-      "capturedAt": "2026-12-15T05:30:08Z"
+      "capturedAt": "2026-12-16T05:30:11Z"
     },
     {
       "id": "810f502ff55f7673",
@@ -147,7 +111,25 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4620",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-15T05:31:09Z"
+      "capturedAt": "2026-12-16T05:31:07Z"
+    },
+    {
+      "id": "45d125373703529a",
+      "filmSlug": "charlie-el-supergos-en-catala",
+      "filmTitle": "Charlie El Supergos",
+      "cinemaId": "wc-004",
+      "cinemaSlug": "bages-centre",
+      "cinemaName": "Bages Centre",
+      "municipiSlug": "manresa",
+      "municipiName": "Manresa",
+      "sessionDate": "2026-12-17",
+      "sessionTime": "17:50",
+      "languageLabel": "Català",
+      "bookingUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6678",
+      "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6678",
+      "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
+      "extractorType": "ticketing-webtpv",
+      "capturedAt": "2026-12-16T05:30:02Z"
     }
   ]
 }
