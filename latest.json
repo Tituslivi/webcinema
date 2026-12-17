@@ -1,39 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T21:25:50Z",
+  "generatedAt": "2026-12-17T05:31:38Z",
   "weekStart": "2026-12-11",
   "weekEnd": "2026-12-17",
   "source": {
-    "sessionsPath": "runs\\daily\\2026-12-16\\sessions.json",
-    "recordsTotal": 376,
+    "sessionsPath": "runs\\daily\\2026-12-17\\sessions.json",
+    "recordsTotal": 326,
     "skippedSources": 0,
-    "latestCapturedAt": "2026-12-16T21:25:09Z"
+    "latestCapturedAt": "2026-12-17T05:31:11Z"
   },
   "summary": {
-    "sessions": 114,
+    "sessions": 62,
     "films": 9,
-    "cinemas": 33,
-    "municipis": 28,
+    "cinemas": 27,
+    "municipis": 24,
     "topFilms": [
       {
         "slug": "burundanga-en-catala",
         "title": "Burundanga",
-        "sessions": 69
+        "sessions": 32
       },
       {
         "slug": "charlie-el-supergos-en-catala",
         "title": "Charlie, el supergós",
-        "sessions": 15
+        "sessions": 8
       },
       {
         "slug": "encanteri-benvinguts-a-hexe-en-catala",
         "title": "Encanteri: benvinguts a Hexe",
-        "sessions": 10
-      },
-      {
-        "slug": "jasmine-jambo-en-catala",
-        "title": "Jasmine & Jambo",
-        "sessions": 7
+        "sessions": 6
       },
       {
         "slug": "lejos-de-los-arboles-en-catala",
@@ -41,9 +36,14 @@
         "sessions": 5
       },
       {
+        "slug": "jasmine-jambo-en-catala",
+        "title": "Jasmine & Jambo",
+        "sessions": 4
+      },
+      {
         "slug": "guru-en-catala",
         "title": "Guru",
-        "sessions": 4
+        "sessions": 3
       },
       {
         "slug": "hansel-i-gretel-missio-bella-dorment-en-catala",
@@ -66,30 +66,30 @@
     {
       "slug": "burundanga-en-catala",
       "title": "Burundanga",
-      "sessionCount": 69,
-      "cinemaCount": 26,
-      "municipiCount": 25
+      "sessionCount": 32,
+      "cinemaCount": 17,
+      "municipiCount": 16
     },
     {
       "slug": "charlie-el-supergos-en-catala",
       "title": "Charlie, el supergós",
-      "sessionCount": 15,
-      "cinemaCount": 11,
-      "municipiCount": 11
+      "sessionCount": 8,
+      "cinemaCount": 8,
+      "municipiCount": 8
     },
     {
       "slug": "encanteri-benvinguts-a-hexe-en-catala",
       "title": "Encanteri: benvinguts a Hexe",
-      "sessionCount": 10,
-      "cinemaCount": 6,
-      "municipiCount": 6
+      "sessionCount": 6,
+      "cinemaCount": 5,
+      "municipiCount": 5
     },
     {
       "slug": "guru-en-catala",
       "title": "Guru",
-      "sessionCount": 4,
-      "cinemaCount": 2,
-      "municipiCount": 2
+      "sessionCount": 3,
+      "cinemaCount": 1,
+      "municipiCount": 1
     },
     {
       "slug": "hansel-i-gretel-missio-bella-dorment-en-catala",
@@ -101,7 +101,7 @@
     {
       "slug": "jasmine-jambo-en-catala",
       "title": "Jasmine & Jambo",
-      "sessionCount": 7,
+      "sessionCount": 4,
       "cinemaCount": 4,
       "municipiCount": 4
     },
@@ -129,15 +129,6 @@
   ],
   "cinemas": [
     {
-      "cinemaId": "wc-006",
-      "slug": "cine-yelmo-abrera",
-      "name": "Cine Yelmo Abrera",
-      "municipiSlug": "abrera",
-      "municipiName": "Abrera",
-      "sessionCount": 1,
-      "filmCount": 1
-    },
-    {
       "cinemaId": "wc-030",
       "slug": "jca-cinemes-alpicat",
       "name": "JCA Cinemes Alpicat",
@@ -161,7 +152,7 @@
       "name": "Ocine Arenys",
       "municipiSlug": "arenys-de-mar",
       "municipiName": "Arenys de Mar",
-      "sessionCount": 4,
+      "sessionCount": 2,
       "filmCount": 1
     },
     {
@@ -170,7 +161,7 @@
       "name": "Ocine Magic Badalona",
       "municipiSlug": "badalona",
       "municipiName": "Badalona",
-      "sessionCount": 4,
+      "sessionCount": 2,
       "filmCount": 1
     },
     {
@@ -192,15 +183,6 @@
       "filmCount": 1
     },
     {
-      "cinemaId": "wc-037",
-      "slug": "mooby-arenas-de-barcelona",
-      "name": "Mooby Arenas de Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionCount": 1,
-      "filmCount": 1
-    },
-    {
       "cinemaId": "wc-085",
       "slug": "zumzeig-cinecooperativa",
       "name": "Zumzeig Cinecooperativa",
@@ -215,16 +197,7 @@
       "name": "Ocine Blanes",
       "municipiSlug": "blanes",
       "municipiName": "Blanes",
-      "sessionCount": 4,
-      "filmCount": 1
-    },
-    {
-      "cinemaId": "wc-036",
-      "slug": "mcb-cinemes",
-      "name": "MCB Cinemes",
-      "municipiSlug": "calafell",
-      "municipiName": "Calafell",
-      "sessionCount": 1,
+      "sessionCount": 2,
       "filmCount": 1
     },
     {
@@ -233,17 +206,8 @@
       "name": "Ocine Platja d'Aro",
       "municipiSlug": "castell-daro-platja-daro-i-sagaro",
       "municipiName": "Castell d'Aro, Platja d'Aro i s'Agaró",
-      "sessionCount": 7,
-      "filmCount": 3
-    },
-    {
-      "cinemaId": "wc-009",
-      "slug": "cine-yelmo-premium-castelldefels",
-      "name": "Cine Yelmo Premium Castelldefels",
-      "municipiSlug": "castelldefels",
-      "municipiName": "Castelldefels",
-      "sessionCount": 1,
-      "filmCount": 1
+      "sessionCount": 3,
+      "filmCount": 2
     },
     {
       "cinemaId": "wc-033",
@@ -260,7 +224,7 @@
       "name": "Ocine El Vendrell",
       "municipiSlug": "el-vendrell",
       "municipiName": "El Vendrell",
-      "sessionCount": 6,
+      "sessionCount": 3,
       "filmCount": 1
     },
     {
@@ -269,8 +233,8 @@
       "name": "CAT Cines",
       "municipiSlug": "figueres",
       "municipiName": "Figueres",
-      "sessionCount": 6,
-      "filmCount": 3
+      "sessionCount": 2,
+      "filmCount": 2
     },
     {
       "cinemaId": "wc-049",
@@ -278,8 +242,8 @@
       "name": "Ocine Girona",
       "municipiSlug": "girona",
       "municipiName": "Girona",
-      "sessionCount": 5,
-      "filmCount": 3
+      "sessionCount": 1,
+      "filmCount": 1
     },
     {
       "cinemaId": "wc-050",
@@ -287,16 +251,7 @@
       "name": "Ocine Granollers",
       "municipiSlug": "granollers",
       "municipiName": "Granollers",
-      "sessionCount": 6,
-      "filmCount": 1
-    },
-    {
-      "cinemaId": "wc-054",
-      "slug": "ocine-premium-lleida",
-      "name": "Ocine Premium Lleida",
-      "municipiSlug": "lleida",
-      "municipiName": "Lleida",
-      "sessionCount": 2,
+      "sessionCount": 3,
       "filmCount": 1
     },
     {
@@ -314,7 +269,7 @@
       "name": "Bages Centre",
       "municipiSlug": "manresa",
       "municipiName": "Manresa",
-      "sessionCount": 8,
+      "sessionCount": 4,
       "filmCount": 2
     },
     {
@@ -332,8 +287,8 @@
       "name": "Cines Olot",
       "municipiSlug": "olot",
       "municipiName": "Olot",
-      "sessionCount": 5,
-      "filmCount": 3
+      "sessionCount": 2,
+      "filmCount": 2
     },
     {
       "cinemaId": "wc-021",
@@ -350,7 +305,7 @@
       "name": "Ocine Roquetes",
       "municipiSlug": "roquetes",
       "municipiName": "Roquetes",
-      "sessionCount": 4,
+      "sessionCount": 2,
       "filmCount": 1
     },
     {
@@ -359,8 +314,8 @@
       "name": "Cines Imperial",
       "municipiSlug": "sabadell",
       "municipiName": "Sabadell",
-      "sessionCount": 8,
-      "filmCount": 4
+      "sessionCount": 3,
+      "filmCount": 2
     },
     {
       "cinemaId": "wc-008",
@@ -368,7 +323,7 @@
       "name": "Cine Yelmo Parc Central",
       "municipiSlug": "tarragona",
       "municipiName": "Tarragona",
-      "sessionCount": 2,
+      "sessionCount": 1,
       "filmCount": 1
     },
     {
@@ -377,7 +332,7 @@
       "name": "Ocine Les Gavarres",
       "municipiSlug": "tarragona",
       "municipiName": "Tarragona",
-      "sessionCount": 6,
+      "sessionCount": 2,
       "filmCount": 2
     },
     {
@@ -399,21 +354,12 @@
       "filmCount": 1
     },
     {
-      "cinemaId": "wc-045",
-      "slug": "multicines-sucre",
-      "name": "Multicines Sucre",
-      "municipiSlug": "vic",
-      "municipiName": "Vic",
-      "sessionCount": 1,
-      "filmCount": 1
-    },
-    {
       "cinemaId": "wc-057",
       "slug": "ocine-vila-seca",
       "name": "Ocine Vila-seca",
       "municipiSlug": "vila-seca",
       "municipiName": "Vila-seca",
-      "sessionCount": 2,
+      "sessionCount": 1,
       "filmCount": 1
     },
     {
@@ -422,20 +368,11 @@
       "name": "Odeon Multicines Vilanova",
       "municipiSlug": "vilanova-i-la-geltru",
       "municipiName": "Vilanova i la Geltrú",
-      "sessionCount": 4,
-      "filmCount": 4
+      "sessionCount": 3,
+      "filmCount": 3
     }
   ],
   "municipis": [
-    {
-      "slug": "abrera",
-      "name": "Abrera",
-      "ineCode": "08001",
-      "idescatCode": "080018",
-      "sessionCount": 1,
-      "filmCount": 1,
-      "cinemaCount": 1
-    },
     {
       "slug": "alpicat",
       "name": "Alpicat",
@@ -459,7 +396,7 @@
       "name": "Arenys de Mar",
       "ineCode": "08006",
       "idescatCode": "080060",
-      "sessionCount": 4,
+      "sessionCount": 2,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -468,7 +405,7 @@
       "name": "Badalona",
       "ineCode": "08015",
       "idescatCode": "080155",
-      "sessionCount": 4,
+      "sessionCount": 2,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -477,25 +414,16 @@
       "name": "Barcelona",
       "ineCode": "08019",
       "idescatCode": "080193",
-      "sessionCount": 8,
-      "filmCount": 4,
-      "cinemaCount": 4
+      "sessionCount": 7,
+      "filmCount": 3,
+      "cinemaCount": 3
     },
     {
       "slug": "blanes",
       "name": "Blanes",
       "ineCode": "17023",
       "idescatCode": "170237",
-      "sessionCount": 4,
-      "filmCount": 1,
-      "cinemaCount": 1
-    },
-    {
-      "slug": "calafell",
-      "name": "Calafell",
-      "ineCode": "43037",
-      "idescatCode": "430379",
-      "sessionCount": 1,
+      "sessionCount": 2,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -504,17 +432,8 @@
       "name": "Castell d'Aro, Platja d'Aro i s'Agaró",
       "ineCode": "17048",
       "idescatCode": "170486",
-      "sessionCount": 7,
-      "filmCount": 3,
-      "cinemaCount": 1
-    },
-    {
-      "slug": "castelldefels",
-      "name": "Castelldefels",
-      "ineCode": "08056",
-      "idescatCode": "080569",
-      "sessionCount": 1,
-      "filmCount": 1,
+      "sessionCount": 3,
+      "filmCount": 2,
       "cinemaCount": 1
     },
     {
@@ -531,7 +450,7 @@
       "name": "El Vendrell",
       "ineCode": "43163",
       "idescatCode": "431634",
-      "sessionCount": 6,
+      "sessionCount": 3,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -540,8 +459,8 @@
       "name": "Figueres",
       "ineCode": "17066",
       "idescatCode": "170669",
-      "sessionCount": 6,
-      "filmCount": 3,
+      "sessionCount": 2,
+      "filmCount": 2,
       "cinemaCount": 1
     },
     {
@@ -549,8 +468,8 @@
       "name": "Girona",
       "ineCode": "17079",
       "idescatCode": "170792",
-      "sessionCount": 5,
-      "filmCount": 3,
+      "sessionCount": 1,
+      "filmCount": 1,
       "cinemaCount": 1
     },
     {
@@ -558,7 +477,7 @@
       "name": "Granollers",
       "ineCode": "08096",
       "idescatCode": "080961",
-      "sessionCount": 6,
+      "sessionCount": 3,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -567,16 +486,16 @@
       "name": "Lleida",
       "ineCode": "25120",
       "idescatCode": "251207",
-      "sessionCount": 4,
-      "filmCount": 3,
-      "cinemaCount": 2
+      "sessionCount": 2,
+      "filmCount": 2,
+      "cinemaCount": 1
     },
     {
       "slug": "manresa",
       "name": "Manresa",
       "ineCode": "08113",
       "idescatCode": "081136",
-      "sessionCount": 8,
+      "sessionCount": 4,
       "filmCount": 2,
       "cinemaCount": 1
     },
@@ -594,8 +513,8 @@
       "name": "Olot",
       "ineCode": "17114",
       "idescatCode": "171143",
-      "sessionCount": 5,
-      "filmCount": 3,
+      "sessionCount": 2,
+      "filmCount": 2,
       "cinemaCount": 1
     },
     {
@@ -612,7 +531,7 @@
       "name": "Roquetes",
       "ineCode": "43133",
       "idescatCode": "431331",
-      "sessionCount": 4,
+      "sessionCount": 2,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -621,8 +540,8 @@
       "name": "Sabadell",
       "ineCode": "08187",
       "idescatCode": "081878",
-      "sessionCount": 8,
-      "filmCount": 4,
+      "sessionCount": 3,
+      "filmCount": 2,
       "cinemaCount": 1
     },
     {
@@ -630,7 +549,7 @@
       "name": "Tarragona",
       "ineCode": "43148",
       "idescatCode": "431482",
-      "sessionCount": 8,
+      "sessionCount": 3,
       "filmCount": 2,
       "cinemaCount": 2
     },
@@ -653,20 +572,11 @@
       "cinemaCount": 1
     },
     {
-      "slug": "vic",
-      "name": "Vic",
-      "ineCode": "08298",
-      "idescatCode": "082981",
-      "sessionCount": 1,
-      "filmCount": 1,
-      "cinemaCount": 1
-    },
-    {
       "slug": "vila-seca",
       "name": "Vila-seca",
       "ineCode": "43171",
       "idescatCode": "431711",
-      "sessionCount": 2,
+      "sessionCount": 1,
       "filmCount": 1,
       "cinemaCount": 1
     },
@@ -675,8 +585,8 @@
       "name": "Vilanova i la Geltrú",
       "ineCode": "08307",
       "idescatCode": "083073",
-      "sessionCount": 4,
-      "filmCount": 4,
+      "sessionCount": 3,
+      "filmCount": 3,
       "cinemaCount": 1
     }
   ],
@@ -697,7 +607,7 @@
       "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/lejos-de-los-arboles/",
       "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
       "extractorType": "zumzeig-html",
-      "capturedAt": "2026-12-16T21:25:07Z"
+      "capturedAt": "2026-12-17T05:31:09Z"
     },
     {
       "id": "8c7a21f0b69610d7",
@@ -715,7 +625,7 @@
       "pickerUrl": "https://circusa.com/ca/tarrega/",
       "sourceUrl": "https://circusa.com/ca/tarrega/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-12-16T21:24:12Z"
+      "capturedAt": "2026-12-17T05:30:07Z"
     },
     {
       "id": "e78772545c70c977",
@@ -733,7 +643,7 @@
       "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/lejos-de-los-arboles/",
       "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
       "extractorType": "zumzeig-html",
-      "capturedAt": "2026-12-16T21:25:07Z"
+      "capturedAt": "2026-12-17T05:31:10Z"
     },
     {
       "id": "a9b6b50d98a70544",
@@ -751,7 +661,7 @@
       "pickerUrl": "https://circusa.com/ca/tarrega/",
       "sourceUrl": "https://circusa.com/ca/tarrega/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-12-16T21:24:12Z"
+      "capturedAt": "2026-12-17T05:30:07Z"
     },
     {
       "id": "05129c9392865b37",
@@ -769,7 +679,7 @@
       "pickerUrl": "https://circusa.com/ca/tarrega/",
       "sourceUrl": "https://circusa.com/ca/tarrega/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-12-16T21:24:12Z"
+      "capturedAt": "2026-12-17T05:30:07Z"
     },
     {
       "id": "65a3e974207e3b08",
@@ -787,7 +697,7 @@
       "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/lejos-de-los-arboles/",
       "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
       "extractorType": "zumzeig-html",
-      "capturedAt": "2026-12-16T21:25:08Z"
+      "capturedAt": "2026-12-17T05:31:10Z"
     },
     {
       "id": "5e679c694e2cddf9",
@@ -805,7 +715,7 @@
       "pickerUrl": "https://circusa.com/ca/tarrega/",
       "sourceUrl": "https://circusa.com/ca/tarrega/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-12-16T21:24:12Z"
+      "capturedAt": "2026-12-17T05:30:07Z"
     },
     {
       "id": "744c6f8849e365b6",
@@ -823,7 +733,7 @@
       "pickerUrl": "https://circusa.com/ca/tarrega/",
       "sourceUrl": "https://circusa.com/ca/tarrega/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-12-16T21:24:12Z"
+      "capturedAt": "2026-12-17T05:30:07Z"
     },
     {
       "id": "06cd65472921fa00",
@@ -841,7 +751,7 @@
       "pickerUrl": "https://circusa.com/ca/tarrega/",
       "sourceUrl": "https://circusa.com/ca/tarrega/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-12-16T21:24:12Z"
+      "capturedAt": "2026-12-17T05:30:07Z"
     },
     {
       "id": "e311b1466904ccfc",
@@ -859,7 +769,7 @@
       "pickerUrl": "https://circusa.com/ca/tarrega/",
       "sourceUrl": "https://circusa.com/ca/tarrega/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-12-16T21:24:12Z"
+      "capturedAt": "2026-12-17T05:30:07Z"
     },
     {
       "id": "340ab21759493ece",
@@ -877,7 +787,7 @@
       "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/lejos-de-los-arboles/",
       "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
       "extractorType": "zumzeig-html",
-      "capturedAt": "2026-12-16T21:25:09Z"
+      "capturedAt": "2026-12-17T05:31:11Z"
     },
     {
       "id": "d8f391425194ef0a",
@@ -895,943 +805,7 @@
       "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/lejos-de-los-arboles/",
       "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
       "extractorType": "zumzeig-html",
-      "capturedAt": "2026-12-16T21:25:09Z"
-    },
-    {
-      "id": "d79ef607ab20f599",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri: benvinguts a Hexe",
-      "cinemaId": "wc-049",
-      "cinemaSlug": "ocine-girona",
-      "cinemaName": "Ocine Girona",
-      "municipiSlug": "girona",
-      "municipiName": "Girona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "15:45",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/10900",
-      "pickerUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/10900",
-      "sourceUrl": "https://tickets.ocinegirona.es/api/v1/pelicula/10900?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:28Z"
-    },
-    {
-      "id": "1ef36ade4e264ae1",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-050",
-      "cinemaSlug": "ocine-granollers",
-      "cinemaName": "Ocine Granollers",
-      "municipiSlug": "granollers",
-      "municipiName": "Granollers",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "15:45",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinegranollers.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:33Z"
-    },
-    {
-      "id": "5eb69a1e1f6893db",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri: benvinguts a Hexe",
-      "cinemaId": "wc-053",
-      "cinemaSlug": "ocine-platja-daro",
-      "cinemaName": "Ocine Platja d'Aro",
-      "municipiSlug": "castell-daro-platja-daro-i-sagaro",
-      "municipiName": "Castell d'Aro, Platja d'Aro i s'Agaró",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/10900",
-      "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/10900",
-      "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/10900?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:32Z"
-    },
-    {
-      "id": "1ec65e29386e3cf4",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-049",
-      "cinemaSlug": "ocine-girona",
-      "cinemaName": "Ocine Girona",
-      "municipiSlug": "girona",
-      "municipiName": "Girona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinegirona.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:26Z"
-    },
-    {
-      "id": "8d5bdc6589ba0b11",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-054",
-      "cinemaSlug": "ocine-premium-lleida",
-      "cinemaName": "Ocine Premium Lleida",
-      "municipiSlug": "lleida",
-      "municipiName": "Lleida",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinepremiumlleida.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinepremiumlleida.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinepremiumlleida.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:32Z"
-    },
-    {
-      "id": "b7a352943b07a591",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-022",
-      "cinemaSlug": "cines-imperial",
-      "cinemaName": "Cines Imperial",
-      "municipiSlug": "sabadell",
-      "municipiName": "Sabadell",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6098",
-      "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6098",
-      "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:12Z"
-    },
-    {
-      "id": "e6d2b801d0139b26",
-      "filmSlug": "jasmine-jambo-en-catala",
-      "filmTitle": "Jasmine & Jambo",
-      "cinemaId": "wc-022",
-      "cinemaSlug": "cines-imperial",
-      "cinemaName": "Cines Imperial",
-      "municipiSlug": "sabadell",
-      "municipiName": "Sabadell",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6097",
-      "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6097",
-      "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:12Z"
-    },
-    {
-      "id": "4d3c42d4e88c9cd5",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-051",
-      "cinemaSlug": "ocine-les-gavarres",
-      "cinemaName": "Ocine Les Gavarres",
-      "municipiSlug": "tarragona",
-      "municipiName": "Tarragona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11289",
-      "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11289",
-      "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/11289?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:29Z"
-    },
-    {
-      "id": "11e9904338a0a3c3",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-046",
-      "cinemaSlug": "ocine-arenys",
-      "cinemaName": "Ocine Arenys",
-      "municipiSlug": "arenys-de-mar",
-      "municipiName": "Arenys de Mar",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinearenys.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinearenys.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinearenys.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:23Z"
-    },
-    {
-      "id": "b5567a82d7171de7",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-048",
-      "cinemaSlug": "ocine-el-vendrell",
-      "cinemaName": "Ocine El Vendrell",
-      "municipiSlug": "el-vendrell",
-      "municipiName": "El Vendrell",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinevendrell.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinevendrell.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinevendrell.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:26Z"
-    },
-    {
-      "id": "992885b7f43f9ce4",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-049",
-      "cinemaSlug": "ocine-girona",
-      "cinemaName": "Ocine Girona",
-      "municipiSlug": "girona",
-      "municipiName": "Girona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/11289",
-      "pickerUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/11289",
-      "sourceUrl": "https://tickets.ocinegirona.es/api/v1/pelicula/11289?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:27Z"
-    },
-    {
-      "id": "2cde3d0fa2a60326",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri: benvinguts a Hexe",
-      "cinemaId": "wc-022",
-      "cinemaSlug": "cines-imperial",
-      "cinemaName": "Cines Imperial",
-      "municipiSlug": "sabadell",
-      "municipiName": "Sabadell",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
-      "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
-      "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:12Z"
-    },
-    {
-      "id": "29fa868b79d34c9b",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-051",
-      "cinemaSlug": "ocine-les-gavarres",
-      "cinemaName": "Ocine Les Gavarres",
-      "municipiSlug": "tarragona",
-      "municipiName": "Tarragona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:28Z"
-    },
-    {
-      "id": "78326732c1961c0f",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-088",
-      "cinemaSlug": "cines-olot",
-      "cinemaName": "Cines Olot",
-      "municipiSlug": "olot",
-      "municipiName": "Olot",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "17:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4620",
-      "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4620",
-      "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:07Z"
-    },
-    {
-      "id": "c2e7cdab7c76c9e5",
-      "filmSlug": "jasmine-jambo-en-catala",
-      "filmTitle": "Jasmine & Jambo",
-      "cinemaId": "wc-088",
-      "cinemaSlug": "cines-olot",
-      "cinemaName": "Cines Olot",
-      "municipiSlug": "olot",
-      "municipiName": "Olot",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "17:30",
-      "languageLabel": "VO en català",
-      "bookingUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4619",
-      "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4619",
-      "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:07Z"
-    },
-    {
-      "id": "84f6c0cf2e29af2a",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-053",
-      "cinemaSlug": "ocine-platja-daro",
-      "cinemaName": "Ocine Platja d'Aro",
-      "municipiSlug": "castell-daro-platja-daro-i-sagaro",
-      "municipiName": "Castell d'Aro, Platja d'Aro i s'Agaró",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "17:45",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/11289",
-      "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/11289",
-      "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/11289?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:30Z"
-    },
-    {
-      "id": "2511e2963fe5c685",
-      "filmSlug": "jasmine-jambo-en-catala",
-      "filmTitle": "Jasmine & Jambo",
-      "cinemaId": "wc-087",
-      "cinemaSlug": "cat-cines",
-      "cinemaName": "CAT Cines",
-      "municipiSlug": "figueres",
-      "municipiName": "Figueres",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "17:50",
-      "languageLabel": "Català",
-      "bookingUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4973",
-      "pickerUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4973",
-      "sourceUrl": "https://catcines.cat/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:05Z"
-    },
-    {
-      "id": "4b050db80840c2c4",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-004",
-      "cinemaSlug": "bages-centre",
-      "cinemaName": "Bages Centre",
-      "municipiSlug": "manresa",
-      "municipiName": "Manresa",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "17:50",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6678",
-      "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6678",
-      "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:07Z"
-    },
-    {
-      "id": "2046eaa07aaed2b8",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-087",
-      "cinemaSlug": "cat-cines",
-      "cinemaName": "CAT Cines",
-      "municipiSlug": "figueres",
-      "municipiName": "Figueres",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "18:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4960",
-      "pickerUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4960",
-      "sourceUrl": "https://catcines.cat/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:05Z"
-    },
-    {
-      "id": "5eec1374f066e771",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-087",
-      "cinemaSlug": "cat-cines",
-      "cinemaName": "CAT Cines",
-      "municipiSlug": "figueres",
-      "municipiName": "Figueres",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "18:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4970",
-      "pickerUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4970",
-      "sourceUrl": "https://catcines.cat/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:05Z"
-    },
-    {
-      "id": "e4f8e3c6e19f51a2",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-046",
-      "cinemaSlug": "ocine-arenys",
-      "cinemaName": "Ocine Arenys",
-      "municipiSlug": "arenys-de-mar",
-      "municipiName": "Arenys de Mar",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "18:10",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinearenys.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinearenys.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinearenys.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:23Z"
-    },
-    {
-      "id": "78913b5faaa5bc90",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-048",
-      "cinemaSlug": "ocine-el-vendrell",
-      "cinemaName": "Ocine El Vendrell",
-      "municipiSlug": "el-vendrell",
-      "municipiName": "El Vendrell",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "18:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinevendrell.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinevendrell.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinevendrell.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:26Z"
-    },
-    {
-      "id": "65361f648b424fdb",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-055",
-      "cinemaSlug": "ocine-roquetes",
-      "cinemaName": "Ocine Roquetes",
-      "municipiSlug": "roquetes",
-      "municipiName": "Roquetes",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "18:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocineroquetes.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocineroquetes.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocineroquetes.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:34Z"
-    },
-    {
-      "id": "e7fb2d60b57472bd",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-004",
-      "cinemaSlug": "bages-centre",
-      "cinemaName": "Bages Centre",
-      "municipiSlug": "manresa",
-      "municipiName": "Manresa",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "18:20",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6671",
-      "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6671",
-      "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:07Z"
-    },
-    {
-      "id": "19fada236a4839cf",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri: benvinguts a Hexe",
-      "cinemaId": "wc-088",
-      "cinemaSlug": "cines-olot",
-      "cinemaName": "Cines Olot",
-      "municipiSlug": "olot",
-      "municipiName": "Olot",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "18:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4607",
-      "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4607",
-      "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:07Z"
-    },
-    {
-      "id": "6d0f1855f3a89f44",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-051",
-      "cinemaSlug": "ocine-les-gavarres",
-      "cinemaName": "Ocine Les Gavarres",
-      "municipiSlug": "tarragona",
-      "municipiName": "Tarragona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "18:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:28Z"
-    },
-    {
-      "id": "2ec0a7cc5fb4d7ba",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-053",
-      "cinemaSlug": "ocine-platja-daro",
-      "cinemaName": "Ocine Platja d'Aro",
-      "municipiSlug": "castell-daro-platja-daro-i-sagaro",
-      "municipiName": "Castell d'Aro, Platja d'Aro i s'Agaró",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "19:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:30Z"
-    },
-    {
-      "id": "13becc7cac6c7f8d",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-087",
-      "cinemaSlug": "cat-cines",
-      "cinemaName": "CAT Cines",
-      "municipiSlug": "figueres",
-      "municipiName": "Figueres",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "20:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4960",
-      "pickerUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4960",
-      "sourceUrl": "https://catcines.cat/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:05Z"
-    },
-    {
-      "id": "12103582841d84b9",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-055",
-      "cinemaSlug": "ocine-roquetes",
-      "cinemaName": "Ocine Roquetes",
-      "municipiSlug": "roquetes",
-      "municipiName": "Roquetes",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "20:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocineroquetes.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocineroquetes.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocineroquetes.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:34Z"
-    },
-    {
-      "id": "d175af98f22490f6",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-004",
-      "cinemaSlug": "bages-centre",
-      "cinemaName": "Bages Centre",
-      "municipiSlug": "manresa",
-      "municipiName": "Manresa",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "20:10",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6671",
-      "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6671",
-      "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:07Z"
-    },
-    {
-      "id": "82918f5c7f7e53f6",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-050",
-      "cinemaSlug": "ocine-granollers",
-      "cinemaName": "Ocine Granollers",
-      "municipiSlug": "granollers",
-      "municipiName": "Granollers",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "20:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinegranollers.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:33Z"
-    },
-    {
-      "id": "a7956440e5df5e5f",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-022",
-      "cinemaSlug": "cines-imperial",
-      "cinemaName": "Cines Imperial",
-      "municipiSlug": "sabadell",
-      "municipiName": "Sabadell",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "20:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6085",
-      "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6085",
-      "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:12Z"
-    },
-    {
-      "id": "47bede7d77d056e7",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-051",
-      "cinemaSlug": "ocine-les-gavarres",
-      "cinemaName": "Ocine Les Gavarres",
-      "municipiSlug": "tarragona",
-      "municipiName": "Tarragona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "20:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:28Z"
-    },
-    {
-      "id": "51365033b83a74ab",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-047",
-      "cinemaSlug": "ocine-blanes",
-      "cinemaName": "Ocine Blanes",
-      "municipiSlug": "blanes",
-      "municipiName": "Blanes",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "20:45",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocineblanes.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocineblanes.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocineblanes.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:24Z"
-    },
-    {
-      "id": "939ae031ce56031f",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-052",
-      "cinemaSlug": "ocine-magic-badalona",
-      "cinemaName": "Ocine Magic Badalona",
-      "municipiSlug": "badalona",
-      "municipiName": "Badalona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "21:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinemagic.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinemagic.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinemagic.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:33Z"
-    },
-    {
-      "id": "aea1384745f0aabc",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-053",
-      "cinemaSlug": "ocine-platja-daro",
-      "cinemaName": "Ocine Platja d'Aro",
-      "municipiSlug": "castell-daro-platja-daro-i-sagaro",
-      "municipiName": "Castell d'Aro, Platja d'Aro i s'Agaró",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "21:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:30Z"
-    },
-    {
-      "id": "ab1210e683078f40",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-045",
-      "cinemaSlug": "multicines-sucre",
-      "cinemaName": "Multicines Sucre",
-      "municipiSlug": "vic",
-      "municipiName": "Vic",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "21:45",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.onlinecinematickets.com/index.php?s=SUCREVIC&p=tickets&perfCode=281510",
-      "pickerUrl": "https://www.sucrecines.com/es/vic/cartellera",
-      "sourceUrl": "https://www.sucrecines.com/es/vic/cartellera",
-      "extractorType": "html-static",
-      "capturedAt": "2026-12-16T21:24:23Z"
-    },
-    {
-      "id": "48570c06a40d02df",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-037",
-      "cinemaSlug": "mooby-arenas-de-barcelona",
-      "cinemaName": "Mooby Arenas de Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=195626&language=cat&theatre=BAL-ARENAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-16T21:24:22Z"
-    },
-    {
-      "id": "2e93f5825e614880",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-036",
-      "cinemaSlug": "mcb-cinemes",
-      "cinemaName": "MCB Cinemes",
-      "municipiSlug": "calafell",
-      "municipiName": "Calafell",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.onlinecinematickets.com/?p=tickets&s=MCBCALAFELL&perfCode=287226&lang=ESP",
-      "pickerUrl": "https://www.mcbcinemas.com/burundanga",
-      "sourceUrl": "https://www.mcbcinemas.com/burundanga",
-      "extractorType": "html-static",
-      "capturedAt": "2026-12-16T21:24:23Z"
-    },
-    {
-      "id": "b4d6fd53e4da6907",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-004",
-      "cinemaSlug": "bages-centre",
-      "cinemaName": "Bages Centre",
-      "municipiSlug": "manresa",
-      "municipiName": "Manresa",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6671",
-      "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6671",
-      "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:07Z"
-    },
-    {
-      "id": "498e8630dc3f772a",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-006",
-      "cinemaSlug": "cine-yelmo-abrera",
-      "cinemaName": "Cine Yelmo Abrera",
-      "municipiSlug": "abrera",
-      "municipiName": "Abrera",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:05",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=abrera-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=abrera-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-16T21:24:11Z"
-    },
-    {
-      "id": "a4b5120288d2e808",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-050",
-      "cinemaSlug": "ocine-granollers",
-      "cinemaName": "Ocine Granollers",
-      "municipiSlug": "granollers",
-      "municipiName": "Granollers",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinegranollers.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:33Z"
-    },
-    {
-      "id": "7775b652093df9a4",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-054",
-      "cinemaSlug": "ocine-premium-lleida",
-      "cinemaName": "Ocine Premium Lleida",
-      "municipiSlug": "lleida",
-      "municipiName": "Lleida",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinepremiumlleida.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinepremiumlleida.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinepremiumlleida.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:32Z"
-    },
-    {
-      "id": "b937028241e03264",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-008",
-      "cinemaSlug": "cine-yelmo-parc-central",
-      "cinemaName": "Cine Yelmo Parc Central",
-      "municipiSlug": "tarragona",
-      "municipiName": "Tarragona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:15",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=parc-central-tarragona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=parc-central-tarragona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-16T21:24:11Z"
-    },
-    {
-      "id": "bab5ace627fb198d",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-057",
-      "cinemaSlug": "ocine-vila-seca",
-      "cinemaName": "Ocine Vila-seca",
-      "municipiSlug": "vila-seca",
-      "municipiName": "Vila-seca",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:20",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinevilaseca.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinevilaseca.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinevilaseca.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:37Z"
-    },
-    {
-      "id": "9d3305e1bf902fef",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-047",
-      "cinemaSlug": "ocine-blanes",
-      "cinemaName": "Ocine Blanes",
-      "municipiSlug": "blanes",
-      "municipiName": "Blanes",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocineblanes.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocineblanes.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocineblanes.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:24Z"
-    },
-    {
-      "id": "98a37a03d344d5f8",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-049",
-      "cinemaSlug": "ocine-girona",
-      "cinemaName": "Ocine Girona",
-      "municipiSlug": "girona",
-      "municipiName": "Girona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinegirona.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:26Z"
-    },
-    {
-      "id": "ce0352df843f2f41",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-022",
-      "cinemaSlug": "cines-imperial",
-      "cinemaName": "Cines Imperial",
-      "municipiSlug": "sabadell",
-      "municipiName": "Sabadell",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6085",
-      "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6085",
-      "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:12Z"
-    },
-    {
-      "id": "4c2a282e2d01ec90",
-      "filmSlug": "guru-en-catala",
-      "filmTitle": "Guru",
-      "cinemaId": "wc-059",
-      "cinemaSlug": "odeon-multicines-vilanova",
-      "cinemaName": "Odeon Multicines Vilanova",
-      "municipiSlug": "vilanova-i-la-geltru",
-      "municipiName": "Vilanova i la Geltrú",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:30",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://odeonmulticines.com/odeon-vilanova",
-      "pickerUrl": "https://odeonmulticines.com/odeon-vilanova",
-      "sourceUrl": "https://odeonmulticines.com/odeon-vilanova",
-      "extractorType": "chain-odeon",
-      "capturedAt": "2026-12-16T21:24:37Z"
-    },
-    {
-      "id": "8bd4ca86a492812c",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-009",
-      "cinemaSlug": "cine-yelmo-premium-castelldefels",
-      "cinemaName": "Cine Yelmo Premium Castelldefels",
-      "municipiSlug": "castelldefels",
-      "municipiName": "Castelldefels",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:35",
-      "languageLabel": "Català",
-      "bookingUrl": "https://cineyelmo.com/es?cinema=premium-castelldefels-barcelona",
-      "pickerUrl": "https://cineyelmo.com/es?cinema=premium-castelldefels-barcelona",
-      "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
-      "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-16T21:24:11Z"
-    },
-    {
-      "id": "fe280786cb07d46c",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-048",
-      "cinemaSlug": "ocine-el-vendrell",
-      "cinemaName": "Ocine El Vendrell",
-      "municipiSlug": "el-vendrell",
-      "municipiName": "El Vendrell",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:40",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinevendrell.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinevendrell.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinevendrell.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:26Z"
-    },
-    {
-      "id": "ddc7b13ca2a40a33",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-052",
-      "cinemaSlug": "ocine-magic-badalona",
-      "cinemaName": "Ocine Magic Badalona",
-      "municipiSlug": "badalona",
-      "municipiName": "Badalona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "22:45",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinemagic.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinemagic.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinemagic.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:33Z"
+      "capturedAt": "2026-12-17T05:31:11Z"
     },
     {
       "id": "95df844e98643d8d",
@@ -1849,7 +823,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/262566/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-12-16T21:24:20Z"
+      "capturedAt": "2026-12-17T05:30:16Z"
     },
     {
       "id": "66d365acbb6e7bf0",
@@ -1867,7 +841,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/charlie-el-superperro/",
       "sourceUrl": "https://jcacinemes.com/cartellera/charlie-el-superperro/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-12-16T21:24:35Z"
+      "capturedAt": "2026-12-17T05:30:37Z"
     },
     {
       "id": "037ecfff2dc401f3",
@@ -1885,7 +859,7 @@
       "pickerUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocinegirona.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:28Z"
+      "capturedAt": "2026-12-17T05:30:23Z"
     },
     {
       "id": "06e6b34f13062e2a",
@@ -1903,7 +877,7 @@
       "pickerUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinegranollers.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:33Z"
+      "capturedAt": "2026-12-17T05:30:28Z"
     },
     {
       "id": "e75f2be066fb46f0",
@@ -1921,7 +895,7 @@
       "pickerUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "sourceUrl": "https://www.cinemesgirona.cat/un-arbre-es-un-arbre",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-16T21:24:20Z"
+      "capturedAt": "2026-12-17T05:30:14Z"
     },
     {
       "id": "96521b1dc1505a7f",
@@ -1939,7 +913,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/la-invasio-dels-barbars-vo-20261217-1600",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-16T21:24:12Z"
+      "capturedAt": "2026-12-17T05:30:06Z"
     },
     {
       "id": "31774fd38c09e3dc",
@@ -1957,7 +931,7 @@
       "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/10900",
       "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/10900?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:32Z"
+      "capturedAt": "2026-12-17T05:30:29Z"
     },
     {
       "id": "8e3ea23618ba7cc7",
@@ -1975,7 +949,7 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6097",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:12Z"
+      "capturedAt": "2026-12-17T05:30:07Z"
     },
     {
       "id": "bf3ee71fba1fe24d",
@@ -1993,7 +967,7 @@
       "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:28Z"
+      "capturedAt": "2026-12-17T05:30:44Z"
     },
     {
       "id": "bbe628a2d6645408",
@@ -2011,7 +985,7 @@
       "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11289",
       "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/11289?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:29Z"
+      "capturedAt": "2026-12-17T05:30:45Z"
     },
     {
       "id": "ea70b9b083771ae5",
@@ -2029,7 +1003,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-12-16T21:24:37Z"
+      "capturedAt": "2026-12-17T05:30:39Z"
     },
     {
       "id": "16c6f4f32cfd918f",
@@ -2047,7 +1021,7 @@
       "pickerUrl": "https://tickets.ocinearenys.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinearenys.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:23Z"
+      "capturedAt": "2026-12-17T05:30:19Z"
     },
     {
       "id": "ac3f99a184862d1d",
@@ -2065,7 +1039,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/262288/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-12-16T21:24:20Z"
+      "capturedAt": "2026-12-17T05:30:16Z"
     },
     {
       "id": "d9d14e902655f68f",
@@ -2083,7 +1057,7 @@
       "pickerUrl": "https://tickets.ocinevendrell.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinevendrell.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:26Z"
+      "capturedAt": "2026-12-17T05:30:20Z"
     },
     {
       "id": "0f914fe55dca94af",
@@ -2101,7 +1075,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-12-16T21:24:37Z"
+      "capturedAt": "2026-12-17T05:30:39Z"
     },
     {
       "id": "484b259bc5d86d43",
@@ -2119,7 +1093,7 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:12Z"
+      "capturedAt": "2026-12-17T05:30:07Z"
     },
     {
       "id": "7aa2c264d035010b",
@@ -2137,7 +1111,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/70827/0/ESMAT/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-12-16T21:24:21Z"
+      "capturedAt": "2026-12-17T05:30:16Z"
     },
     {
       "id": "ef345e7307e4546d",
@@ -2155,7 +1129,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-12-16T21:24:35Z"
+      "capturedAt": "2026-12-17T05:30:36Z"
     },
     {
       "id": "b9377d796592c751",
@@ -2173,7 +1147,7 @@
       "pickerUrl": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95449",
       "sourceUrl": "https://screenbox.cat/horaris/",
       "extractorType": "screenbox-mixed",
-      "capturedAt": "2026-12-16T21:25:04Z"
+      "capturedAt": "2026-12-17T05:31:09Z"
     },
     {
       "id": "fcdf68116942bda6",
@@ -2191,7 +1165,7 @@
       "pickerUrl": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95438",
       "sourceUrl": "https://screenbox.cat/horaris/",
       "extractorType": "screenbox-mixed",
-      "capturedAt": "2026-12-16T21:25:04Z"
+      "capturedAt": "2026-12-17T05:31:09Z"
     },
     {
       "id": "810f502ff55f7673",
@@ -2209,7 +1183,7 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4620",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:07Z"
+      "capturedAt": "2026-12-17T05:31:11Z"
     },
     {
       "id": "a559842ffe6cc49a",
@@ -2227,7 +1201,7 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4619",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:07Z"
+      "capturedAt": "2026-12-17T05:31:11Z"
     },
     {
       "id": "ceaf693eed9f8b99",
@@ -2245,7 +1219,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "sourceUrl": "https://jcacinemes.com/cartellera/hechizo_-bienvenidos-a-hexe/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-12-16T21:24:35Z"
+      "capturedAt": "2026-12-17T05:30:36Z"
     },
     {
       "id": "0edbb56ffb5968c1",
@@ -2263,7 +1237,7 @@
       "pickerUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16792/burundanga",
       "sourceUrl": "https://www.compraentradas.com/PeliculaCine/55/cinemes-amposta-11-sales/16792/burundanga",
       "extractorType": "ticketing-compraentradas",
-      "capturedAt": "2026-12-16T21:24:08Z"
+      "capturedAt": "2026-12-17T05:30:03Z"
     },
     {
       "id": "56cae276aa78cf56",
@@ -2281,7 +1255,7 @@
       "pickerUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4973",
       "sourceUrl": "https://catcines.cat/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:05Z"
+      "capturedAt": "2026-12-17T05:31:10Z"
     },
     {
       "id": "45d125373703529a",
@@ -2299,7 +1273,7 @@
       "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6678",
       "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:07Z"
+      "capturedAt": "2026-12-17T05:30:02Z"
     },
     {
       "id": "7228330b84906afe",
@@ -2317,7 +1291,7 @@
       "pickerUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4970",
       "sourceUrl": "https://catcines.cat/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:05Z"
+      "capturedAt": "2026-12-17T05:31:10Z"
     },
     {
       "id": "b391d36a2319b975",
@@ -2335,7 +1309,7 @@
       "pickerUrl": "https://tickets.ocinearenys.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinearenys.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:23Z"
+      "capturedAt": "2026-12-17T05:30:19Z"
     },
     {
       "id": "7c134cb309c77af0",
@@ -2353,7 +1327,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/262576/0/PFULL/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-splau",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-12-16T21:24:20Z"
+      "capturedAt": "2026-12-17T05:30:16Z"
     },
     {
       "id": "b3d69ba4b97bee7e",
@@ -2371,7 +1345,7 @@
       "pickerUrl": "https://tickets.ocinevendrell.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinevendrell.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:26Z"
+      "capturedAt": "2026-12-17T05:30:20Z"
     },
     {
       "id": "5511640f14141de2",
@@ -2389,7 +1363,7 @@
       "pickerUrl": "https://tickets.ocineroquetes.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocineroquetes.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:34Z"
+      "capturedAt": "2026-12-17T05:30:39Z"
     },
     {
       "id": "5e2015f29de2300c",
@@ -2407,7 +1381,7 @@
       "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6671",
       "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:07Z"
+      "capturedAt": "2026-12-17T05:30:02Z"
     },
     {
       "id": "21ffa755605b67ca",
@@ -2425,7 +1399,7 @@
       "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6079",
       "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:12Z"
+      "capturedAt": "2026-12-17T05:30:07Z"
     },
     {
       "id": "6af0eab88fa3a8e6",
@@ -2443,7 +1417,7 @@
       "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:30Z"
+      "capturedAt": "2026-12-17T05:30:27Z"
     },
     {
       "id": "b46f0e843cdd2b32",
@@ -2461,7 +1435,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-12-16T21:24:37Z"
+      "capturedAt": "2026-12-17T05:30:39Z"
     },
     {
       "id": "35a0c5f5bf2014b4",
@@ -2479,7 +1453,7 @@
       "pickerUrl": "https://tickets.ocineroquetes.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocineroquetes.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:34Z"
+      "capturedAt": "2026-12-17T05:30:39Z"
     },
     {
       "id": "42a02a9cecfa018e",
@@ -2497,7 +1471,7 @@
       "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6671",
       "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:07Z"
+      "capturedAt": "2026-12-17T05:30:02Z"
     },
     {
       "id": "edde931bd6d3a479",
@@ -2515,7 +1489,7 @@
       "pickerUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinegranollers.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:33Z"
+      "capturedAt": "2026-12-17T05:30:28Z"
     },
     {
       "id": "0e5bb3fd23c00f15",
@@ -2533,7 +1507,7 @@
       "pickerUrl": "https://reus.cinesaxion.com/index?pag=cartelera",
       "sourceUrl": "https://reus.cinesaxion.com/index?pag=cartelera",
       "extractorType": "ticketing-reserva-portal",
-      "capturedAt": "2026-12-16T21:24:16Z"
+      "capturedAt": "2026-12-17T05:30:11Z"
     },
     {
       "id": "4902051842120ccd",
@@ -2551,7 +1525,7 @@
       "pickerUrl": "https://tickets.ocineblanes.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocineblanes.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:24Z"
+      "capturedAt": "2026-12-17T05:30:19Z"
     },
     {
       "id": "a040ae179997f43f",
@@ -2569,7 +1543,7 @@
       "pickerUrl": "https://tickets.ocinemagic.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinemagic.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:33Z"
+      "capturedAt": "2026-12-17T05:30:30Z"
     },
     {
       "id": "588c85f378af85a3",
@@ -2587,7 +1561,7 @@
       "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:30Z"
+      "capturedAt": "2026-12-17T05:30:27Z"
     },
     {
       "id": "df343606ea6d5d7f",
@@ -2605,7 +1579,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/70821/0/ESMAT/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-12-16T21:24:21Z"
+      "capturedAt": "2026-12-17T05:30:16Z"
     },
     {
       "id": "450df7e98a71355a",
@@ -2623,7 +1597,7 @@
       "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6671",
       "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:07Z"
+      "capturedAt": "2026-12-17T05:30:02Z"
     },
     {
       "id": "f5d25b1299499fb1",
@@ -2641,7 +1615,7 @@
       "pickerUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinegranollers.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:33Z"
+      "capturedAt": "2026-12-17T05:30:28Z"
     },
     {
       "id": "7bb0eb448b3ac19b",
@@ -2659,7 +1633,7 @@
       "pickerUrl": "https://tickets.ocinevilaseca.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinevilaseca.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:37Z"
+      "capturedAt": "2026-12-17T05:30:42Z"
     },
     {
       "id": "2bac79f7fad991c0",
@@ -2677,7 +1651,7 @@
       "pickerUrl": "https://tickets.ocineblanes.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocineblanes.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:24Z"
+      "capturedAt": "2026-12-17T05:30:19Z"
     },
     {
       "id": "4264fe1275a67ee7",
@@ -2695,7 +1669,7 @@
       "pickerUrl": "https://tickets.ocinevendrell.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinevendrell.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:26Z"
+      "capturedAt": "2026-12-17T05:30:20Z"
     },
     {
       "id": "97141d05e0c3bc00",
@@ -2713,7 +1687,7 @@
       "pickerUrl": "https://tickets.ocinemagic.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinemagic.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:33Z"
+      "capturedAt": "2026-12-17T05:30:30Z"
     },
     {
       "id": "f3fcbdc7bb6bfc3f",
@@ -2731,7 +1705,7 @@
       "pickerUrl": "https://cineyelmo.com/es?cinema=parc-central-tarragona",
       "sourceUrl": "https://api-g.cinepolis.com/v2/billboards/graphql",
       "extractorType": "chain-yelmo",
-      "capturedAt": "2026-12-16T21:24:11Z"
+      "capturedAt": "2026-12-17T05:30:06Z"
     }
   ],
   "sourceIssues": [],

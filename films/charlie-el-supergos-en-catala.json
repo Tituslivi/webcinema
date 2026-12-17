@@ -1,9 +1,9 @@
 {
   "slug": "charlie-el-supergos-en-catala",
   "title": "Charlie, el supergós",
-  "sessionCount": 15,
-  "cinemaCount": 11,
-  "municipiCount": 11,
+  "sessionCount": 8,
+  "cinemaCount": 8,
+  "municipiCount": 8,
   "sessions": [
     {
       "id": "8c7a21f0b69610d7",
@@ -21,133 +21,7 @@
       "pickerUrl": "https://circusa.com/ca/tarrega/",
       "sourceUrl": "https://circusa.com/ca/tarrega/",
       "extractorType": "ticketing-circusa",
-      "capturedAt": "2026-12-16T21:24:12Z"
-    },
-    {
-      "id": "b7a352943b07a591",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-022",
-      "cinemaSlug": "cines-imperial",
-      "cinemaName": "Cines Imperial",
-      "municipiSlug": "sabadell",
-      "municipiName": "Sabadell",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6098",
-      "pickerUrl": "https://tickets.cinesimperial.com:5443/?idioma=ca#/DetallPelicula/6098",
-      "sourceUrl": "https://tickets.cinesimperial.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:12Z"
-    },
-    {
-      "id": "4d3c42d4e88c9cd5",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-051",
-      "cinemaSlug": "ocine-les-gavarres",
-      "cinemaName": "Ocine Les Gavarres",
-      "municipiSlug": "tarragona",
-      "municipiName": "Tarragona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11289",
-      "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11289",
-      "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/11289?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:29Z"
-    },
-    {
-      "id": "992885b7f43f9ce4",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-049",
-      "cinemaSlug": "ocine-girona",
-      "cinemaName": "Ocine Girona",
-      "municipiSlug": "girona",
-      "municipiName": "Girona",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "16:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/11289",
-      "pickerUrl": "https://tickets.ocinegirona.es/?idioma=ca#/DetallPelicula/11289",
-      "sourceUrl": "https://tickets.ocinegirona.es/api/v1/pelicula/11289?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:27Z"
-    },
-    {
-      "id": "78326732c1961c0f",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-088",
-      "cinemaSlug": "cines-olot",
-      "cinemaName": "Cines Olot",
-      "municipiSlug": "olot",
-      "municipiName": "Olot",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "17:30",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4620",
-      "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4620",
-      "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:07Z"
-    },
-    {
-      "id": "84f6c0cf2e29af2a",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-053",
-      "cinemaSlug": "ocine-platja-daro",
-      "cinemaName": "Ocine Platja d'Aro",
-      "municipiSlug": "castell-daro-platja-daro-i-sagaro",
-      "municipiName": "Castell d'Aro, Platja d'Aro i s'Agaró",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "17:45",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/11289",
-      "pickerUrl": "https://tickets.ocineplatjadaro.es/?idioma=ca#/DetallPelicula/11289",
-      "sourceUrl": "https://tickets.ocineplatjadaro.es/api/v1/pelicula/11289?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:30Z"
-    },
-    {
-      "id": "4b050db80840c2c4",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-004",
-      "cinemaSlug": "bages-centre",
-      "cinemaName": "Bages Centre",
-      "municipiSlug": "manresa",
-      "municipiName": "Manresa",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "17:50",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6678",
-      "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6678",
-      "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:07Z"
-    },
-    {
-      "id": "5eec1374f066e771",
-      "filmSlug": "charlie-el-supergos-en-catala",
-      "filmTitle": "Charlie, el supergós",
-      "cinemaId": "wc-087",
-      "cinemaSlug": "cat-cines",
-      "cinemaName": "CAT Cines",
-      "municipiSlug": "figueres",
-      "municipiName": "Figueres",
-      "sessionDate": "2026-12-16",
-      "sessionTime": "18:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4970",
-      "pickerUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4970",
-      "sourceUrl": "https://catcines.cat/api/v1/sessions",
-      "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:05Z"
+      "capturedAt": "2026-12-17T05:30:07Z"
     },
     {
       "id": "66d365acbb6e7bf0",
@@ -165,7 +39,7 @@
       "pickerUrl": "https://jcacinemes.com/cartellera/charlie-el-superperro/",
       "sourceUrl": "https://jcacinemes.com/cartellera/charlie-el-superperro/",
       "extractorType": "chain-jca",
-      "capturedAt": "2026-12-16T21:24:35Z"
+      "capturedAt": "2026-12-17T05:30:37Z"
     },
     {
       "id": "bbe628a2d6645408",
@@ -183,7 +57,7 @@
       "pickerUrl": "https://tickets.ocinegavarres.es/?idioma=ca#/DetallPelicula/11289",
       "sourceUrl": "https://tickets.ocinegavarres.es/api/v1/pelicula/11289?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-16T21:24:29Z"
+      "capturedAt": "2026-12-17T05:30:45Z"
     },
     {
       "id": "0f914fe55dca94af",
@@ -201,7 +75,7 @@
       "pickerUrl": "https://odeonmulticines.com/odeon-vilanova",
       "sourceUrl": "https://odeonmulticines.com/odeon-vilanova",
       "extractorType": "chain-odeon",
-      "capturedAt": "2026-12-16T21:24:37Z"
+      "capturedAt": "2026-12-17T05:30:39Z"
     },
     {
       "id": "7aa2c264d035010b",
@@ -219,7 +93,7 @@
       "pickerUrl": "https://kinepolis.es/direct-vista-redirect/70827/0/ESMAT/0",
       "sourceUrl": "https://kovufilms.com/ca/cines/kinepolis-mataro",
       "extractorType": "kinepolis-kovu",
-      "capturedAt": "2026-12-16T21:24:21Z"
+      "capturedAt": "2026-12-17T05:30:16Z"
     },
     {
       "id": "810f502ff55f7673",
@@ -237,7 +111,7 @@
       "pickerUrl": "https://tickets.cinesolot.cat:8443/?idioma=ca#/DetallPelicula/4620",
       "sourceUrl": "https://tickets.cinesolot.cat:8443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:07Z"
+      "capturedAt": "2026-12-17T05:31:11Z"
     },
     {
       "id": "45d125373703529a",
@@ -255,7 +129,7 @@
       "pickerUrl": "https://tickets.cinesbagescentre.com:5443/?idioma=ca#/DetallPelicula/6678",
       "sourceUrl": "https://tickets.cinesbagescentre.com:5443/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:24:07Z"
+      "capturedAt": "2026-12-17T05:30:02Z"
     },
     {
       "id": "7228330b84906afe",
@@ -273,7 +147,7 @@
       "pickerUrl": "https://catcines.cat/?idioma=ca#/DetallPelicula/4970",
       "sourceUrl": "https://catcines.cat/api/v1/sessions",
       "extractorType": "ticketing-webtpv",
-      "capturedAt": "2026-12-16T21:25:05Z"
+      "capturedAt": "2026-12-17T05:31:10Z"
     }
   ]
 }
