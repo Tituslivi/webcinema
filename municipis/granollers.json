@@ -3,46 +3,10 @@
   "name": "Granollers",
   "ineCode": "08096",
   "idescatCode": "080961",
-  "sessionCount": 4,
-  "filmCount": 2,
-  "cinemaCount": 2,
+  "sessionCount": 2,
+  "filmCount": 1,
+  "cinemaCount": 1,
   "sessions": [
-    {
-      "id": "ddc33ff23e61393f",
-      "filmSlug": "neva-en-catala",
-      "filmTitle": "Neva",
-      "cinemaId": "wc-013",
-      "cinemaSlug": "cinema-edison",
-      "cinemaName": "Cinema Edison",
-      "municipiSlug": "granollers",
-      "municipiName": "Granollers",
-      "sessionDate": "2026-12-20",
-      "sessionTime": "17:00",
-      "languageLabel": "VO en català",
-      "bookingUrl": "https://cinemaedison.koobin.com/ca/neva-vcat",
-      "pickerUrl": "https://cinemaedison.koobin.com/ca/neva-vcat",
-      "sourceUrl": "https://cinemaedison.cat/cartellera/",
-      "extractorType": "html-static",
-      "capturedAt": "2026-12-22T05:30:04Z"
-    },
-    {
-      "id": "6f4abdeb8692660f",
-      "filmSlug": "burundanga-en-catala",
-      "filmTitle": "Burundanga",
-      "cinemaId": "wc-050",
-      "cinemaSlug": "ocine-granollers",
-      "cinemaName": "Ocine Granollers",
-      "municipiSlug": "granollers",
-      "municipiName": "Granollers",
-      "sessionDate": "2026-12-22",
-      "sessionTime": "15:45",
-      "languageLabel": "Català",
-      "bookingUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
-      "pickerUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
-      "sourceUrl": "https://tickets.ocinegranollers.es/api/v1/pelicula/11010?lang=ca",
-      "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-22T05:30:22Z"
-    },
     {
       "id": "84ccdf1725b68d30",
       "filmSlug": "burundanga-en-catala",
@@ -59,7 +23,7 @@
       "pickerUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinegranollers.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-22T05:30:22Z"
+      "capturedAt": "2026-12-23T05:30:27Z"
     },
     {
       "id": "b7db65a2481af7b3",
@@ -77,7 +41,7 @@
       "pickerUrl": "https://tickets.ocinegranollers.es/?idioma=ca#/DetallPelicula/11010",
       "sourceUrl": "https://tickets.ocinegranollers.es/api/v1/pelicula/11010?lang=ca",
       "extractorType": "chain-ocine",
-      "capturedAt": "2026-12-22T05:30:22Z"
+      "capturedAt": "2026-12-23T05:30:27Z"
     }
   ]
 }
