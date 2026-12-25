@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T05:31:37Z",
+  "generatedAt": "2026-12-25T05:31:38Z",
   "latest": {
-    "weekStart": "2026-12-18",
-    "weekEnd": "2026-12-24",
+    "weekStart": "2026-12-25",
+    "weekEnd": "2026-12-31",
     "href": "latest.json",
-    "weekHref": "weeks/2026-12-18_2026-12-24.json"
+    "weekHref": "weeks/2026-12-25_2026-12-31.json"
   },
   "upcoming": {
-    "from": "2026-12-24",
+    "from": "2026-12-25",
     "to": "2027-01-28",
     "href": "upcoming.json",
-    "sessions": 358
+    "sessions": 361
   },
   "indexes": {
     "films": "films/index.json",
@@ -261,6 +261,15 @@
       "films": 7,
       "cinemas": 18,
       "municipis": 15
+    },
+    {
+      "weekStart": "2026-12-25",
+      "weekEnd": "2026-12-31",
+      "href": "weeks/2026-12-25_2026-12-31.json",
+      "sessions": 338,
+      "films": 24,
+      "cinemas": 38,
+      "municipis": 30
     }
   ]
 }
