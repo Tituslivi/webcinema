@@ -3,100 +3,10 @@
   "name": "Barcelona",
   "ineCode": "08019",
   "idescatCode": "080193",
-  "sessionCount": 36,
-  "filmCount": 8,
+  "sessionCount": 29,
+  "filmCount": 7,
   "cinemaCount": 6,
   "sessions": [
-    {
-      "id": "bcbea6fd8879b0cb",
-      "filmSlug": "detectiu-conan-el-cas-especial-num-30-en-catala",
-      "filmTitle": "Detectiu Conan El Cas Especial Num 30",
-      "cinemaId": "wc-037",
-      "cinemaSlug": "mooby-arenas-de-barcelona",
-      "cinemaName": "Mooby Arenas de Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-27",
-      "sessionTime": "12:15",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196047&language=cat&theatre=BAL-ARENAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-27T05:30:15Z"
-    },
-    {
-      "id": "5505989ee58d1d7d",
-      "filmSlug": "detectiu-conan-el-cas-especial-num-30-en-catala",
-      "filmTitle": "Detectiu Conan El Cas Especial Num 30",
-      "cinemaId": "wc-037",
-      "cinemaSlug": "mooby-arenas-de-barcelona",
-      "cinemaName": "Mooby Arenas de Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-27",
-      "sessionTime": "15:30",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196034&language=cat&theatre=BAL-ARENAS",
-      "pickerUrl": "https://www.moobycinemas.com",
-      "sourceUrl": "https://www.moobycinemas.com",
-      "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-27T05:30:15Z"
-    },
-    {
-      "id": "b34b8d6401498944",
-      "filmSlug": "neva-en-catala",
-      "filmTitle": "Neva",
-      "cinemaId": "wc-017",
-      "cinemaSlug": "cinemes-girona",
-      "cinemaName": "Cinemes Girona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-27",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://girona.admit-one.eu/?p=tickets&perfCode=41650&language=CAT",
-      "pickerUrl": "https://www.cinemesgirona.cat/neva",
-      "sourceUrl": "https://www.cinemesgirona.cat/neva",
-      "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:13Z"
-    },
-    {
-      "id": "afbea0a2270f0458",
-      "filmSlug": "jasmine-jambo-en-catala",
-      "filmTitle": "Jasmine & Jambo",
-      "cinemaId": "wc-020",
-      "cinemaSlug": "cinemes-texas",
-      "cinemaName": "Cinemes Texas",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-27",
-      "sessionTime": "16:00",
-      "languageLabel": "VO en català",
-      "bookingUrl": "https://espaitexas.koobin.cat/ca/jasmine--jambo-vo-20261227-1600",
-      "pickerUrl": "https://espaitexas.koobin.cat/ca/jasmine--jambo-vo-20261227-1600",
-      "sourceUrl": "https://espaitexas.cat",
-      "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:10Z"
-    },
-    {
-      "id": "aae8140ba4ada1d5",
-      "filmSlug": "encanteri-benvinguts-a-hexe-en-catala",
-      "filmTitle": "Encanteri: benvinguts a Hexe",
-      "cinemaId": "wc-065",
-      "cinemaSlug": "verdi-barcelona",
-      "cinemaName": "Verdi Barcelona",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-27",
-      "sessionTime": "16:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://verdibcn.admit-one.eu/seats/224049/",
-      "pickerUrl": "https://verdibcn.admit-one.eu/seats/224049/",
-      "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
-      "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:42Z"
-    },
     {
       "id": "7a58ee70b32db76c",
       "filmSlug": "neva-en-catala",
@@ -113,43 +23,7 @@
       "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
       "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
       "extractorType": "zumzeig-html",
-      "capturedAt": "2026-12-27T05:31:02Z"
-    },
-    {
-      "id": "00c3ad2e302db79d",
-      "filmSlug": "detective-conan-el-caso-especial-no-30-en-catala",
-      "filmTitle": "Detective Conan El Caso Especial No 30",
-      "cinemaId": "wc-028",
-      "cinemaSlug": "cinesa-som-multiespai",
-      "cinemaName": "Cinesa Som Multiespai",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-27",
-      "sessionTime": "17:00",
-      "languageLabel": "Català",
-      "bookingUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
-      "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-27T05:30:16Z"
-    },
-    {
-      "id": "95b6aa7ab1d95ae7",
-      "filmSlug": "detectiu-conan-el-cas-especial-no30-en-catala",
-      "filmTitle": "Detectiu Conan El Cas Especial No30",
-      "cinemaId": "wc-020",
-      "cinemaSlug": "cinemes-texas",
-      "cinemaName": "Cinemes Texas",
-      "municipiSlug": "barcelona",
-      "municipiName": "Barcelona",
-      "sessionDate": "2026-12-27",
-      "sessionTime": "18:00",
-      "languageLabel": "Doblada al català",
-      "bookingUrl": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261227-0000",
-      "pickerUrl": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261227-0000",
-      "sourceUrl": "https://espaitexas.cat",
-      "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:10Z"
+      "capturedAt": "2026-12-28T05:31:02Z"
     },
     {
       "id": "66f3376812db7f63",
@@ -167,7 +41,7 @@
       "pickerUrl": "https://verdibcn.admit-one.eu/seats/224205/",
       "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:42Z"
+      "capturedAt": "2026-12-28T05:30:41Z"
     },
     {
       "id": "c9a0fd93b1b9e26f",
@@ -185,7 +59,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-27T05:30:15Z"
+      "capturedAt": "2026-12-28T05:30:15Z"
     },
     {
       "id": "b6af7aadc31992c2",
@@ -203,7 +77,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-27T05:30:15Z"
+      "capturedAt": "2026-12-28T05:30:15Z"
     },
     {
       "id": "9652b1c553b2d6a3",
@@ -221,7 +95,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/la-invasio-dels-barbars-vo-20261228-1600",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:10Z"
+      "capturedAt": "2026-12-28T05:30:06Z"
     },
     {
       "id": "c362e63b9ec346a3",
@@ -239,7 +113,7 @@
       "pickerUrl": "https://verdibcn.admit-one.eu/seats/224080/",
       "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:42Z"
+      "capturedAt": "2026-12-28T05:30:41Z"
     },
     {
       "id": "8d7f4cd2ab2204ad",
@@ -257,7 +131,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-27T05:30:16Z"
+      "capturedAt": "2026-12-28T05:30:13Z"
     },
     {
       "id": "16f60351f48563d8",
@@ -275,7 +149,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261228-2045",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:10Z"
+      "capturedAt": "2026-12-28T05:30:06Z"
     },
     {
       "id": "14bf593da9e188f0",
@@ -293,7 +167,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-27T05:30:15Z"
+      "capturedAt": "2026-12-28T05:30:15Z"
     },
     {
       "id": "8b11453fd33d95ee",
@@ -311,7 +185,7 @@
       "pickerUrl": "https://www.cinemesgirona.cat/neva",
       "sourceUrl": "https://www.cinemesgirona.cat/neva",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:13Z"
+      "capturedAt": "2026-12-28T05:30:13Z"
     },
     {
       "id": "a5d6fd671c6d1b90",
@@ -329,7 +203,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/la-invasio-dels-barbars-vo-20261229-1600",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:10Z"
+      "capturedAt": "2026-12-28T05:30:06Z"
     },
     {
       "id": "0fd9f369d6fd9ffd",
@@ -347,7 +221,7 @@
       "pickerUrl": "https://verdibcn.admit-one.eu/seats/224111/",
       "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:42Z"
+      "capturedAt": "2026-12-28T05:30:41Z"
     },
     {
       "id": "7dcfec3053c24614",
@@ -365,7 +239,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-27T05:30:16Z"
+      "capturedAt": "2026-12-28T05:30:13Z"
     },
     {
       "id": "12701e6f213f6aa9",
@@ -383,7 +257,7 @@
       "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/lejos-de-los-arboles/",
       "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
       "extractorType": "zumzeig-html",
-      "capturedAt": "2026-12-27T05:31:03Z"
+      "capturedAt": "2026-12-28T05:31:03Z"
     },
     {
       "id": "153381cdb2d52b6e",
@@ -401,7 +275,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261229-2045",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:10Z"
+      "capturedAt": "2026-12-28T05:30:07Z"
     },
     {
       "id": "09b7379de6b45447",
@@ -419,7 +293,7 @@
       "pickerUrl": "https://verdibcn.admit-one.eu/seats/224196/",
       "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:42Z"
+      "capturedAt": "2026-12-28T05:30:41Z"
     },
     {
       "id": "6274934e39e889a0",
@@ -437,7 +311,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-27T05:30:15Z"
+      "capturedAt": "2026-12-28T05:30:15Z"
     },
     {
       "id": "e2a867eca059d336",
@@ -455,7 +329,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-27T05:30:15Z"
+      "capturedAt": "2026-12-28T05:30:15Z"
     },
     {
       "id": "d41ebfa94aa2e8dd",
@@ -473,7 +347,7 @@
       "pickerUrl": "https://www.cinemesgirona.cat/neva",
       "sourceUrl": "https://www.cinemesgirona.cat/neva",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:13Z"
+      "capturedAt": "2026-12-28T05:30:13Z"
     },
     {
       "id": "554553c62a6dd8db",
@@ -491,7 +365,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/la-invasio-dels-barbars-vo-20261230-1600",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:10Z"
+      "capturedAt": "2026-12-28T05:30:07Z"
     },
     {
       "id": "9d8f098ed19b41c8",
@@ -509,7 +383,7 @@
       "pickerUrl": "https://verdibcn.admit-one.eu/seats/224144/",
       "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:42Z"
+      "capturedAt": "2026-12-28T05:30:41Z"
     },
     {
       "id": "cc3a30c584de6b12",
@@ -527,7 +401,7 @@
       "pickerUrl": "https://www.zumzeigcine.coop/cinema/films/neva/",
       "sourceUrl": "https://www.zumzeigcine.coop/cinema/calendari/",
       "extractorType": "zumzeig-html",
-      "capturedAt": "2026-12-27T05:31:03Z"
+      "capturedAt": "2026-12-28T05:31:03Z"
     },
     {
       "id": "22c60f0b0871fd27",
@@ -545,7 +419,7 @@
       "pickerUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "sourceUrl": "https://www.cinesa.es/Cines/SOM-Multiespai",
       "extractorType": "chain-cinesa",
-      "capturedAt": "2026-12-27T05:30:16Z"
+      "capturedAt": "2026-12-28T05:30:13Z"
     },
     {
       "id": "70883b94b3d98d1c",
@@ -563,7 +437,7 @@
       "pickerUrl": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261230-1815",
       "sourceUrl": "https://espaitexas.cat",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:10Z"
+      "capturedAt": "2026-12-28T05:30:07Z"
     },
     {
       "id": "f3c5dd7d9f3225e9",
@@ -581,7 +455,7 @@
       "pickerUrl": "https://verdibcn.admit-one.eu/seats/224189/",
       "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:42Z"
+      "capturedAt": "2026-12-28T05:30:41Z"
     },
     {
       "id": "7eee42ec7b22459b",
@@ -599,7 +473,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-27T05:30:15Z"
+      "capturedAt": "2026-12-28T05:30:15Z"
     },
     {
       "id": "e5f7bea2d8d4e8c4",
@@ -617,7 +491,7 @@
       "pickerUrl": "https://www.moobycinemas.com",
       "sourceUrl": "https://www.moobycinemas.com",
       "extractorType": "chain-mooby",
-      "capturedAt": "2026-12-27T05:30:15Z"
+      "capturedAt": "2026-12-28T05:30:15Z"
     },
     {
       "id": "07402763543a5949",
@@ -635,7 +509,7 @@
       "pickerUrl": "https://www.cinemesgirona.cat/neva",
       "sourceUrl": "https://www.cinemesgirona.cat/neva",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:13Z"
+      "capturedAt": "2026-12-28T05:30:13Z"
     },
     {
       "id": "a2b3ff3e760ea2e0",
@@ -653,7 +527,7 @@
       "pickerUrl": "https://verdibcn.admit-one.eu/seats/224171/",
       "sourceUrl": "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe",
       "extractorType": "html-static",
-      "capturedAt": "2026-12-27T05:30:42Z"
+      "capturedAt": "2026-12-28T05:30:41Z"
     }
   ]
 }
